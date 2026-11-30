@@ -19,6 +19,429 @@ export type BlogPost = {
 
 export const BLOG_POSTS: readonly BlogPost[] = [
   {
+    slug: "myhove-winter-without-skiing",
+    date: "2026-11-30",
+    cover: "/assets/home-spa.jpg",
+    uk: {
+      title: "Мигове взимку без лиж: ковзанка, тюбінг, ліс і SPA",
+      excerpt:
+        "Чим зайнятися в Мигове взимку, якщо не катаєшся на лижах: ковзанка, тюбінг, зимові стежки, зубри, крижані водоспади й вечір у басейні та чані.",
+      body: [
+        {
+          p: [
+            "Чим зайнятися в Мигове взимку, якщо не катаєшся на лижах? Це питання ставить мало не кожна компанія, де лижники їдуть на схил, а решта лишається «на господарстві». Добра новина: у Мигове зимовий відпочинок не зводиться до трас. Тут є ковзанка й тюбінг, засніжені лісові стежки, давнє святилище на горі, зубри в сусідньому Берегометі, а ввечері — теплі басейни й чан на дровах. Зібрали план, з яким не нудно буде нікому.",
+          ],
+        },
+        {
+          h: "Ковзанка біля підніжжя схилу",
+          p: [
+            "На курорті Мигове працює ковзанка, на якій одночасно можуть кататися до 100 людей. Це найпростіший спосіб провести пару годин на свіжому повітрі разом із тими, хто зранку був на лижах: поки одні відпочивають після схилу, інші вчаться тримати рівновагу або згадують, як каталися в дитинстві.",
+            "Розклад сеансів, вартість входу і прокату ковзанів щосезону змінюються, тож уточнюйте їх на місці. Якщо маєте власні ковзани — беріть: так не доведеться чекати в черзі на прокат у пікові дні свят. Для дітей зручно взяти тонкі рукавички під теплі й наколінники: падіння на льоду неминучі, а з ними їх ніхто не помітить.",
+          ],
+        },
+        {
+          h: "Тюбінг: спуск без жодної підготовки",
+          p: [
+            "Для тюбінгу на курорті облаштована окрема траса. Спуск на надувній «ватрушці» не потребує ні вміння, ні спорядження: сідаєте, тримаєтеся за ручки — і летите вниз зі сміхом. Це, мабуть, найдемократичніша зимова розвага: її однаково люблять підлітки, батьки і бабусі, які вирішили «тільки подивитися».",
+            "Кілька практичних моментів: вдягайте непромокальні штани, бо сніг неодмінно потрапить усюди, а маленьких дітей садіть лише з дорослим. Ціни на спуски, як і на ковзанку, уточнюйте на місці — на святкові дні вони можуть відрізнятися від буденних.",
+          ],
+        },
+        {
+          h: "Зимовий ліс: короткі стежки поруч",
+          p: [
+            "Довкола Мигового прокладено марковані стежки, які взимку перетворюються на тихі засніжені прогулянки. Найлегша — «Слідами графа Василька»: близько 3,3 км, приблизно година ходьби і лише 112 метрів набору висоти. Еко-стежка «Стіжок» довша за підйомом — 3,5 км і близько 330 метрів вгору, на неї варто закласти півтори години.",
+            "Взимку все займає більше часу, ніж улітку: сніг сповільнює крок, а в грудні сутеніє вже до п’ятої вечора. Тож виходьте зранку, беріть термос із чаєм, ліхтарик і, якщо стежка обледеніла, накладки-шипи на взуття. Детальніше про маршрути ми писали в статті «Маршрути біля Мигового: короткі походи, нацпарк і водоспади».",
+          ],
+        },
+        {
+          h: "«Вартові Недеї» на вершині Стіжка",
+          p: [
+            "Якщо хочеться прогулянки з історією, підніміться до «Вартових Недеї». Це музей просто неба, створений у 2024 році на горі Малий Стіжок (782 м) на території Вижницького національного природного парку. Тут стоять піщаникові скелі-мегаліти з вирізьбленими сонячними знаками й петрогліфами; їх пов’язують із давнім культом Сонця. Слово «недея» гуцули вживали на позначення дикої гірської вершини.",
+            "До музею веде еко-стежка «До вартових Недеї» — залежно від точки старту це 4–5,4 км і до двох годин ходу з набором понад 400 метрів. Взимку це вже серйозна прогулянка, тож перевірте прогноз і не виходьте пізно. На вершині є ще й печера Довбуша, завдовжки понад 10 метрів, — діти точно захочуть зазирнути всередину.",
+          ],
+        },
+        {
+          h: "Зубри й крижані водоспади",
+          p: [
+            "За кілька кілометрів від Мигового, у Берегометі, працює центр відтворення зубрів Вижницького нацпарку. Побачити тварину завбільшки з невеликий автомобіль серед засніженого вольєра — враження на всю зиму. Розклад роботи центру міг змінитися, тому перед поїздкою обов’язково його уточніть. Про парк і зубрів ми розповіли окремо в статті «Вижницький нацпарк і зубри в Берегометі: що побачити».",
+            "Ще одна зимова ідея — водоспади. У морози Сіручок, Сич і Середній Гук часто перетворюються на крижані скульптури, і це зовсім інша картина, ніж улітку. Але стежки до них узимку слизькі, а біля води лід ненадійний, тож обирайте нижні, ближчі до дороги каскади. Як спланувати такий день, читайте в статті «Водоспади Буковини за один день: Сіручок, Сич і Гуки».",
+          ],
+        },
+        {
+          h: "SPA-день на хуторі",
+          p: [
+            "Для тих, хто приїхав саме відпочивати, найкращий зимовий план — нікуди не їхати. На «Хуторі Солонець» два криті басейни працюють щодня з 08:00 до 22:00, а ще є джакузі, сауна і чан на дровах. Поки лижники на схилі, можна неспішно поплавати, погрітися в сауні й повернутися в котедж до обіду.",
+            "Ввечері настає черга чану: гаряча вода, сніг довкола і пара над лісом — це той самий момент, заради якого їдуть у гори взимку. Про чан домовляйтеся заздалегідь, щоб вода була готова до потрібної години. Як правильно паритися і скільки часу проводити в гарячій воді, ми розповіли в статті «Чан на дровах у Карпатах: що це і як правильно паритися».",
+          ],
+        },
+        {
+          h: "Вечори в котеджі",
+          p: [
+            "Взимку вечір у горах починається рано, і тут виручає власний будинок. Котеджі хутора орендуються повністю: обладнана кухня, великий стіл на всю компанію, тераса й мангал. Шашлик на морозі, глінтвейн із прянощами, настільні ігри та довгі розмови — для багатьох це найтепліша частина поїздки.",
+            "Пам’ятайте про тиху годину з 23:00 до 08:00: гучні пісні краще перенести в будинок, а на терасі говорити тихіше. А якщо ви плануєте зимові свята, загляньте в статтю «Різдво та Маланка на Буковині: де побачити свято і що варто знати» — народні гуляння неподалік стануть ще однією розвагою без лиж.",
+          ],
+        },
+        {
+          h: "Як спланувати поїздку без лиж",
+          p: [
+            "Зручний ритм на два-три дні виглядає так. День перший: дорога, заселення з 14:00, прогулянка територією і вечір у басейні. День другий: ранок на ковзанці чи тюбінгу, обід у котеджі, прогулянка стежкою «Слідами графа Василька» і чан увечері. День третій: поїздка до зубрів або водоспаду, виїзд до 11:00 — тож другу активність краще перенести на ранок перед дорогою. Більше ідей — у статті «Вихідні в Карпатах: план на 2–3 дні в Мигове».",
+            "Котеджі розраховані на 8–14 гостей, тож лижники й нелижники спокійно вміщаються під одним дахом. Орієнтовна вартість — від 14 000 грн за добу за весь будинок; постільна білизна, рушники й паркінг уже входять у ціну. Вартість на свята й зимові вихідні уточнюйте під час бронювання. Залиште заявку з датами й кількістю гостей — ми передзвонимо, перевіримо вільні котеджі й підкажемо, як найкраще провести зиму в Мигове.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "Myhove in winter without skiing: skating, tubing and a spa",
+      excerpt:
+        "What to do in Myhove in winter if you don’t ski: ice skating, snow tubing, winter trails, bison, frozen waterfalls and evenings in the pool and hot tub.",
+      body: [
+        {
+          p: [
+            "What to do in Myhove in winter if you don’t ski? Almost every group asks this when the skiers head for the slopes and everyone else is left at the cottage. The good news is that a winter break in Myhove is about much more than the runs. There is an ice rink and snow tubing, snowy forest trails, an ancient sanctuary on a hilltop, bison in neighbouring Berehomet and, in the evening, warm pools and a wood-fired hot tub. Here is a plan that keeps everyone happy.",
+          ],
+        },
+        {
+          h: "An ice rink at the foot of the slope",
+          p: [
+            "Myhove resort has an ice rink where up to 100 people can skate at once. It is the easiest way to spend a couple of hours outdoors with the people who skied in the morning: while some rest after the slope, others learn to keep their balance or remember how they skated as children.",
+            "Session times, entry prices and skate hire change every season, so check them on site. If you have your own skates, bring them: you will not have to queue for hire on busy holiday days. For children, thin gloves under warm mittens and knee pads help: falls on the ice are inevitable, but with these nobody will mind.",
+          ],
+        },
+        {
+          h: "Snow tubing: no experience needed",
+          p: [
+            "The resort has a separate snow tubing run. Sliding down on an inflatable ring needs neither skill nor kit: sit down, hold the handles and fly down laughing. It is probably the most inclusive winter activity there is, loved equally by teenagers, parents and grandparents who came “just to watch”.",
+            "A few practical points: wear waterproof trousers, because the snow will get everywhere, and only let small children ride with an adult. As with the rink, check tubing prices on site — they may differ on holidays and weekdays.",
+          ],
+        },
+        {
+          h: "The winter forest: short trails nearby",
+          p: [
+            "Waymarked trails around Myhove become quiet snowy walks in winter. The easiest is “In the Footsteps of Count Wassilko”: about 3.3 km, roughly an hour on foot and only 112 metres of ascent. The Stizhok nature trail climbs more — 3.5 km with about 330 metres up; allow an hour and a half.",
+            "Everything takes longer in winter than in summer: snow slows you down, and in December it gets dark before five in the evening. So set off in the morning with a flask of tea, a torch and, if the path is icy, traction spikes for your boots. We described the routes in more detail in “Trails near Myhove: short hikes, a national park and waterfalls”.",
+          ],
+        },
+        {
+          h: "The Guardians of Nedeia on Stizhok",
+          p: [
+            "For a walk with a story, climb to the Guardians of Nedeia. This open-air museum was created in 2024 on Malyi Stizhok (782 m) in Vyzhnytsia National Nature Park. It features sandstone megaliths carved with solar signs and petroglyphs, linked to an ancient cult of the Sun. The Hutsuls used the word “nedeia” for a wild mountain peak.",
+            "The “To the Guardians of Nedeia” nature trail leads there — 4–5.4 km depending on where you start, up to two hours on foot and over 400 metres of ascent. In winter that is a proper walk, so check the forecast and do not start late. There is also Dovbush Cave at the summit, more than 10 metres long, which children will definitely want to peek into.",
+          ],
+        },
+        {
+          h: "Bison and frozen waterfalls",
+          p: [
+            "A few kilometres from Myhove, in Berehomet, is the European bison breeding centre of Vyzhnytsia National Park. Seeing an animal the size of a small car in a snowy enclosure is an impression that lasts all winter. The centre’s opening hours may have changed, so be sure to check them before you go. We wrote about the park and the bison in “Vyzhnytsia National Park and the bison of Berehomet”.",
+            "Another winter idea is the waterfalls. In frosty weather Siruchok, Sych and Serednii Huk often turn into ice sculptures, a completely different picture from summer. But the paths are slippery in winter and the ice near the water is unreliable, so choose the lower cascades close to the road. Read how to plan such a day in “Bukovyna waterfalls in one day: Siruchok, Sych and the Huks”.",
+          ],
+        },
+        {
+          h: "A spa day at the farmstead",
+          p: [
+            "For those who came to rest, the best winter plan is to go nowhere at all. Hutir Solonets has two indoor pools open daily from 08:00 to 22:00, plus a jacuzzi, a sauna and a wood-fired hot tub. While the skiers are on the slope, you can swim at leisure, warm up in the sauna and be back at the cottage for lunch.",
+            "In the evening it is the hot tub’s turn: hot water, snow all around and steam rising over the forest — exactly the moment people come to the mountains for in winter. Arrange the hot tub in advance so the water is ready at the time you want. How to enjoy it and how long to stay in the hot water is explained in “A wood-fired hot tub in the Carpathians: what it is and how to enjoy it”.",
+          ],
+        },
+        {
+          h: "Evenings at the cottage",
+          p: [
+            "Winter evenings in the mountains start early, and that is when having your own house helps. The farmstead’s cottages are rented as a whole: a fully equipped kitchen, a big table for the whole group, a terrace and a barbecue. Grilling in the frost, spiced mulled wine, board games and long conversations are, for many, the warmest part of the trip.",
+            "Remember the quiet hours from 23:00 to 08:00: loud singing is best moved indoors, and voices on the terrace kept low. If you are planning the winter holidays, have a look at “Christmas and Malanka in Bukovyna: where to see the festival and what to know” — folk celebrations nearby make another great outing without skis.",
+          ],
+        },
+        {
+          h: "How to plan a trip without skiing",
+          p: [
+            "A comfortable rhythm for two or three days looks like this. Day one: the drive, check-in from 14:00, a stroll around the grounds and an evening in the pool. Day two: a morning at the rink or on the tubing run, lunch at the cottage, a walk on the Count Wassilko trail and the hot tub in the evening. Day three: a trip to the bison or a waterfall; check-out is by 11:00, so plan this outing for the morning before you leave. More ideas are in “A weekend in the Carpathians: a 2–3 day plan for Myhove”.",
+            "The cottages sleep 8–14 guests, so skiers and non-skiers fit comfortably under one roof. The indicative price is from UAH 14,000 per night for the whole cottage; bed linen, towels and parking are included. Please confirm holiday and winter weekend prices when you book. Leave a request with your dates and number of guests — we will call you back, check which cottages are free and suggest how to make the most of winter in Myhove.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "vyzhnytsia-national-park-bison",
+    date: "2026-11-30",
+    cover: "/assets/home-form.jpg",
+    uk: {
+      title: "Вижницький нацпарк і зубри в Берегометі: що побачити",
+      excerpt:
+        "Вижницький нацпарк і центр зубрів у Берегометі: що це за парк, як відвідати зубрів, які стежки пройти поруч із Мигове і що варто знати перед поїздкою.",
+      body: [
+        {
+          p: [
+            "Вижницький нацпарк і центр зубрів у Берегометі — мабуть, найближча до Мигового «дика» природа, яку легко побачити за пів дня. Буково-ялицеві ліси, рідкісні орхідеї, стежки з краєвидами і зубр — найбільший наземний ссавець Європи — за кілька кілометрів від котеджу. Розповідаємо, що це за парк, як відвідати зубрів і як вписати таку поїздку у відпочинок у Карпатах із сім’єю чи друзями.",
+          ],
+        },
+        {
+          h: "Що таке Вижницький національний парк",
+          p: [
+            "Національний природний парк «Вижницький» створили 30 серпня 1995 року. Він розташований у Вижницькому районі на заході Чернівецької області, а його адміністрація працює в селищі Берегомет. Парк тягнеться смугою між річками Черемош і Серет у Буковинських Карпатах; за даними різних джерел, його площа — від приблизно 8 до понад 11 тисяч гектарів, бо межі з часом розширювали.",
+            "Мигове лежить практично на краю парку, тож частина стежок, якими гуляють гості курорту, проходить його територією. Це не заповідник за парканом, а живий гірський ліс, у який можна вийти просто з села.",
+          ],
+        },
+        {
+          h: "Ліси, орхідеї і рись",
+          p: [
+            "Понад 95% території парку вкриті лісами, з них близько 60% — буково-ялицеві. Подекуди дерева сягають 40 метрів заввишки і 70–90 см у діаметрі, тож прогулянка тут нагадує похід старим храмом із колон.",
+            "У парку описано близько 960 видів судинних рослин, із них 40 занесені до Червоної книги України. Особлива гордість — орхідеї, зокрема надбородник безлистий, одна з найрідкісніших орхідей країни. Серед тварин — рись, бурий ведмідь, лісовий кіт, глухар, довгохвоста сова, вогняна саламандра і полоз лісовий. Загалом тут налічують 141 вид птахів і 52 види ссавців, а 62 види тварин парку є червонокнижними.",
+          ],
+        },
+        {
+          h: "Центр відтворення зубрів у Берегометі",
+          p: [
+            "Найпопулярніша точка парку для родин — центр відтворення зубрів у Берегометі, на вулиці Центральній. Це еколого-просвітницький і науковий центр, який займається відновленням популяції зубра на Буковині. Тварин тримають у вольєрі площею 1,6 гектара, обгородженому двометровим парканом.",
+            "Перший самець, вагою близько 800 кг, приїхав сюди з Хмільника на Вінниччині, згодом до нього придбали самицю. За даними путівника karpaty.rocks (оновлення 2025 року), самець на ім’я Лютий загинув, і в центрі залишилася зубриця Марта. У планах парку — вольєр на 80–100 гектарів для 10–15 тварин. Скільки зубрів живе в центрі саме зараз, краще уточнити перед поїздкою: інформація в путівниках швидко застаріває.",
+          ],
+        },
+        {
+          h: "Як відвідати зубрів",
+          p: [
+            "За даними того ж путівника, центр приймає відвідувачів з понеділка по п’ятницю з 9:00 до 18:00, а у вихідні екскурсії проводять за попередньою домовленістю. Квитки коштували символічні 10 грн для дорослих і 5 грн для дітей. Ці дані могли змінитися, тож перед поїздкою зателефонуйте до адміністрації парку в Берегометі.",
+            "Дістатися можна власним автомобілем або рейсовими автобусами з Чернівців. Поводьтеся біля вольєра спокійно: не годуйте тварину, не стукайте по огорожі й не підходьте ближче, ніж дозволяють працівники. Зубр виглядає флегматичним, але це дика тварина вагою з легковик. Найкращий час для візиту — ранок, коли тварини активніші, а відвідувачів менше.",
+          ],
+        },
+        {
+          h: "Зубри на Буковині: трохи історії",
+          p: [
+            "Зубрів завезли в буковинські ліси в 1960-х роках, і в середині 1990-х лісівники нараховували в дикій природі близько 200 тварин. Але браконьєрство й втрата спокійних місць зробили своє: станом на 2008 рік у регіоні лишалося близько 32 зубрів.",
+            "Відтоді на Буковині з’явилося кілька проєктів відновлення. Крім центру в Берегометі, Сторожинецьке лісове господарство облаштувало у заказнику «Зубровиця» вольєр на 80 гектарів: станом на 2021 рік там жили 10 дорослих тварин і 3 телят, які народилися вже у вольєрі. Тож розповідь про зубрів для дітей — це ще й історія про те, як люди виправляють власні помилки.",
+          ],
+        },
+        {
+          h: "Стежки парку поблизу Мигового",
+          p: [
+            "Поруч із Мигове парк має кілька коротких маркованих стежок. «Слідами графа Василька» — близько 3,3 км і година ходьби, підходить для дітей і старших родичів. Еко-стежка «Стіжок» — 3,5 км і близько 330 метрів набору висоти. «До вартових Недеї» веде на гору Малий Стіжок (782 м), до створеного у 2024 році музею просто неба: піщаникових мегалітів із сонячними знаками та петрогліфами й печери Довбуша.",
+            "Усі три стежки ми детально описали в статті «Маршрути біля Мигового: короткі походи, нацпарк і водоспади». А якщо їдете взимку, зазирніть у статтю «Мигове взимку без лиж: ковзанка, тюбінг, ліс і SPA» — там є поради, як гуляти засніженим лісом.",
+          ],
+        },
+        {
+          h: "Екоцентр і Музей природи",
+          p: [
+            "У Берегометі працює регіональний еколого-просвітницький центр парку, а в селі Зеленів — Музей природи. Це гарний варіант на дощовий день: діти побачать тварин і птахів, яких у лісі зустріти майже неможливо, і дізнаються, хто живе довкола хутора.",
+            "Графік роботи музеїв і центру може змінюватися, особливо у вихідні та свята, тож телефонуйте заздалегідь. Під час екскурсії не соромтеся питати працівників парку про сезонні маршрути: вони найкраще знають, куди варто піти саме зараз.",
+          ],
+        },
+        {
+          h: "Поради для поїздки й де зупинитися",
+          p: [
+            "Найзручніше поєднати зубрів і стежку в один день: зранку — центр у Берегометі, потім коротка прогулянка «Слідами графа Василька» чи «Стіжком», обід — уже в котеджі. Дотримуйтеся правил парку: не сходьте з маркованих стежок, не розпалюйте вогнищ поза облаштованими місцями і забирайте сміття з собою. Взимку беріть термос і накладки-шипи на взуття, а влітку — засіб від кліщів.",
+            "Після дня на природі приємно повернутися в тепло. На «Хуторі Солонець» два криті басейни працюють щодня з 08:00 до 22:00, є джакузі, сауна і чан на дровах — про чан домовляйтеся заздалегідь. Котеджі орендуються повністю й розраховані на 8–14 гостей, орієнтовна вартість — від 14 000 грн за добу за весь будинок; ціни на свята уточнюйте. Залиште заявку з датами й кількістю гостей — ми передзвонимо, підберемо котедж і підкажемо, як найкраще спланувати поїздку до зубрів.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "Vyzhnytsia National Park and the bison of Berehomet",
+      excerpt:
+        "Vyzhnytsia National Park and the bison centre in Berehomet: what the park is, how to visit the bison, which trails to walk near Myhove and what to know.",
+      body: [
+        {
+          p: [
+            "Vyzhnytsia National Park and the bison centre in Berehomet are probably the closest wild nature to Myhove that you can see in half a day. Beech and fir forests, rare orchids, trails with views and the European bison — Europe’s largest land mammal — just a few kilometres from your cottage. Here is what the park is, how to visit the bison and how to fit the trip into a Carpathian holiday with family or friends.",
+          ],
+        },
+        {
+          h: "What Vyzhnytsia National Park is",
+          p: [
+            "Vyzhnytskyi National Nature Park was established on 30 August 1995. It lies in Vyzhnytsia district in the west of Chernivtsi region, and its administration is based in the town of Berehomet. The park stretches as a belt between the Cheremosh and Siret rivers in the Bukovynian Carpathians; sources give its area as anything from about 8,000 to over 11,000 hectares, as its boundaries have been extended over time.",
+            "Myhove sits practically on the edge of the park, so some of the trails resort guests walk pass through it. This is not a nature reserve behind a fence, but a living mountain forest you can walk into straight from the village.",
+          ],
+        },
+        {
+          h: "Forests, orchids and lynx",
+          p: [
+            "More than 95% of the park is forest, about 60% of it beech and fir. In places the trees reach 40 metres in height and 70–90 cm in diameter, so a walk here feels like strolling through an old temple of columns.",
+            "Around 960 species of vascular plants have been recorded in the park, 40 of them listed in the Red Book of Ukraine. Its particular pride is orchids, including the ghost orchid, one of the rarest orchids in the country. Animals include the lynx, brown bear, wildcat, capercaillie, Ural owl, fire salamander and Aesculapian snake. In total there are 141 bird species and 52 mammal species, and 62 of the park’s animal species are in the Red Book.",
+          ],
+        },
+        {
+          h: "The bison breeding centre in Berehomet",
+          p: [
+            "The park’s most popular spot for families is the European bison breeding centre in Berehomet, on Tsentralna Street. It is an environmental education and research centre working to restore the bison population in Bukovyna. The animals live in a 1.6-hectare enclosure behind a two-metre fence.",
+            "The first bull, weighing about 800 kg, came from Khmilnyk in Vinnytsia region, and a cow was bought later. According to the karpaty.rocks guide (updated in 2025), the bull, Liutyi, has died, and the cow Marta remains at the centre. The park plans an 80–100-hectare enclosure for 10–15 animals. How many bison live at the centre right now is best checked before your trip: guidebook information goes out of date quickly.",
+          ],
+        },
+        {
+          h: "How to visit the bison",
+          p: [
+            "According to the same guide, the centre welcomes visitors Monday to Friday from 9:00 to 18:00, with weekend tours by prior arrangement. Tickets cost a symbolic UAH 10 for adults and UAH 5 for children. This may have changed, so call the park administration in Berehomet before you go.",
+            "You can get there by car or by regular bus from Chernivtsi. Stay calm by the enclosure: do not feed the animal, do not bang on the fence and do not go closer than the staff allow. A bison looks placid, but it is a wild animal as heavy as a car. The best time to visit is the morning, when the animals are more active and there are fewer visitors.",
+          ],
+        },
+        {
+          h: "Bison in Bukovyna: a little history",
+          p: [
+            "Bison were brought to the Bukovynian forests in the 1960s, and in the mid-1990s foresters counted about 200 animals in the wild. But poaching and the loss of quiet habitat took their toll: by 2008 only about 32 bison remained in the region.",
+            "Since then several restoration projects have appeared in Bukovyna. Besides the Berehomet centre, the Storozhynets forestry enterprise set up an 80-hectare enclosure in the Zubrovytsia reserve: as of 2021 it held 10 adult animals and 3 calves born in the enclosure. So the bison story for children is also a story about people putting their own mistakes right.",
+          ],
+        },
+        {
+          h: "Park trails near Myhove",
+          p: [
+            "Near Myhove the park has several short waymarked trails. “In the Footsteps of Count Wassilko” is about 3.3 km and an hour’s walk, suitable for children and older relatives. The Stizhok nature trail is 3.5 km with about 330 metres of ascent. “To the Guardians of Nedeia” leads up Malyi Stizhok (782 m) to an open-air museum created in 2024: sandstone megaliths with solar signs and petroglyphs, plus Dovbush Cave.",
+            "We described all three trails in detail in “Trails near Myhove: short hikes, a national park and waterfalls”. If you are travelling in winter, see “Myhove in winter without skiing: skating, tubing and a spa” for tips on walking in the snowy forest.",
+          ],
+        },
+        {
+          h: "The eco-centre and the Nature Museum",
+          p: [
+            "Berehomet is home to the park’s regional environmental education centre, and the village of Zeleniv has a Nature Museum. It is a good option for a rainy day: children will see animals and birds that are almost impossible to meet in the forest and learn who lives around the farmstead.",
+            "Opening hours of the museums and the centre may change, especially at weekends and on holidays, so call ahead. On a tour, do not hesitate to ask park staff about seasonal routes: they know best where it is worth going right now.",
+          ],
+        },
+        {
+          h: "Tips for the trip and where to stay",
+          p: [
+            "It is easiest to combine the bison and a trail in one day: the Berehomet centre in the morning, then a short walk on the Count Wassilko or Stizhok trail, and lunch back at the cottage. Follow the park rules: stay on marked trails, do not light fires outside designated places and take your rubbish with you. In winter bring a flask and traction spikes for your boots; in summer, tick repellent.",
+            "After a day outdoors it is lovely to come back to the warmth. Hutir Solonets has two indoor pools open daily from 08:00 to 22:00, a jacuzzi, a sauna and a wood-fired hot tub — arrange the hot tub in advance. The cottages are rented as a whole and sleep 8–14 guests; the indicative price is from UAH 14,000 per night for the whole cottage; please confirm holiday prices. Leave a request with your dates and number of guests — we will call you back, choose a cottage and help you plan your trip to the bison.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "bukovyna-waterfalls-day-trip",
+    date: "2026-11-30",
+    cover: "/assets/form-bg.jpg",
+    uk: {
+      title: "Водоспади Буковини за один день: Сіручок, Сич і Гуки",
+      excerpt:
+        "Водоспади Буковини за один день із Мигового: Сіручок у Товарниці, Сич, Середній і Великий Гук у Розтоках. Маршрут, відстані, поради взимку й улітку.",
+      body: [
+        {
+          p: [
+            "Водоспади Буковини за один день — одна з найкращих поїздок, яку можна вписати у відпочинок у Мигове. За якихось пів години дороги на вас чекає ціла долина водоспадів: невеликий затишний Сіручок і каскад Смугарських водоспадів у Розтоках, де Сич, Середній і Великий Гук розташовані на одній стежці. Розповідаємо, як скласти маршрут, скільки часу закласти і що взяти з собою.",
+          ],
+        },
+        {
+          h: "Де це і як доїхати",
+          p: [
+            "Обидві локації лежать на південний захід від Мигового, у бік Путили. Водоспад Сіручок — у селі Товарниця, приблизно за 13–16 км від Мигового залежно від точки старту. Смугарські, або Буковинські, водоспади — у селі Розтоки, близько 17 км від Вижниці та 32 км від Путили; від Сіручка до них трохи більше 3 км.",
+            "Найзручніше їхати власним автомобілем. Початок стежки до Смугарських водоспадів — у східній частині Розток, біля мосту через річку Смугар на трасі Р-62. Якщо ви без машини, Розтоки лежать на маршруті автобусів Чернівці — Путила, але з дітьми й рюкзаками автомобіль або таксі значно зручніші.",
+          ],
+        },
+        {
+          h: "Сіручок у Товарниці",
+          p: [
+            "Сіручок — невеликий водоспад, заввишки близько 2,5 метра, але саме цим він і добрий: до нього легко дійти, а сама місцина тиха й мальовнича. Це гарна перша зупинка дня, особливо з малими дітьми чи старшими родичами, яким не хочеться довго йти вгору.",
+            "Закладайте на Сіручок близько години разом із фотографіями. Пам’ятайте, що це дикий ліс: у довколишніх лісах живуть бурі ведмеді й гадюки, тож тримайтеся стежки, не відпускайте дітей далеко і не залишайте їжу.",
+          ],
+        },
+        {
+          h: "Смугарські водоспади: що входить у каскад",
+          p: [
+            "Річка Смугар — права притока Черемошу. На її відрізку завдовжки близько 3 км, де стежка піднімається приблизно на 240 метрів, розташовані вісім водоспадів заввишки від 3 до 19 метрів: Ковбер, Сич, Нижній Гук, Ворота, Середній Гук, Великий Гук, Підверхній і Верхній Гук. Після сильних дощів місцеві налічують і понад десять.",
+            "Кільцевий маршрут Розтоки — водоспади — Розтоки займає близько 6 км із набором і спуском по 200 метрів, на нього варто закласти 2–3 години. Стежка позначена жовтим маркуванням: спершу йде гравійною дорогою, далі — лісовою стежкою з переходами через річку. Каскад входить до місцевого ландшафтного заказника площею 38,5 гектара, тож поводьтеся тут як у гостях.",
+          ],
+        },
+        {
+          h: "Сич і Середній Гук",
+          p: [
+            "Перший водоспад — лише за 5 хвилин від дороги, тож навіть коротка зупинка вже дає враження. Сич, заввишки близько 10–11 метрів, стоїть на лівій притоці Смугару, приблизно за 200 метрів від її гирла, — це, мабуть, найфотогенічніший водоспад каскаду.",
+            "Середній Гук спадає трьома каскадами загальною висотою близько 11 метрів і лежить менш ніж за кілометр від Сича. До нього доводиться підніматися крутим схилом, тож саме тут варто оцінити сили: якщо хтось утомився, цілком можна зробити привал і повернутися вниз.",
+          ],
+        },
+        {
+          h: "Великий Гук — для витривалих",
+          p: [
+            "Великий Гук — найвищий водоспад каскаду, майже 19 метрів. Він розташований приблизно за 3 км від дороги з набором висоти близько 130 метрів, тож це вже повноцінна прогулянка, а не «вийти з машини і подивитися». Нагорода — справді вражаюча стіна води, особливо навесні.",
+            "Для тих, хто хоче цілий день у горах, є довша петля завдовжки близько 12 км через скелі Протяте каміння і Соколине око: 5–6 годин і близько 460 метрів набору. Такий маршрут плануйте лише в сухий день, зі світлом у запасі і з кимось, хто вже ходив у Карпатах.",
+          ],
+        },
+        {
+          h: "Коли їхати: весна, літо, зима",
+          p: [
+            "Найповноводніші водоспади навесні, під час танення снігу, і після рясних дощів. Влітку тут приємно сховатися від спеки, а восени жовто-червоний ліс робить кожне фото листівкою. Взимку в морози водоспади часто замерзають у крижані скульптури — це зовсім інша, казкова картина.",
+            "Але кожен сезон має свої ризики. Під час повеней і злив переходи через річку стають небезпечними, а взимку каміння біля води вкривається льодом. Узимку обирайте нижні водоспади біля дороги, не ступайте на лід над водою і повертайтеся засвітла: у грудні темніє ще до п’ятої вечора.",
+          ],
+        },
+        {
+          h: "Що взяти з собою",
+          p: [
+            "Непромокальне взуття з глибоким протектором — головне. Узимку додайте накладки-шипи, у будь-який сезон — запасні шкарпетки, дощовик, воду, перекус і заряджений телефон. Трекінгові палиці дуже допомагають на переходах через річку і на крутому підйомі до Середнього Гука.",
+            "Плату за вхід у джерелах, якими ми користувалися, не згадано, але на місці можуть діяти збори чи платний паркінг — майте при собі готівку. Скажіть рідним, куди йдете, і не покладайтеся лише на мобільний зв’язок: у долинах він буває слабким.",
+          ],
+        },
+        {
+          h: "План дня з Мигового",
+          p: [
+            "Виїжджайте після сніданку: спершу Сіручок, далі Розтоки — Ковбер, Сич і Середній Гук. Якщо сили є, продовжте до Великого Гука, якщо ні — пообідайте дорогою і повертайтеся на хутір. Увечері найкраще відновлюють сили теплий басейн і чан: на «Хуторі Солонець» два криті басейни працюють щодня з 08:00 до 22:00, а ще є джакузі, сауна і чан на дровах, про який варто домовитися заздалегідь. Про інші прогулянки поруч читайте в статті «Маршрути біля Мигового: короткі походи, нацпарк і водоспади».",
+            "Котеджі хутора орендуються повністю й розраховані на 8–14 гостей, орієнтовна вартість — від 14 000 грн за добу за весь будинок; ціни на свята й сезонні дати уточнюйте під час бронювання. Залиште заявку з датами й кількістю гостей — ми передзвонимо, підберемо котедж і підкажемо, як найкраще поєднати водоспади з відпочинком у Карпатах.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "Bukovyna waterfalls in one day: Siruchok, Sych and the Huks",
+      excerpt:
+        "Bukovyna waterfalls in one day from Myhove: Siruchok in Tovarnytsia, Sych, Middle and Great Huk in Roztoky. Route, distances, winter and summer tips.",
+      body: [
+        {
+          p: [
+            "The Bukovyna waterfalls in one day are one of the best trips to fit into a holiday in Myhove. About half an hour’s drive away is a whole valley of waterfalls: the small, cosy Siruchok and the cascade of the Smuharski waterfalls in Roztoky, where Sych, the Middle Huk and the Great Huk lie on a single trail. Here is how to plan the route, how much time to allow and what to bring.",
+          ],
+        },
+        {
+          h: "Where they are and how to get there",
+          p: [
+            "Both spots lie south-west of Myhove, towards Putyla. Siruchok waterfall is in the village of Tovarnytsia, about 13–16 km from Myhove depending on where you start. The Smuharski, or Bukovynian, waterfalls are in the village of Roztoky, about 17 km from Vyzhnytsia and 32 km from Putyla; from Siruchok it is just over 3 km.",
+            "A car is the easiest option. The trail to the Smuharski waterfalls starts in the eastern part of Roztoky, by the bridge over the Smuhar river on the R-62 road. Without a car, Roztoky is on the Chernivtsi–Putyla bus route, but with children and backpacks a car or taxi is much more convenient.",
+          ],
+        },
+        {
+          h: "Siruchok in Tovarnytsia",
+          p: [
+            "Siruchok is a small waterfall, about 2.5 metres high, but that is exactly its charm: it is easy to reach and the spot is quiet and picturesque. It makes a good first stop of the day, especially with small children or older relatives who do not want a long climb.",
+            "Allow about an hour for Siruchok, photos included. Remember that this is wild forest: brown bears and adders live in the surrounding woods, so stay on the path, keep children close and do not leave food behind.",
+          ],
+        },
+        {
+          h: "The Smuharski waterfalls: what the cascade includes",
+          p: [
+            "The Smuhar is a right tributary of the Cheremosh. Along a stretch of about 3 km, where the trail climbs about 240 metres, there are eight waterfalls from 3 to 19 metres high: Kovber, Sych, Lower Huk, Vorota, Middle Huk, Great Huk, Pidverkhnii Huk and Upper Huk. After heavy rain locals count more than ten.",
+            "The loop from Roztoky to the waterfalls and back is about 6 km with 200 metres up and down; allow 2–3 hours. The trail is marked in yellow: first a gravel road, then a forest path with river crossings. The cascade is part of a 38.5-hectare local landscape reserve, so behave as a guest here.",
+          ],
+        },
+        {
+          h: "Sych and the Middle Huk",
+          p: [
+            "The first waterfall is only 5 minutes from the road, so even a short stop is rewarding. Sych, about 10–11 metres high, is on a left tributary of the Smuhar, around 200 metres from its mouth, and is probably the most photogenic waterfall in the cascade.",
+            "The Middle Huk falls in three cascades with a total height of about 11 metres and is less than a kilometre from Sych. Reaching it means climbing a steep slope, so this is the place to judge your energy: if someone is tired, it is perfectly fine to rest and head back down.",
+          ],
+        },
+        {
+          h: "The Great Huk, for the fit",
+          p: [
+            "The Great Huk is the highest waterfall of the cascade, almost 19 metres. It is about 3 km from the road with roughly 130 metres of ascent, so this is a proper walk rather than “hop out of the car and look”. The reward is a truly impressive wall of water, especially in spring.",
+            "For a full day in the mountains there is a longer loop of about 12 km via the Protiate Kaminnia and Sokoline Oko rocks: 5–6 hours and about 460 metres of ascent. Plan it only for a dry day, with daylight to spare and with someone who has hiked in the Carpathians before.",
+          ],
+        },
+        {
+          h: "When to go: spring, summer, winter",
+          p: [
+            "The waterfalls are fullest in spring, when the snow melts, and after heavy rain. In summer they are a pleasant escape from the heat, and in autumn the yellow and red forest turns every photo into a postcard. In frosty winter weather the falls often freeze into ice sculptures — a completely different, fairy-tale picture.",
+            "Every season has its risks, though. During floods and downpours the river crossings become dangerous, and in winter the stones by the water are covered in ice. In winter choose the lower waterfalls near the road, do not step onto ice over water and head back in daylight: in December it gets dark before five in the evening.",
+          ],
+        },
+        {
+          h: "What to bring",
+          p: [
+            "Waterproof footwear with a deep tread is the key item. In winter add traction spikes; in any season bring spare socks, a rain jacket, water, snacks and a charged phone. Trekking poles help a lot on the river crossings and on the steep climb to the Middle Huk.",
+            "The sources we used do not mention an entrance fee, but there may be local charges or paid parking, so carry some cash. Tell someone where you are going and do not rely on mobile signal alone: it can be weak in the valleys.",
+          ],
+        },
+        {
+          h: "A day plan from Myhove",
+          p: [
+            "Set off after breakfast: Siruchok first, then Roztoky — Kovber, Sych and the Middle Huk. If you have energy left, continue to the Great Huk; if not, stop for lunch on the way and head back to the farmstead. In the evening nothing restores you like a warm pool and the hot tub: Hutir Solonets has two indoor pools open daily from 08:00 to 22:00, plus a jacuzzi, a sauna and a wood-fired hot tub, which is best arranged in advance. For other walks nearby, see “Trails near Myhove: short hikes, a national park and waterfalls”.",
+            "The farmstead’s cottages are rented as a whole and sleep 8–14 guests; the indicative price is from UAH 14,000 per night for the whole cottage; please confirm holiday and seasonal prices when you book. Leave a request with your dates and number of guests — we will call you back, choose a cottage and help you combine the waterfalls with a relaxing Carpathian break.",
+          ],
+        },
+      ],
+    },
+  },
+  {
     slug: "constitution-day-summer-carpathians",
     date: "2026-11-23",
     cover: "/assets/pool-outdoor-1.jpg",
