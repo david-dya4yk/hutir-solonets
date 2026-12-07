@@ -19,6 +19,429 @@ export type BlogPost = {
 
 export const BLOG_POSTS: readonly BlogPost[] = [
   {
+    slug: "mahura-lunhul-peaks",
+    date: "2026-12-07",
+    cover: "/assets/cottage-1-2.jpg",
+    uk: {
+      title: "Вершини біля Мигового: похід на Магуру і Лунгул",
+      excerpt:
+        "Магура (1313 м) і Лунгул (1377 м) — найближчі справжні вершини біля Мигового. Як дістатися, коли йти, прикордонна смуга і чим замінити похід узимку.",
+      body: [
+        {
+          p: [
+            "Вершини біля Мигового — це не лише невеликий Стіжок над курортом. За пів години дороги на південь, над селом Долішній Шепіт, піднімаються Магура (1313 м) і Лунгул (1377 м) — дві гори, з яких відкриваються хвилі Буковинських Карпат. Розповідаємо, що це за вершини, як до них дістатися, коли варто йти і що врахувати, щоб похід був безпечним.",
+          ],
+        },
+        {
+          h: "Магура: гора над перевалом Шурдин",
+          p: [
+            "Магура (часто пишуть Маґура) — гора заввишки 1313 метрів у Покутсько-Буковинських Карпатах, на хребті Довгий Грунь. Вона стоїть на південь від села Долішній Шепіт, приблизно за 4,4 км від нього, і здіймається просто біля перевалу Шурдин (1173 м). Від Мигового до неї близько 23 км.",
+            "Слово «магура» в Карпатах означає окрему високу гору, тому вершин із такою назвою багато — є Магура біля Татарова, біля Славського, у Польщі. У навігаторі шукайте саме Маґуру у Вижницькому районі, біля Шепота, щоб не прокласти маршрут в іншу область.",
+          ],
+        },
+        {
+          h: "Лунгул: найвища точка цього хребта",
+          p: [
+            "Лунгул (або Лунгуль) — вершина заввишки 1377,4 метра на межі колишніх Вижницького і Путильського районів. До неї близько 7,7 км від Долішнього Шепота і приблизно 25 км від Мигового. Обидві гори розташовані недалеко одна від одної, приблизно за 4 км від перевалу Шурдин, тож досвідчені туристи іноді поєднують їх в одному поході.",
+            "Інколи Лунгул називають найвищою точкою «цієї частини Карпат», але це не найвища гора Буковини. Першість належить Яровиці (1586,9 м) у Черемоському нацпарку. Для походу від Мигового Лунгул — просто найвища з близьких вершин.",
+          ],
+        },
+        {
+          h: "Як дістатися до старту",
+          p: [
+            "Дорога з Мигового веде через Берегомет на Долішній Шепіт. До села — асфальт, далі ґрунтова дорога через перевал Шурдин на Руську, яка працює лише з весни до осені. Ділянку Долішній Шепіт — Руська закрили на зиму з 1 листопада 2026 до 30 квітня 2027 року, тож у цей сезон під’їхати до перевалу не вийде.",
+            "Для дуже витривалих є варіант пішки: маршрут «Мигове — Долішній Шепіт» має близько 20 км, приблизно 8 годин ходу і 510 метрів набору висоти. Але це повний день лише в один бік, тому більшості зручніше доїхати автомобілем до Шепота й починати підйом звідти.",
+          ],
+        },
+        {
+          h: "Маршрут і орієнтування",
+          p: [
+            "На Магуру й Лунгул немає такої облаштованої стежки з інформаційними стендами, як на еко-маршрутах довкола Мигового. Тож завантажте офлайн-карту або GPS-трек заздалегідь, бо мобільний зв’язок у горах буває нестабільним. Довжину й час підйому оцінюйте за трековою картою і з запасом: лісові дороги після дощів розмиваються, а на полонинах легко загубити стежку в тумані.",
+            "Виходьте зранку, щоб повернутися до сутінків. Розкажіть рідним, куди йдете і коли плануєте повернутися. А перед виходом зареєструйте групу в ДСНС: це можна зробити на сайті Чернівецького управління, у застосунку «Порятунок» або в найближчому підрозділі. Вкажіть маршрут, час, кількість людей і контакти.",
+          ],
+        },
+        {
+          h: "Прикордонна смуга: перевірте заздалегідь",
+          p: [
+            "У Чернівецькій області діє п’ятикілометрова прикордонна смуга, і для перебування в ній потрібен безкоштовний дозвіл прикордонників. Серед населених пунктів, що належать до відділу «Селятин», є Шепіт, Сарата і Руська. Дозвіл оформлюють через електронну пошту прикордонного загону, а розгляд може тривати до 10 днів, тож подавайте заявку щонайменше за два тижні до поїздки.",
+            "Ми не змогли знайти однозначних даних, чи потрапляють самі вершини в смугу, тому перевіряйте свій маршрут у прикордонників перед виходом. Узимку, з 1 листопада до 31 березня, в’їзд до смуги дозволений лише з 08:00 до 16:00. Чоловікам 18–60 років варто мати при собі військово-облікові документи.",
+          ],
+        },
+        {
+          h: "Коли йти: найкращий сезон",
+          p: [
+            "Оптимальний час для Магури й Лунгулу — з кінця травня до жовтня, коли відкрита дорога через Шурдин, а день досить довгий. Влітку найдовший світловий день, восени — найкрасивіше: ліси горять жовтим і червоним, а вранці долини затягує туманом.",
+            "Узимку ці вершини — справа для підготовлених груп зі спорядженням. Глибокий сніг, ранні сутінки і закрита дорога роблять похід значно довшим і небезпечнішим. Гірські рятувальники в сильні снігопади прямо закликають не ходити в гори: так було, наприклад, у січні 2026 року. Тож якщо приїжджаєте взимку, лишіть вершини на літо.",
+          ],
+        },
+        {
+          h: "Що робити взимку замість вершин",
+          p: [
+            "Біля самого Мигового є три марковані стежки, які взимку перетворюються на тихі засніжені прогулянки: «Слідами графа Василька» (3,3 км, близько години), «Стіжок» (3,5 км, півтори години) і «До вартових Недеї» (5,4 км, близько двох годин) до музею просто неба на Малому Стіжку. Детально про них — у статті «Маршрути біля Мигового: короткі походи, нацпарк і водоспади».",
+            "А якщо хочеться зими без лиж і великих походів, загляньте в статтю «Мигове взимку без лиж: ковзанка, тюбінг, ліс і SPA». Для тих, хто планує серйозний маршрут улітку, є дводенні стежки Черемоського нацпарку від Шепота на Томнатик (1565 м) і Яровицю.",
+          ],
+        },
+        {
+          h: "Що взяти і де відпочити після",
+          p: [
+            "Базовий набір для гірського дня: трекінгове взуття з протектором, одяг шарами, дощовик, шапка навіть улітку, 1,5–2 літри води на людину, перекус, ліхтарик, павербанк, аптечка й документи. Погода на висоті понад 1300 метрів змінюється за годину, тож теплий шар потрібен у будь-який сезон.",
+            "Після цілого дня на хребті найкраще повернутися в тепло. На «Хуторі Солонець» два криті басейни працюють щодня з 08:00 до 22:00, а ще є джакузі, сауна і чан на дровах — про чан варто домовитися заздалегідь. Котеджі на 8–14 гостей орендуються повністю, тож уся група відпочиває під одним дахом. Залиште заявку з датами й кількістю гостей — ми передзвонимо, підберемо котедж і підкажемо, які маршрути найкращі саме у ваш сезон.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "Peaks near Myhove: hiking Mahura and Lunhul",
+      excerpt:
+        "Mahura (1,313 m) and Lunhul (1,377 m) are the nearest real peaks to Myhove. How to get there, when to go, the border zone and what to do instead in winter.",
+      body: [
+        {
+          p: [
+            "The peaks near Myhove are more than the small Stizhok above the resort. Half an hour’s drive south, above the village of Dolishnii Shepit, rise Mahura (1,313 m) and Lunhul (1,377 m) — two mountains with views over the waves of the Bukovynian Carpathians. Here is what these peaks are, how to reach them, when to go and what to keep in mind for a safe hike.",
+          ],
+        },
+        {
+          h: "Mahura: the mountain above Shurdyn pass",
+          p: [
+            "Mahura (also spelled Magura) is a 1,313-metre mountain in the Pokuttia-Bukovyna Carpathians, on the Dovhyi Hrun ridge. It stands south of Dolishnii Shepit, about 4.4 km from the village, and rises right next to Shurdyn pass (1,173 m). It is roughly 23 km from Myhove.",
+            "In the Carpathians “magura” simply means a prominent high mountain, so there are many peaks with this name — near Tatariv, near Slavske, in Poland. In your navigation app, look for the Mahura in Vyzhnytsia district near Shepit, so you do not end up routing to another region.",
+          ],
+        },
+        {
+          h: "Lunhul: the high point of the ridge",
+          p: [
+            "Lunhul (also Lunhul’) is a 1,377.4-metre summit on the boundary of the former Vyzhnytsia and Putyla districts. It is about 7.7 km from Dolishnii Shepit and around 25 km from Myhove. The two mountains are close to each other, each about 4 km from Shurdyn pass, so experienced hikers sometimes combine them in one outing.",
+            "Lunhul is sometimes called the highest point of “this part of the Carpathians”, but it is not the highest mountain in Bukovyna. That title belongs to Yarovytsia (1,586.9 m) in Cheremoskyi National Park. For a hike from Myhove, Lunhul is simply the highest of the nearby peaks.",
+          ],
+        },
+        {
+          h: "Getting to the trailhead",
+          p: [
+            "The road from Myhove runs through Berehomet to Dolishnii Shepit. It is asphalt as far as the village, then a gravel road continues over Shurdyn pass to Ruska, open only from spring to autumn. The Dolishnii Shepit – Ruska section is closed for the winter from 1 November 2026 to 30 April 2027, so this season you cannot drive up to the pass.",
+            "For very fit walkers there is an on-foot option: the Myhove – Dolishnii Shepit route is about 20 km, roughly 8 hours and 510 metres of ascent. But that is a full day one way, so most people prefer to drive to Shepit and start the climb from there.",
+          ],
+        },
+        {
+          h: "Route and navigation",
+          p: [
+            "Mahura and Lunhul do not have a fully equipped trail with information boards like the nature trails around Myhove. Download an offline map or a GPS track in advance, as mobile coverage in the mountains can be patchy. Estimate distance and climbing time from a trail map and add a margin: forest roads wash out after rain, and on the meadows it is easy to lose the path in fog.",
+            "Set off in the morning so you are back before dusk. Tell your family where you are going and when you plan to return. Before you go, register your group with the State Emergency Service (DSNS): you can do it on the Chernivtsi DSNS website, in the “Poriatunok” app or at the nearest unit. Give your route, times, group size and contacts.",
+          ],
+        },
+        {
+          h: "The border zone: check in advance",
+          p: [
+            "Chernivtsi region has a five-kilometre border strip, and staying in it requires a free permit from the border guards. Shepit, Sarata and Ruska are among the settlements covered by the Seliatyn border unit. You apply for the permit by email to the border detachment, and processing can take up to 10 days, so apply at least two weeks before your trip.",
+            "We could not find clear information on whether the summits themselves lie inside the strip, so check your route with the border guards before setting out. In winter, from 1 November to 31 March, entry to the strip is allowed only from 08:00 to 16:00. Men aged 18–60 should carry their military registration documents.",
+          ],
+        },
+        {
+          h: "When to go: the best season",
+          p: [
+            "The best time for Mahura and Lunhul is from late May to October, when the road over Shurdyn is open and the days are long. Summer gives the longest days; autumn is the most beautiful, with forests turning yellow and red and morning mist filling the valleys.",
+            "In winter these peaks are for experienced groups with proper gear. Deep snow, early dusk and the closed road make the hike much longer and riskier. During heavy snowfall mountain rescuers explicitly ask people to stay out of the mountains, as they did in January 2026. So if you are coming in winter, save the summits for summer.",
+          ],
+        },
+        {
+          h: "What to do in winter instead",
+          p: [
+            "Right by Myhove there are three waymarked trails that become quiet snowy walks in winter: “In the Footsteps of Count Wassilko” (3.3 km, about an hour), Stizhok (3.5 km, an hour and a half) and “To the Guardians of Nedeia” (5.4 km, about two hours) to the open-air museum on Malyi Stizhok. More on them in “Trails near Myhove: short hikes, a national park and waterfalls”.",
+            "If you want a winter break without skis or big hikes, have a look at “Myhove in winter without skiing: skating, tubing and a spa”. And for a serious summer route, Cheremoskyi National Park has two-day trails from Shepit to Tomnatyk (1,565 m) and Yarovytsia.",
+          ],
+        },
+        {
+          h: "What to bring and where to rest afterwards",
+          p: [
+            "The basics for a mountain day: hiking boots with a good tread, layers, a rain jacket, a hat even in summer, 1.5–2 litres of water per person, snacks, a torch, a power bank, a first-aid kit and your documents. Weather above 1,300 metres can change within an hour, so carry a warm layer in any season.",
+            "After a full day on the ridge, the best thing is to come back to the warmth. At Hutir Solonets two indoor pools are open daily from 08:00 to 22:00, and there is also a jacuzzi, a sauna and a wood-fired hot tub — book the hot tub in advance. Cottages for 8–14 guests are rented as a whole, so the entire group stays under one roof. Leave a request with your dates and number of guests — we will call you back, find a cottage and suggest the best routes for your season.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "bukovynian-cuisine",
+    date: "2026-12-07",
+    cover: "/assets/cottage-3-kitchen.jpg",
+    uk: {
+      title: "Буковинська кухня: що скуштувати в Карпатах",
+      excerpt:
+        "Буковинська кухня: банош і кулеша, мамалиґа й малай, гуцульський борщ, бринза, голубці та страви Святвечора. Що скуштувати і що приготувати в котеджі.",
+      body: [
+        {
+          p: [
+            "Буковинська кухня — одна з найцікавіших в Україні, бо тут століттями жили поруч українці й гуцули, румуни й молдовани, євреї, поляки та німці. У горах довкола Вижниці й Путили готують гуцульські страви з кукурудзяного борошна, бринзи й грибів, а ближче до Чернівців і Сторожинця — мамалиґу, малай і капусняк із румунським та бессарабським корінням. Розповідаємо, що варто скуштувати на Буковині і що легко приготувати самим у котеджі.",
+          ],
+        },
+        {
+          h: "Банош і кулеша: гуцульська класика",
+          p: [
+            "Банош — головна страва карпатських гір. Це дрібна кукурудзяна крупа, яку варять на сметані або вершках із невеликою кількістю води 25–35 хвилин, постійно помішуючи. Подають із бринзою і шкварками, часто ще з цибулею та грибами. Буває пісний банош із грибами, із зеленню, з копченим м’ясом і навіть солодкий — із бринзою та медом. За гуцульським повір’ям, справжній банош має готувати чоловік.",
+            "Кулеша — простіша родичка баношу: кукурудзяну крупу варять на воді, доки маса не загусне, а потім ріжуть ниткою на шматки. Її їдять із бринзою, салом або сметаною. Ситно, дешево і дуже по-гірськи — саме те після прогулянки на морозі.",
+          ],
+        },
+        {
+          h: "Мамалиґа, малай і точя",
+          p: [
+            "Мамалиґа — теж страва з кукурудзяної крупи, і любов до неї в частині Буковини пов’язують із молдовською кулінарною традицією. Її подають як гарнір до м’яса, грибів чи бринзи замість хліба.",
+            "Малай — запечений пиріг із кукурудзяного і пшеничного борошна на кисляку з яйцями, часто з вишнями. Етнограф Микола Шкрибляк записав його рецепт у Старій Красношорі й називає малай переважно румунською та молдовською національною стравою. А в Сторожинецькому районі готують точю, або тоцю: терту картоплю з яйцями й сметаною запікають і подають із маслом, шкварками чи сметаною.",
+          ],
+        },
+        {
+          h: "Бринза, будз, вурда і гуслянка",
+          p: [
+            "Карпатські сири — окрема тема. Бринза солона й пружна, її кришать у банош, вареники й салати. Будз — молодий сир, з якого потім роблять бринзу. Вурду отримують із сироватки, що лишається після сироваріння, а жентиця — це вже те, що лишається після вурди. Гуслянка — гуцульський кисломолочний напій: молоко кип’ятять, остуджують до температури тіла й заквашують.",
+            "Гуцульська бринза має статус географічного зазначення в Україні — її виготовляють з овечого й коров’ячого молока за давніми правилами. Купувати сир краще на ринку у місцевих господарів: там його можна скуштувати перед покупкою.",
+          ],
+        },
+        {
+          h: "Борщ і капусняк",
+          p: [
+            "Гуцульський борщ на Буковині відрізняється від київського. У селі Багна біля Вижниці його варять на квашеному буряку з копченими реберцями, квасолею, картоплею та капустою, приправляють сушеним кропом і чебрецем, а наприкінці додають квашений помідор. Традиційно — на дров’яній плиті, яку тут називають шпаргатом. До речі, культуру приготування українського борщу ЮНЕСКО внесло до списку нематеріальної культурної спадщини.",
+            "На півночі краю знають капусняк по-бессарабськи: свинячі реберця, квашена капуста, гриби, картопля, пшоно і сметана, запечені в глиняному горщику. Це густа страва, яка може бути і першою, і другою водночас.",
+          ],
+        },
+        {
+          h: "Голубці, вареники і гриби",
+          p: [
+            "Голубці на Буковині загортають і у свіже, і у квашене капустяне листя, а начинка залежить від села й нагоди: рис із грибами, у гуцульських селах — кукурудзяна крупа. Вареники, які тут часто називають пирогами, ліплять із картоплею, капустою, солоним чи солодким сиром, грибами, маком.",
+            "Грибна юшка — з сушених грибів, підсмаженого борошна й цибулі; взимку вона особливо доречна. Серед святкових страв згадують і короп, обсмажений у кукурудзяному борошні, і нáчинку — святкову м’ясну страву. А фарширована риба потрапила в буковинську кухню з єврейської традиції і досі подається на весіллях і хрестинах.",
+          ],
+        },
+        {
+          h: "Святвечір по-буковинськи",
+          p: [
+            "Залежно від парафії, у селах Буковини Різдво святкують 25 грудня або 7 січня. Основа святвечірнього столу — кутя з пшениці, маку, меду й горіхів та узвар. Далі господині ставлять пісний борщ, вареники з капустою, картоплею чи грибами, гриби, тушковану капусту, голубці, квасолю, горох і пампушки. За традицією страв має бути дванадцять, і часто їх навіть бракує, тож на стіл додають соління, колач або хліб.",
+            "Рибу на Святвечір готують часто, хоча піст суворий і церква її не благословляє. Колядників на Буковині зустрічають столом зі свічкою й колачем. За даними Суспільного, повний святвечірній стіл у Чернівцях у грудні 2025 року коштував орієнтовно 2000 грн. Про зимові свята краю ми писали в статті «Різдво та Маланка на Буковині: де побачити свято і що варто знати».",
+          ],
+        },
+        {
+          h: "Де купити продукти",
+          p: [
+            "Найбільший вибір — у Чернівцях. Калинівський ринок розташований приблизно за 3 км на північ від центру, до нього їздять маршрутки від вокзалу. На Центральному ринку купують продукти до святкового столу. Агропродовольчі ринки є також у Вижниці й Путилі — дні й години роботи уточнюйте на місці.",
+            "Що варто взяти дорогою: кукурудзяну крупу на банош, бринзу, сушені гриби, квашену капусту чи буряк, домашню сметану й шкварки. Більшість цих продуктів добре переносить дорогу, а вдома нагадуватиме про поїздку.",
+          ],
+        },
+        {
+          h: "Готуємо буковинські страви в котеджі",
+          p: [
+            "У кожному котеджі «Хутора Солонець» повністю обладнана кухня, великий обідній стіл і мангал, тож банош на сніданок чи казан борщу на всю компанію — цілком реальний план. Розподіліть обов’язки: хтось варить банош, хтось смажить шкварки, хтось накриває стіл. Про те, як нагодувати велику групу без зайвого клопоту, читайте в статті «Новорічне меню для компанії в котеджі: план на 10–14 людей».",
+            "Котеджі розраховані на 8–14 гостей і орендуються повністю, а після ситної вечері можна зануритися в теплий басейн чи чан на дровах. Залиште заявку з датами й кількістю гостей — ми передзвонимо, підберемо котедж і підкажемо, де найкраще купити місцеві продукти дорогою.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "Bukovynian cuisine: what to try in the Carpathians",
+      excerpt:
+        "Bukovynian cuisine: banosh and kulesha, mamalyga and malai, Hutsul borshch, bryndza, holubtsi and Christmas Eve dishes. What to try and cook in a cottage.",
+      body: [
+        {
+          p: [
+            "Bukovynian cuisine is one of the most interesting in Ukraine, because for centuries Ukrainians and Hutsuls, Romanians and Moldovans, Jews, Poles and Germans lived side by side here. In the mountains around Vyzhnytsia and Putyla people cook Hutsul dishes from cornmeal, bryndza cheese and mushrooms, while closer to Chernivtsi and Storozhynets you find mamalyga, malai and kapusniak with Romanian and Bessarabian roots. Here is what to try in Bukovyna and what is easy to cook yourself in a cottage.",
+          ],
+        },
+        {
+          h: "Banosh and kulesha: Hutsul classics",
+          p: [
+            "Banosh is the signature dish of the Carpathian mountains. Fine cornmeal is cooked in sour cream or cream with a little water for 25–35 minutes, stirred constantly. It is served with bryndza and crispy pork cracklings (shkvarky), often with onion and mushrooms. There is a Lenten banosh with mushrooms, one with herbs, one with smoked meat and even a sweet one with bryndza and honey. According to Hutsul belief, real banosh should be cooked by a man.",
+            "Kulesha is banosh’s simpler cousin: cornmeal is boiled in water until thick, then cut into slices with a thread. It is eaten with bryndza, salo or sour cream. Filling, cheap and very much a mountain dish — just right after a walk in the frost.",
+          ],
+        },
+        {
+          h: "Mamalyga, malai and tocha",
+          p: [
+            "Mamalyga is also made from corn grits, and the love for it in parts of Bukovyna is linked to the Moldovan culinary tradition. It is served instead of bread, as a side to meat, mushrooms or bryndza.",
+            "Malai is a baked pie of cornmeal and wheat flour made with soured milk and eggs, often with cherries. Ethnographer Mykola Shkryblyak recorded the recipe in Stara Krasnoshora and describes malai as mainly a Romanian and Moldovan national dish. In Storozhynets district they make tocha (or totsia): grated potato with eggs and sour cream, baked and served with butter, cracklings or sour cream.",
+          ],
+        },
+        {
+          h: "Bryndza, budz, vurda and huslianka",
+          p: [
+            "Carpathian cheeses are a subject of their own. Bryndza is salty and springy, crumbled into banosh, dumplings and salads. Budz is a young cheese that is later turned into bryndza. Vurda is made from the whey left over from cheesemaking, and zhentytsia is what remains after vurda. Huslianka is a Hutsul fermented milk drink: milk is boiled, cooled to body temperature and soured with a starter.",
+            "Hutsul bryndza has geographical indication status in Ukraine and is made from sheep’s and cow’s milk according to traditional rules. It is best bought at a market from local farmers, where you can taste before you buy.",
+          ],
+        },
+        {
+          h: "Borshch and kapusniak",
+          p: [
+            "Hutsul borshch in Bukovyna is different from the Kyiv version. In the village of Bahna near Vyzhnytsia it is made with fermented beetroot, smoked ribs, beans, potato and cabbage, seasoned with dried dill and thyme, with a pickled tomato added at the end. Traditionally it is cooked on a wood-fired stove called a shparhat. Incidentally, UNESCO has inscribed the culture of Ukrainian borshch cooking on its list of intangible cultural heritage.",
+            "In the north of the region people know Bessarabian-style kapusniak: pork ribs, sauerkraut, mushrooms, potato, millet and sour cream, baked in a clay pot. It is thick enough to be both soup and main course.",
+          ],
+        },
+        {
+          h: "Holubtsi, dumplings and mushrooms",
+          p: [
+            "Holubtsi (stuffed cabbage rolls) in Bukovyna are wrapped in fresh or fermented cabbage leaves, and the filling depends on the village and occasion: rice with mushrooms or, in Hutsul villages, cornmeal. Varenyky, often called pyrohy here, are filled with potato, cabbage, salty or sweet cheese, mushrooms or poppy seed.",
+            "Mushroom soup is made from dried mushrooms, toasted flour and onion — especially welcome in winter. Festive dishes include carp fried in cornmeal and nachynka, a celebratory meat dish. Gefilte fish came into Bukovynian cooking from the Jewish tradition and is still served at weddings and christenings.",
+          ],
+        },
+        {
+          h: "Christmas Eve, Bukovyna style",
+          p: [
+            "Depending on the parish, Bukovynian villages celebrate Christmas on 25 December or on 7 January. The heart of the Christmas Eve table is kutia — wheat with poppy seed, honey and walnuts — and uzvar, a dried-fruit drink. Then come Lenten borshch, varenyky with cabbage, potato or mushrooms, mushrooms, stewed cabbage, holubtsi, beans, peas and pampushky doughnuts. Tradition calls for twelve dishes, and often there are not quite enough, so pickles, a kolach loaf or bread are added.",
+            "Fish is often served on Christmas Eve, even though the fast is strict and the church does not bless it. Carollers in Bukovyna are welcomed with a table holding a candle and a kolach. According to Suspilne, a full Christmas Eve table in Chernivtsi cost roughly UAH 2,000 in December 2025. We wrote about the region’s winter festivities in “Christmas and Malanka in Bukovyna: where to see the festival and what to know”.",
+          ],
+        },
+        {
+          h: "Where to buy local food",
+          p: [
+            "Chernivtsi has the widest choice. Kalynivskyi market is about 3 km north of the centre, with minibuses from the railway station. The Central market is where locals shop for the festive table. There are also food markets in Vyzhnytsia and Putyla — check opening days and hours locally.",
+            "Worth picking up on the way: cornmeal for banosh, bryndza, dried mushrooms, sauerkraut or fermented beetroot, homemade sour cream and cracklings. Most of these travel well and will remind you of the trip once you are home.",
+          ],
+        },
+        {
+          h: "Cooking Bukovynian dishes in a cottage",
+          p: [
+            "Every cottage at Hutir Solonets has a fully equipped kitchen, a big dining table and a barbecue, so banosh for breakfast or a pot of borshch for the whole group is a very realistic plan. Share the jobs: someone stirs the banosh, someone fries the cracklings, someone sets the table. For feeding a big group without fuss, see “A New Year menu for a group in a cottage: a plan for 10–14”.",
+            "The cottages sleep 8–14 guests and are rented as a whole, and after a hearty dinner you can sink into a warm pool or the wood-fired hot tub. Leave a request with your dates and number of guests — we will call you back, find a cottage and tell you where best to buy local produce on the way.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "solonets-history",
+    date: "2026-12-07",
+    cover: "/assets/cottage-5-exterior-2.jpg",
+    uk: {
+      title: "Урочище Солонець у Мигове: історія місця і солоного джерела",
+      excerpt:
+        "Урочище Солонець у Мигове: звідки назва, легенда про солоне джерело, мінеральні води, австрійські пошуки солі на Буковині та історія села.",
+      body: [
+        {
+          p: [
+            "Урочище Солонець у Мигове — тиха лісова місцевість на околиці села, де сьогодні стоїть «Хутір Солонець». Назва тут старша за будь-які котеджі: так цей куточок здавна називають місцеві жителі. Розповідаємо, звідки вона взялася, що означає слово «солонець», як на Буковині шукали сіль ще за Австрії і що відомо про історію самого Мигового.",
+          ],
+        },
+        {
+          h: "Легенда про солоне джерело",
+          p: [
+            "За місцевими переказами, своєю назвою урочище завдячує природному джерелу з характерно солонуватою на смак водою. Саме воно стало прикметою місця, за якою його відрізняли від сусідніх схилів і долин. Звідси і назва вулиці, на якій розташований хутір, — Солоницька.",
+            "Про цю місцевість згадують і туристичні довідники. Портал karpaty.rocks пише, що урочище Солонець здавна відоме своїми джерелами мінеральної води, а саме Мигове — село, яке славиться мінеральними джерелами. Тож легенда про незвичайну воду має цілком реальне підґрунтя.",
+          ],
+        },
+        {
+          h: "Мінеральні джерела: що варто знати гостям",
+          p: [
+            "Карпатські джерела різні: в одних вода м’яка й прісна, в інших — насичена солями й мінералами, з виразним присмаком. Саме такі джерела здавна давали назви урочищам і селам. Але вода з неперевіреного джерела — не те саме, що лікувальна мінеральна вода в пляшці: її склад ніхто не аналізував, і після дощів він може змінюватися.",
+            "Тому милуйтеся джерелами на прогулянці, а для пиття беріть бутильовану воду. Якщо цікавить лікування мінеральними водами, краще порадитися з лікарем і обирати воду з відомим складом. А для відновлення після прогулянок у горах на хуторі є басейни, сауна і чан.",
+          ],
+        },
+        {
+          h: "Що означає слово «солонець»",
+          p: [
+            "Корінь тут прозорий — «солоний». У ґрунтознавстві солонцем називають засолений ґрунт. А лісники й мисливці знають інше значення: солонці — це місця, де викладають сіль для диких тварин. Сіль потрібна козулям, оленям, зайцям і кабанам для обміну речовин, а взимку, в морози, вона їм потрібна ще більше. Природні солоні джерела й виходи солі звірі знаходять самі і приходять до них роками.",
+            "Назв, пов’язаних із сіллю, на Буковині чимало. Румунський історик Васіле Дякон, який досліджував такі «галотопоніми» краю, пише, що їхня різноманітність і походження з різних мов свідчать: джерела солі тут були поширеними, а самі назви часом підказують, як люди ними користувалися.",
+          ],
+        },
+        {
+          h: "Сіль у Карпатах: товар, який охороняла держава",
+          p: [
+            "Сіль століттями була одним із найцінніших товарів Карпат. У Галичині цілі міста виросли довкола солоних джерел: солеварня в Дрогобичі відома з XIII століття, у Болехові — з 1546 року. Ропу, тобто насичену сіллю воду, черпали з криниць і виварювали в широких панвах, доки не лишалися кристали.",
+            "Держава тримала на сіль монополію і постійно полювала на нелегальних солеварів. На межі XIX–XX століть в Австро-Угорщині працювали солеварні в Болехові, Долині, Дрогобичі, Косові, Делятині, Стебнику, Калуші, а на Буковині — у Качиці, яка нині належить Румунії.",
+          ],
+        },
+        {
+          h: "1783 рік: австрійці шукають сіль біля Берегомета",
+          p: [
+            "Найцікавіший факт для нашого урочища знайшовся в архівах. Восени 1783 року, невдовзі після того, як Буковина відійшла до Австрії, адміністрація у Львові відправила сюди експедицію на чолі з Йоганном Таддеусом Пайтнером фон Ліхтенфельсом разом із геологом. Мета — дослідити солоні джерела краю, щоб не купувати сіль у Молдови.",
+            "Експерти визначали концентрацію солі в кожному джерелі трьома способами, і серед досліджених місць були Вижниця й Берегомет — найближчі сусіди Мигового. Історія закінчилася указом імператора Франца II від 1798 року, який заборонив ввозити сіль на Буковину. Чи потрапило до списку саме джерело в урочищі Солонець, невідомо, але воно було частиною тієї самої «солоної» карти краю.",
+          ],
+        },
+        {
+          h: "Мигове: коротка історія села",
+          p: [
+            "За даними туристичного порталу karpaty.rocks, перша згадка про Мигове датується 1775 роком. Спершу село було частиною сусідніх Луківців і відокремилося від них у 1776 році. Назву пов’язують із річкою Мигівкою, а старожили досі кажуть «Нигово». Румунською село називається Mihova.",
+            "Як і вся Буковина, Мигове пережило кілька держав: Габсбурзьку монархію, з 1918 року — Румунію, з 1940-го — радянську владу. Сьогодні село належить до Берегометської громади Вижницького району і відоме передусім гірськолижним курортом та тихими лісами довкола.",
+          ],
+        },
+        {
+          h: "Графи Васильки і сусідній Берегомет",
+          p: [
+            "Поруч, у Берегометі, була родова садиба Васильків — давнього молдовського боярського роду. Граф Георг Василько фон Серецький (1864–1940) народився і помер у Берегометі, а його сини народилися в берегометському замку. Титул графа Георг і його брати отримали від імператора Карла I в 1918 році, а сам Георг, як і барон Олександр Василько, був крайовим президентом Буковини.",
+            "Пам’ять про рід збереглася в назві короткої стежки біля Мигового — «Слідами графа Василька»: 3,3 км і близько години ходу. Про неї та інші маршрути ми писали в статті «Маршрути біля Мигового: короткі походи, нацпарк і водоспади».",
+          ],
+        },
+        {
+          h: "Солонець сьогодні",
+          p: [
+            "Сьогодні в урочищі Солонець — сім котеджів «Хутора Солонець» серед лісу, два криті й відкритий басейни, джакузі, сауна і чан на дровах. Ми бережемо стару назву як данину місцю, його традиціям і людям, які зберегли її крізь покоління. До Чернівців звідси близько 60 км.",
+            "Якщо цікаво дізнатися про край більше, почніть зі статей «Відпочинок у Мигове: що робити в будь-яку пору року» та «Вижницький нацпарк і зубри в Берегометі: що побачити». А побачити урочище на власні очі найпростіше, приїхавши в гості. Котеджі на 8–14 гостей орендуються повністю; залиште заявку з датами й кількістю гостей — ми передзвонимо й підберемо будинок.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "The Solonets tract in Myhove: the story of a salty spring",
+      excerpt:
+        "The Solonets tract in Myhove: where the name comes from, the legend of the salty spring, mineral waters, Austria’s salt survey and the village’s past.",
+      body: [
+        {
+          p: [
+            "The Solonets tract in Myhove is a quiet wooded spot on the edge of the village, where Hutir Solonets stands today. The name is older than any of the cottages: local people have called this corner Solonets for generations. Here is where the name comes from, what the word “solonets” means, how salt was sought in Bukovyna under Austrian rule and what is known about the history of Myhove itself.",
+          ],
+        },
+        {
+          h: "The legend of the salty spring",
+          p: [
+            "According to local tradition, the tract owes its name to a natural spring with noticeably salty water. It became the landmark that set this place apart from the neighbouring slopes and valleys. That is also where the farmstead’s street gets its name — Solonytska Street.",
+            "Travel guides mention the place too. The karpaty.rocks portal says the Solonets tract has long been known for its mineral water springs, and that Myhove itself is famous for mineral springs. So the legend of the unusual water has a very real basis.",
+          ],
+        },
+        {
+          h: "Mineral springs: what guests should know",
+          p: [
+            "Carpathian springs vary: some have soft, fresh water, others are rich in salts and minerals with a distinct taste. It is springs like these that gave their names to tracts and villages. But water from an untested spring is not the same as bottled therapeutic mineral water: nobody has analysed its composition, and it can change after rain.",
+            "So admire the springs on your walks, and bring bottled water for drinking. If you are interested in mineral-water treatments, talk to a doctor and choose water with a known composition. And for recovering after mountain walks, the farmstead has pools, a sauna and a hot tub.",
+          ],
+        },
+        {
+          h: "What “solonets” means",
+          p: [
+            "The root is simple — “solonyi” means salty. In soil science a solonets is a saline soil. Foresters and hunters know another meaning: solontsi are salt licks, places where salt is put out for wild animals. Roe deer, red deer, hares and boar need salt for their metabolism, and in frosty weather they need even more. Animals find natural salt springs and outcrops on their own and return to them for years.",
+            "Bukovyna has many salt-related place names. Romanian historian Vasile Diacon, who studied these “halotoponyms”, writes that their variety and their roots in several languages show that salt sources were widespread here, and that the names sometimes hint at how people used them.",
+          ],
+        },
+        {
+          h: "Salt in the Carpathians: a state-guarded treasure",
+          p: [
+            "For centuries salt was one of the most valuable goods in the Carpathians. In Galicia whole towns grew up around salt springs: the saltworks in Drohobych dates from the 13th century, the one in Bolekhiv from 1546. Brine was drawn from wells and boiled in wide pans until only crystals remained.",
+            "The state held a monopoly on salt and constantly hunted illegal salt boilers. Around the turn of the 20th century, Austria-Hungary ran saltworks in Bolekhiv, Dolyna, Drohobych, Kosiv, Deliatyn, Stebnyk and Kalush, and in Bukovyna at Cacica, which now belongs to Romania.",
+          ],
+        },
+        {
+          h: "1783: Austria looks for salt near Berehomet",
+          p: [
+            "The most intriguing fact for our tract turned up in the archives. In autumn 1783, shortly after Bukovyna passed to Austria, the administration in Lviv sent an expedition led by Johann Thaddäus Peithner von Lichtenfels, together with a geologist. The aim was to survey the region’s salt springs so that salt no longer had to be bought from Moldavia.",
+            "The experts measured the salt concentration of each spring by three methods, and the places they surveyed included Vyzhnytsia and Berehomet — Myhove’s nearest neighbours. The story ended with Emperor Franz II’s decree of 1798 banning salt imports into Bukovyna. Whether the spring in the Solonets tract itself was on the list is unknown, but it was part of the same “salt map” of the region.",
+          ],
+        },
+        {
+          h: "Myhove: a short village history",
+          p: [
+            "According to the karpaty.rocks travel portal, Myhove was first mentioned in 1775. It was originally part of neighbouring Lukivtsi and became separate in 1776. The name is linked to the Myhivka river, and older residents still say “Nihovo”. In Romanian the village is called Mihova.",
+            "Like all of Bukovyna, Myhove has lived under several states: the Habsburg monarchy, Romania from 1918 and Soviet rule from 1940. Today it belongs to the Berehomet community in Vyzhnytsia district and is known above all for its ski resort and the quiet forests around it.",
+          ],
+        },
+        {
+          h: "The Wassilko counts and neighbouring Berehomet",
+          p: [
+            "Next door, in Berehomet, was the family seat of the Wassilkos, an old Moldavian boyar family. Count Georg Wassilko von Serecki (1864–1940) was born and died in Berehomet, and his sons were born at Berehomet castle. Georg and his brothers were made counts by Emperor Karl I in 1918, and Georg, like Baron Alexander Wassilko before him, served as governor of Bukovyna.",
+            "The family is remembered in the name of a short trail near Myhove — “In the Footsteps of Count Wassilko”: 3.3 km and about an hour on foot. We wrote about it and other routes in “Trails near Myhove: short hikes, a national park and waterfalls”.",
+          ],
+        },
+        {
+          h: "Solonets today",
+          p: [
+            "Today the Solonets tract is home to the seven forest cottages of Hutir Solonets, with two indoor pools, an outdoor pool, a jacuzzi, a sauna and a wood-fired hot tub. We keep the old name as a tribute to the place, its traditions and the people who carried it through the generations. Chernivtsi is about 60 km away.",
+            "To learn more about the area, start with “A holiday in Myhove: what to do in every season” and “Vyzhnytsia National Park and the bison of Berehomet”. And the easiest way to see the tract for yourself is to come and stay. Cottages for 8–14 guests are rented as a whole; leave a request with your dates and number of guests — we will call you back and find the right house.",
+          ],
+        },
+      ],
+    },
+  },
+  {
     slug: "myhove-winter-without-skiing",
     date: "2026-11-30",
     cover: "/assets/home-spa.jpg",

@@ -42,28 +42,34 @@
 - [x] Мигове взимку без лиж: ковзанка, тюбінг, ліс і SPA — `myhove-winter-without-skiing` (2026-11-30)
 - [x] Вижницький нацпарк і зубри в Берегометі: що побачити — `vyzhnytsia-national-park-bison` (2026-11-30)
 - [x] Водоспади Буковини за один день: Сіручок, Сич і Гуки — `bukovyna-waterfalls-day-trip` (2026-11-30)
+- [x] Вершини біля Мигового: похід на Магуру і Лунгул — `mahura-lunhul-peaks` (2026-12-07)
+- [x] Буковинська кухня: що скуштувати в Карпатах — `bukovynian-cuisine` (2026-12-07)
+- [x] Урочище Солонець у Мигове: історія місця і солоного джерела — `solonets-history` (2026-12-07)
 
 ## Черга
 
 ### Свята (сезонні, пріоритет)
 
-- Наразі немає — додайте нові сезонні теми.
+- [ ] Водохреще на Буковині 2027: традиції й де побачити освячення води — до 6 січня
 
 ### Відпочинок у Карпатах і Мигове
 
+- [ ] Віддалена робота в Карпатах: тиждень у котеджі з автономним живленням
+- [ ] Мигове на один день із Чернівців: що встигнути
+
 ### Зима
+
+- [ ] Перший раз на лижах у Мигове: поради новачкам і дітям
 
 ### Природа і походи
 
-- [ ] Вершини поруч: Магура і Лунгул
+- [ ] Карпати навесні: березень і квітень у Мигове — публікувати з лютого
 
 ### Осінь і літо (публікувати навесні–влітку)
 
 - [ ] Гриби на Буковині: коли й де збирати біля Мигового — публікувати з червня
 - [ ] Осінь у Карпатах: гриби, туман і чан — публікувати з серпня
 - [ ] Карпати влітку з відкритим басейном — публікувати з квітня
-- [ ] Буковинська кухня: що скуштувати
-- [ ] Урочище Солонець і солоне джерело: історія місця
 
 ## Джерела для фактів
 
@@ -97,3 +103,22 @@
 - Смугарські (Буковинські) водоспади (8 водоспадів 3–19 м, маршрут 6 км, 2–3 год, заказник 38,5 га, Великий Гук ~19 м): https://www.karpatium.com.ua/vodni-resursy/smuharski-bukovynski-vodospady, https://travelsinua-prod.azurewebsites.net/en-US/object/2909/bukovyna-waterfalls
 - Водоспад Сіручок (Товарниця, ~2,5 м, 13 км від Мигового): https://karpaty.rocks/en/node/21122
 - Середній Гук (~10 м, крутий підйом): https://karpaty.rocks/en/srednyi-huk-waterfall-bukovyna-waterfalls
+- Магура (1313 м, хребет Довгий Грунь, 4,4 км від Долішнього Шепота) і Лунгул (1377,4 м, 7,7 км від Долішнього Шепота): https://karpaty.rocks/dolishniy-shepit, https://karpaty.rocks/en/migove, https://karpaty.rocks/sarata
+- Перевал Шурдин (1173 м), дорога Долішній Шепіт — Руська: http://ukrainaincognita.com/khramy/lekechi-lopushna-dolishnii-shepit-pereval-shurdyn-ruska
+- Закриття дороги Долішній Шепіт — Руська з 1.11.2026 до 30.04.2027: https://ria-m.tv/ua/news/417477/nayvischiy-pereval-ukraini-zakrivayut-na-piv-roku.html
+- Пішохідний маршрут Мигове — Долішній Шепіт (20 км, 8 год, +510 м): https://www.karpaty.info/ua/uk/ch/vz/dolishniy.shepit/routes/
+- Яровиця (1586,9 м), маршрути Черемоського НПП від Шепота: https://cheremoskyi-park.in.ua/route/ekoloho-turystychnyy-marshrut-zdiymaiuchys-nad-obriiem/, https://cheremoskyi-park.in.ua/route/ekoloho-turystychnyy-marshrut-stezhkamy-vitrianykh-khrebtiv/
+- Прикордонна смуга (дозволи, відділ «Селятин»): https://bukoda.gov.ua/news/na-bukovyni-dlia-perebuvannia-u-prykordonni-smuzi-potribnyi-dozvil; години в’їзду взимку 08:00–16:00: https://promin.cv.ua/2025/01/15/novi-pravyla-propusku-do-prykordonnoi-zony-u-chernivetskii-oblasti-perelik-mists-i-chasovi-ramky-na-2025-rik.html; документи: https://tsn.ua/tourism/iaki-dokumenty-potribno-maty-dlia-toho-shchob-pity-v-hory-poblyzu-kordonu-perelik-2937875.html
+- Реєстрація туристичних груп у ДСНС: https://bukmedia.com.ua/ukr/life/1786763605-dsns-zaklikae-turistiv-reestruvati-pohodi-v-gori-pered-podorozhzhyu; заклик не йти в гори в січні 2026: https://bukmedia.com.ua/ukr/life/1767838146-girski-ryatuvalniki-zaklikayut-bukovintsiv-ne-hoditi-v-gori-do-11-sichnya
+- Буковинська кухня (банош, мамалиґа, голубці, гриби, начинка, фарширована риба): https://travel.chernivtsi.ua/en/show/1181/bukovynian-cuisine-what-should-you-try
+- Банош (рецепт, варіанти): https://www.karpatium.com.ua/blog/banosh-retsept-karpatskogo-delikatesu; кулеша, гуслянка: https://zn.ua/ukr/SOCIUM/smachna_gutsulschina.html
+- Малай, капусняк по-бессарабськи, точя («Смаки Буковини»): https://suspilne.media/176426-malaj-kapusnak-i-toca-tri-recepti-z-proektu-smaki-bukovini/
+- Гуцульський борщ із Багни: https://suspilne.media/chernivtsi/257313-ce-spadsina-moei-mami-bors-uvijsov-do-spisku-unesko-ak-jogo-gotue-gospodina-z-bukovini/
+- Бринза, будз, вурда, жентиця: https://zaxid.net/karpatskiy_yogurt_dlya_karpatskoyi_sili_n1520943, https://www.ukrinform.ua/rubric-regions/3094512-guculska-korovaca-brindza-smak-stolitnih-tradicij.html
+- Святвечір у Чернівцях (страви, ~2000 грн у 2025): https://suspilne.media/chernivtsi/1193264-skilki-u-cernivcah-vartue-zibrati-stil-na-svatu-veceru/; колядування: https://suspilne.media/chernivtsi/1196100-vertep-iz-zirkou-ta-gazdivska-kolada-pid-suprovid-skripki-aki-tradicii-koladuvanna-e-u-selah-bukovini/
+- Калинівський ринок: https://www.lonelyplanet.com/ukraine/chernivtsi/attractions/kalynivsky-market/a/poi-sig/1277730/360935; ринки у Вижниці й Путилі: https://dpss.gov.ua/news/bukovyna-roziasniuvalna-robota-na-ahroprodovolchykh-rynkakh-m-vyzhnytsia-ta-smt-putyla
+- Мигове (1775, Луківці, річка Мигівка, урочище Солонець і мінеральні джерела): https://karpaty.rocks/en/migove, https://www.karpaty.info/en/uk/ch/vz/myhovo, https://en.wikipedia.org/wiki/Myhove
+- Графи Васильки, Берегомет: https://en.wikipedia.org/wiki/Georg_Wassilko_von_Serecki, https://en.wikipedia.org/wiki/Berehomet
+- Солоні джерела Буковини, експедиція 1783 р., указ 1798 р.: https://ceeol.com/search/article-detail?id=1042106, https://ceeol.com/search/article-detail?id=1042491; галотопоніми: https://ceeol.com/search/article-detail?id=1193558
+- Солеварні Галичини й Буковини: https://ela.kpi.ua/items/73deeeaf-f0f2-486f-b3bf-9d7284e9bc43/full, https://zaxid.net/rekviyem_za_galitskoyu_sillyu_n1243792
+- Солонці для диких тварин: https://suspilne.media/193419-v-lisomislivskih-gospodarstvah-zakarpatta-rozklali-solonci-dla-dikih-tvarin/
