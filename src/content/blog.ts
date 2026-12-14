@@ -19,6 +19,423 @@ export type BlogPost = {
 
 export const BLOG_POSTS: readonly BlogPost[] = [
   {
+    slug: "epiphany-bukovyna-2027",
+    date: "2026-12-14",
+    cover: "/assets/spa-jacuzzi-2.jpg",
+    uk: {
+      title: "Водохреще 2027 на Буковині: традиції й освячення води",
+      excerpt:
+        "Водохреще 2027 на Буковині — 6 січня. Коли Хрещенський святвечір, де освячують воду в Чернівцях, як безпечно пірнати в ополонку і як провести свято в горах.",
+      body: [
+        {
+          p: [
+            "Водохреще 2027 на Буковині завершує зимовий цикл свят, що починається з Різдва. За новим календарем його відзначають 6 січня, і цього разу свято припадає на середу. Розповідаємо, що відбувається напередодні, де освячують воду, як пірнати в ополонку без ризику для здоров’я і як провести ці дні в Буковинських Карпатах.",
+          ],
+        },
+        {
+          h: "Коли Водохреще у 2027 році",
+          p: [
+            "Від 2023 року Православна церква України та Українська греко-католицька церква живуть за новоюліанським календарем, тож Водохреще, або Хрещення Господнє, тепер святкують 6 січня. У 2027 році це середа. Ті, хто дотримується старого стилю, відзначатимуть свято 19 січня, у вівторок.",
+            "Для поїздки в гори це зручний момент: новорічна метушня вже позаду, а до Маланки, яку на Буковині святкують у ніч із 13 на 14 січня, лишається тиждень. Тож одну поїздку легко розтягнути на кілька свят.",
+          ],
+        },
+        {
+          h: "Хрещенський святвечір і голодна кутя",
+          p: [
+            "Напередодні, 5 січня, — Хрещенський, або Водохресний, святвечір. Це день суворого посту, і вечеряють пісними стравами: рибою, капустою, гречкою. Головна страва — так звана голодна кутя, бо на відміну від різдвяної вечері стіл скромніший.",
+            "Цей вечір здавна вважали чарівним. Дівчата ворожили на судженого, молодь збиралася на вечорниці, а вранці дівчата вмивалися снігом, щоб бути гарними весь рік. Сьогодні мало хто ворожить усерйоз, але спільна вечеря й тиха розмова за столом — гарний спосіб попрощатися з різдвяними святами.",
+          ],
+        },
+        {
+          h: "Як освячують воду",
+          p: [
+            "Вранці 6 січня в храмах служать літургію, а потім освячують воду. Там, де є річка чи ставок, громада процесією йде до води. Біля ополонки часто ставлять хрест, вирізаний із льоду, прикрашений барвінком і сосновими гілками, а іноді политий буряковим квасом, щоб він став червоним. Священник тричі занурює хрест у воду й читає молитву.",
+            "Освячену воду набирають усі охочі й зберігають удома цілий рік: вірять, що вона не псується. Візьміть із собою чисту пляшку чи невеликий бідон — у селах воду зазвичай набирають просто з річки або з великих посудин біля храму.",
+          ],
+        },
+        {
+          h: "Де освячують воду в Чернівцях",
+          p: [
+            "У Чернівцях воду освячують у храмах, і в багатьох — двічі. За даними Суспільного, на Водохреще 2026 року в Кафедральному храмі Преподобної Параскеви ПЦУ на вулиці Заньковецької, 24 освячення було о 8:30 та об 11:00, а в Катедральному соборі Успіння Пресвятої Богородиці УГКЦ на вулиці Руській, 28 — після ранкових літургій о 7:30 і о 10:00. Розклад на 2027 рік храми оголошують ближче до свята, тож уточнюйте його заздалегідь.",
+            "Важливо знати: облаштованих місць для купання в Чернівцях на Водохреще 2026 року не було, і в попередні роки їх теж не робили — міська рада пояснювала це безпековою ситуацією через російське вторгнення. Освячену воду можна набрати в храмах. Воєнний стан наразі продовжено до 29 січня 2027 року, тож формат масових заходів може змінюватися: стежте за оголошеннями громади й сигналами повітряної тривоги.",
+          ],
+        },
+        {
+          h: "Як пірнати в ополонку безпечно",
+          p: [
+            "Занурення в крижану воду — не обов’язкова частина свята, а випробування для організму. МОЗ радить пірнати лише тим, хто загартовувався заздалегідь і повністю здоровий. Від купання варто відмовитися вагітним, дітям до 6 років і людям із серцево-судинними, легеневими, ендокринними чи хронічними хворобами; старші діти купаються лише під наглядом дорослих.",
+            "Пірнайте тільки в обладнаних ополонках біля берега, де чергують рятувальники й медики. Перед входом розімніться, занурюйтеся по шию, не мочачи голову, і ніколи не стрибайте вперед головою. У воді достатньо кількох секунд: МОЗ називає 3–5 секунд, а загартованим — максимум до 2 хвилин, рятувальники ж радять не залишатися довше хвилини. Не «зігрівайтеся» алкоголем, на виході не хапайтеся голими руками за металеві поручні, одразу витріться й одягніть сухе, а потім випийте гарячого чаю.",
+            "Гірські річки Буковини — Черемош, Серет, їхні притоки — мають швидку течію, а лід на них ненадійний. Не виходьте на лід і не прорубуйте власних ополонок: якщо поруч немає облаштованого місця, обмежтеся освяченою водою з храму.",
+          ],
+        },
+        {
+          h: "Водохреще в котеджі: тепло після морозу",
+          p: [
+            "Свято в горах не обов’язково має бути екстремальним. Після ранкової служби й прогулянки засніженим лісом на «Хуторі Солонець» на вас чекають два криті басейни, які працюють щодня з 08:00 до 22:00, джакузі, сауна і чан на дровах просто неба. Святкову вечерю зручно приготувати самим: у кожному котеджі повністю обладнана кухня і великий стіл для всієї компанії.",
+            "Котеджі мають автономне живлення, тож світло й тепло не залежать від графіків відключень. А якщо загартовуєтеся, пам’ятайте, що різкі перепади холоду й жару — навантаження на серце: робіть це поступово й лише тоді, коли добре почуваєтеся. Як правильно паритися в чані, ми розповіли в статті «Чан на дровах у Карпатах: що це і як правильно паритися».",
+          ],
+        },
+        {
+          h: "Як спланувати поїздку на Водохреще",
+          p: [
+            "Найзручніше приїхати 5 січня до обіду: заселення в котеджі з 14:00, тож вистачить часу облаштуватися й приготувати святвечірню вечерю. Шостого зранку — служба й освячення води, вдень — прогулянка чи катання на схилах Мигового, якщо сезон уже відкрито, а ввечері — SPA. Виїзд до 11:00 наступного дня.",
+            "Якщо відпустка дозволяє, залиштеся до середини січня й подивіться Маланку — про неї наша стаття «Різдво та Маланка на Буковині: де побачити свято і що варто знати». Ціни й умови на січневі дати уточнюйте під час бронювання. Залиште заявку — ми перевіримо вільні котеджі й допоможемо обрати будинок для вашої родини чи компанії.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "Epiphany 2027 in Bukovyna: traditions and the blessing of water",
+      excerpt:
+        "Epiphany 2027 in Bukovyna is on 6 January: Epiphany Eve, where water is blessed in Chernivtsi, safe ice-hole dipping and the feast in the mountains.",
+      body: [
+        {
+          p: [
+            "Epiphany 2027 in Bukovyna closes the winter cycle of holidays that begins with Christmas. Under the new calendar it is celebrated on 6 January, which this time is a Wednesday. Here is what happens the evening before, where water is blessed, how to take an ice-hole dip without risking your health and how to spend these days in the Bukovynian Carpathians.",
+          ],
+        },
+        {
+          h: "When Epiphany falls in 2027",
+          p: [
+            "Since 2023 the Orthodox Church of Ukraine and the Ukrainian Greek Catholic Church have followed the Revised Julian calendar, so Epiphany, known in Ukrainian as Vodokhreshche, the Baptism of the Lord, is now celebrated on 6 January. In 2027 that is a Wednesday. Those who keep the old style will mark it on Tuesday, 19 January.",
+            "For a mountain trip the timing is handy: the New Year rush is over, and Malanka, which Bukovyna celebrates on the night of 13 to 14 January, is a week away. One trip can easily stretch across several holidays.",
+          ],
+        },
+        {
+          h: "Epiphany Eve and the “hungry kutia”",
+          p: [
+            "The day before, 5 January, is Epiphany Eve. It is a day of strict fasting, and supper is meatless: fish, cabbage, buckwheat. The main dish is the so-called hungry kutia, named so because the table is more modest than at the Christmas Eve supper.",
+            "This evening was long considered magical. Girls told fortunes about their future husbands, young people gathered for evening parties, and in the morning girls washed their faces with snow to stay beautiful all year. Few people tell fortunes seriously today, but a shared supper and a quiet conversation at the table are a good way to say goodbye to the Christmas season.",
+          ],
+        },
+        {
+          h: "How water is blessed",
+          p: [
+            "On the morning of 6 January churches hold the liturgy and then bless the water. Where there is a river or pond, the community walks in procession to the water. A cross carved from ice is often set up by the ice hole, decorated with periwinkle and pine branches and sometimes doused with beet kvass to turn it red. The priest dips a cross into the water three times and reads a prayer.",
+            "Anyone can take blessed water home, and people keep it all year, believing it never goes bad. Bring a clean bottle or a small canister — in villages the water is usually drawn straight from the river or from large containers near the church.",
+          ],
+        },
+        {
+          h: "Where water is blessed in Chernivtsi",
+          p: [
+            "In Chernivtsi water is blessed in churches, many of them twice. According to Suspilne, at Epiphany 2026 the OCU Cathedral of St Paraskeva at 24 Zankovetskoi Street blessed water at 8:30 and 11:00, and the UGCC Cathedral of the Dormition at 28 Ruska Street did so after the morning liturgies at 7:30 and 10:00. Churches announce the 2027 schedule closer to the feast, so check it in advance.",
+            "Worth knowing: Chernivtsi set up no bathing spots for Epiphany 2026, nor in previous years — the city council cited the security situation caused by the Russian invasion. Blessed water can be collected at churches. Martial law has currently been extended to 29 January 2027, so the format of public events may change: follow local announcements and air-raid alerts.",
+          ],
+        },
+        {
+          h: "How to dip into an ice hole safely",
+          p: [
+            "A plunge into icy water is not a required part of the feast but a real test for the body. Ukraine’s Ministry of Health advises dipping only if you have hardened yourself in advance and are in full health. Pregnant women, children under 6 and people with heart, lung, endocrine or chronic conditions should skip it; older children should dip only under adult supervision.",
+            "Dip only in equipped ice holes near the shore where rescuers and medics are on duty. Warm up before going in, enter up to your neck without wetting your head, and never jump in head first. A few seconds in the water is enough: the Ministry of Health suggests 3–5 seconds and at most 2 minutes for the well-hardened, while rescuers advise staying no longer than a minute. Do not “warm up” with alcohol, do not grab metal handrails with bare hands on the way out, dry off at once, put on dry clothes and have a hot tea.",
+            "Bukovyna’s mountain rivers — the Cheremosh, the Siret and their tributaries — flow fast, and the ice on them is unreliable. Do not walk on the ice or cut your own hole: if there is no equipped spot nearby, settle for blessed water from the church.",
+          ],
+        },
+        {
+          h: "Epiphany in a cottage: warmth after the frost",
+          p: [
+            "A holiday in the mountains does not have to be extreme. After the morning service and a walk through the snowy forest, Hutir Solonets offers two indoor pools open daily from 08:00 to 22:00, a jacuzzi, a sauna and a wood-fired hot tub under the open sky. The festive supper is easy to cook yourselves: every cottage has a fully equipped kitchen and a large table for the whole group.",
+            "The cottages have their own power supply, so light and heat do not depend on outage schedules. If you practise cold exposure, remember that sharp swings between cold and heat put strain on the heart: build up gradually and only when you feel well. We explain how to use a wood-fired hot tub properly in our article “A wood-fired hot tub in the Carpathians: what it is and how to enjoy it”.",
+          ],
+        },
+        {
+          h: "How to plan an Epiphany trip",
+          p: [
+            "The easiest plan is to arrive on 5 January before lunch: check-in is from 14:00, which leaves time to settle in and cook the Eve supper. On the morning of the 6th — the service and the blessing of water; in the afternoon a walk or skiing on the Myhove slopes if the season has opened; in the evening the spa. Check-out is by 11:00 the next day.",
+            "If your leave allows, stay until mid-January to see Malanka — our article “Christmas and Malanka in Bukovyna: where to see the festival and what to know” has the details. Ask about prices and terms for January dates when booking. Send us a request — we will check which cottages are free and help you choose a house for your family or group.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "remote-work-carpathians",
+    date: "2026-12-14",
+    cover: "/assets/cottage-7-dining.jpg",
+    uk: {
+      title: "Віддалена робота в Карпатах: тиждень у котеджі в Мигове",
+      excerpt:
+        "Віддалена робота в Карпатах: як організувати робочий тиждень у котеджі в Мигове — зв’язок, живлення, режим дня, команда і відпочинок після дзвінків.",
+      body: [
+        {
+          p: [
+            "Віддалена робота в Карпатах — це шанс змінити краєвид за вікном, не беручи відпустки. Ноутбук на великому дерев’яному столі, ранкова кава з видом на ліс, а після останнього дзвінка — басейн чи чан на дровах. Розповідаємо, як спланувати робочий тиждень у котеджі в Мигове так, щоб і робота не постраждала, і відпочинок відчувся.",
+          ],
+        },
+        {
+          h: "Чи можна працювати з гір",
+          p: [
+            "Для багатьох це вже не питання. Стаття 60-2 Кодексу законів про працю визначає дистанційну роботу як роботу «в будь-якому місці за вибором працівника» з використанням інформаційно-комунікаційних технологій. Працівник сам визначає робоче місце й відповідає за безпечні умови на ньому, а робочий час розподіляє на власний розсуд, якщо трудовий договір не встановлює інше.",
+            "Той самий закон гарантує «період відключення» — час відпочинку, коли можна не відповідати на робочі повідомлення, і це не вважається порушенням дисципліни. Його визначають у трудовому договорі. Тож перед поїздкою достатньо узгодити з командою графік і доступність — і можна збирати валізу.",
+          ],
+        },
+        {
+          h: "Зв’язок: що перевірити заздалегідь",
+          p: [
+            "Для віддаленої роботи головне — стабільний інтернет. Наявність і швидкість Wi-Fi у конкретному котеджі уточнюйте під час бронювання, а мобільне покриття в горах залежить від оператора й рельєфу. Перед поїздкою подивіться карту покриття свого оператора для Мигового.",
+            "Найнадійніша схема — мати резервний канал: мобільний роутер чи смартфон із пакетом даних від іншого оператора. Важливі відеодзвінки краще не ставити на перший день — спершу перевірте зв’язок на місці, а великі файли завантажте ще вдома.",
+          ],
+        },
+        {
+          h: "Світло й тепло без графіків",
+          p: [
+            "Друга проблема робочого дня в Україні — відключення електрики. Котеджі «Хутора Солонець» мають автономне живлення, тож світло й тепло не залежать від графіків відключень. Ноутбук заряджається, кавомашина працює, а в будинку тепло навіть у морозні дні.",
+            "Про всяк випадок візьміть павербанк і зарядні кабелі із запасом: у дорозі й на прогулянці вони знадобляться точно.",
+          ],
+        },
+        {
+          h: "Де облаштувати робоче місце",
+          p: [
+            "Котедж орендується повністю, тож місця вистачить усім. Найзручніше працювати за великим обіднім столом: за ним уміщається ціла компанія, і він добре підходить для ноутбука, другого монітора й блокнотів. У кухні є кавова машина й електрочайник, тож кава завжди під рукою.",
+            "Для дзвінків варто домовитися, хто в якій кімнаті: у будинках кілька спалень, тож кожен може зайняти окрему для зустрічей, а вітальню залишити для спільної роботи. У спальнях є кондиціонери. Улітку частину дня можна працювати на терасі — з видом на ліс і гори. Візьміть із собою навушники з мікрофоном: у великій компанії вони рятують від відлуння.",
+          ],
+        },
+        {
+          h: "Режим дня: робота і гори",
+          p: [
+            "Найкраще працює простий ритм. Ранок — коротка прогулянка лісом, який починається одразу біля хутора, або басейн: криті басейни відкриті щодня з 08:00 до 22:00. Потім — зосереджена робота до обіду, коли голова свіжа. Обідня перерва довша, ніж в офісі: вийдіть на сонце, поки світло.",
+            "Взимку темніє рано, тому активний відпочинок плануйте на середину дня, а дзвінки й рутинні задачі — на вечір. Після роботи — джакузі, сауна або чан на дровах, а у вихідні — довший маршрут чи схили Мигового. Ідеї для вихідних ми зібрали в статті «Вихідні в Карпатах: план на 2–3 дні в Мигове».",
+          ],
+        },
+        {
+          h: "Як не перетворити поїздку на офіс",
+          p: [
+            "Найчастіша помилка — працювати в горах так само, як удома, лише з іншим фоном у відеодзвінку. Встановіть чіткий кінець робочого дня й вимикайте сповіщення, коли йдете в басейн чи на прогулянку: саме для цього закон і передбачає період відключення.",
+            "Плануйте хоча б один повністю вільний день — наприклад, п’ятницю чи суботу — для довшої поїздки: до водоспадів, до зубрів у Берегометі або на схили. І не пакуйте в тиждень усе одразу: краще дві-три яскраві події, ніж щоденний поспіх між дзвінками й маршрутами. Тоді після повернення залишиться відчуття відпочинку, а не втоми.",
+          ],
+        },
+        {
+          h: "Робочий тиждень командою",
+          p: [
+            "Котеджі розраховані на 8–14 гостей, тому найвигідніше їхати не самому, а командою чи кількома сім’ями. Для невеликої компанії це готовий формат виїзної сесії: зранку стратегія за великим столом, удень — прогулянка, ввечері — спільна вечеря біля мангалу. Ніхто не шукає ресторан і таксі, а неформальна розмова біля чану часто дає більше, ніж зустріч у переговорній.",
+            "Якщо хтось із колег не залишається на ночівлю, а приїжджає на день, перебування кожного додаткового гостя коштує 800 грн незалежно від тривалості візиту, і в цю суму входять басейни й рушники. Про формат для більших заходів читайте в статті «Корпоратив у Карпатах: як організувати виїзд команди в Мигове».",
+          ],
+        },
+        {
+          h: "Що взяти з собою",
+          p: [
+            "Подовжувач і зарядні пристрої, павербанк, навушники, мобільний роутер або сім-карту іншого оператора, підставку для ноутбука, якщо довго працюєте. Постільна білизна, рушники, фен і засоби гігієни вже є в котеджі, а паркінг безкоштовний, тож у багажник поміститься все потрібне. Повний зимовий список — у статті «Що взяти в Карпати взимку: чекліст для сім’ї».",
+          ],
+        },
+        {
+          h: "Як забронювати робочий тиждень",
+          p: [
+            "Заїзд у котеджі з 14:00, виїзд до 11:00 — зручно приїхати в неділю ввечері й почати тиждень уже в горах. Орієнтовна вартість — від 14 000 грн за добу за будинок; умови для тривалішого проживання й будні дати уточнюйте під час бронювання. Залиште заявку з датами й кількістю людей — ми підберемо котедж і відповімо на питання про зв’язок у конкретному будинку.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "Remote work in the Carpathians: a week in a cottage in Myhove",
+      excerpt:
+        "Remote work in the Carpathians: how to set up a working week in a cottage in Myhove — connectivity, power, daily routine, working as a team and unwinding.",
+      body: [
+        {
+          p: [
+            "Remote work in the Carpathians is a chance to change the view from your window without taking leave. A laptop on a big wooden table, morning coffee overlooking the forest, and after the last call a swim or a wood-fired hot tub. Here is how to plan a working week in a cottage in Myhove so that the work does not suffer and the rest still feels like rest.",
+          ],
+        },
+        {
+          h: "Can you work from the mountains?",
+          p: [
+            "For many people this is no longer a question. Article 60-2 of Ukraine’s Labour Code defines remote work as work done “in any place of the employee’s choice” using information and communication technologies. The employee chooses the workplace and is responsible for safe conditions there, and allocates working time at their own discretion unless the employment contract says otherwise.",
+            "The same law guarantees a “disconnection period” — rest time when you may ignore work messages without it counting as a breach of discipline. It is set out in the employment contract. So before the trip, simply agree a schedule and availability with your team — and start packing.",
+          ],
+        },
+        {
+          h: "Connectivity: what to check in advance",
+          p: [
+            "For remote work, a stable internet connection comes first. Ask about Wi-Fi availability and speed in your particular cottage when booking; mobile coverage in the mountains depends on the operator and the terrain. Before the trip, check your operator’s coverage map for Myhove.",
+            "The most reliable setup is a backup channel: a mobile router or a smartphone with a data plan from a different operator. Avoid scheduling important video calls for the first day — test the connection on site first, and download large files at home.",
+          ],
+        },
+        {
+          h: "Light and heat without outage schedules",
+          p: [
+            "The second challenge of a working day in Ukraine is power cuts. The cottages at Hutir Solonets have their own power supply, so light and heat do not depend on outage schedules. Your laptop charges, the coffee machine works and the house stays warm even in frosty weather.",
+            "Just in case, bring a power bank and spare charging cables: you will certainly need them on the road and on walks.",
+          ],
+        },
+        {
+          h: "Where to set up your workspace",
+          p: [
+            "The whole cottage is yours, so there is room for everyone. The most comfortable place to work is the large dining table: it seats the whole group and fits a laptop, a second monitor and notebooks. The kitchen has a coffee machine and an electric kettle, so coffee is always at hand.",
+            "For calls, agree who uses which room: the houses have several bedrooms, so everyone can take one for meetings and leave the living room for shared work. The bedrooms have air conditioning. In summer you can spend part of the day working on the terrace with a view of the forest and mountains. Bring a headset with a microphone: in a large group it saves you from echo.",
+          ],
+        },
+        {
+          h: "A daily routine: work and mountains",
+          p: [
+            "A simple rhythm works best. Morning — a short walk in the forest that starts right by the farmstead, or a swim: the indoor pools are open daily from 08:00 to 22:00. Then focused work until lunch, while your head is fresh. Make the lunch break longer than at the office: get outside while it is light.",
+            "In winter it gets dark early, so plan active breaks for midday and calls and routine tasks for the evening. After work — the jacuzzi, sauna or wood-fired hot tub, and at the weekend a longer trail or the Myhove slopes. We collected weekend ideas in our article “A weekend in the Carpathians: a 2–3 day plan for Myhove”.",
+          ],
+        },
+        {
+          h: "How not to turn the trip into an office",
+          p: [
+            "The most common mistake is working in the mountains exactly as at home, just with a different video-call background. Set a clear end to the working day and switch off notifications when you head to the pool or out for a walk: that is precisely what the disconnection period in the law is for.",
+            "Plan at least one completely free day — say, Friday or Saturday — for a longer outing: to the waterfalls, to the bison in Berehomet or to the slopes. And do not cram everything into one week: two or three memorable outings beat a daily rush between calls and trails. Then you come home feeling rested rather than tired.",
+          ],
+        },
+        {
+          h: "A working week as a team",
+          p: [
+            "The cottages sleep 8–14 guests, so it makes most sense to come not alone but as a team or with several families. For a small company it is a ready-made offsite: strategy at the big table in the morning, a walk in the afternoon, a shared dinner by the barbecue in the evening. Nobody hunts for a restaurant or a taxi, and an informal chat in the hot tub often achieves more than a meeting room.",
+            "If a colleague comes just for the day without staying overnight, each additional guest costs 800 UAH regardless of the length of the visit, and that includes the pools and towels. For larger events, see our article “A corporate retreat in the Carpathians: how to plan a team trip to Myhove”.",
+          ],
+        },
+        {
+          h: "What to bring",
+          p: [
+            "An extension cord and chargers, a power bank, a headset, a mobile router or a SIM card from another operator, and a laptop stand if you work long hours. Bed linen, towels, a hairdryer and toiletries are already in the cottage, and parking is free, so everything you need fits in the boot. The full winter list is in our article “What to pack for the Carpathians in winter: a family checklist”.",
+          ],
+        },
+        {
+          h: "How to book a working week",
+          p: [
+            "Check-in is from 14:00 and check-out by 11:00 — handy for arriving on Sunday evening and starting the week already in the mountains. The indicative price is from 14,000 UAH per night for the whole house; ask about terms for longer stays and weekday dates when booking. Send us a request with your dates and the number of people — we will find a cottage and answer your questions about connectivity in that particular house.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "myhove-day-trip-from-chernivtsi",
+    date: "2026-12-14",
+    cover: "/assets/pool-outdoor-4.jpg",
+    uk: {
+      title: "Мигове на один день із Чернівців: що встигнути",
+      excerpt:
+        "Мигове на один день із Чернівців: дорога за годину, лижі чи ковзанка, коротка стежка, зубри в Берегометі. Орієнтовні ціни сезону 2026/27 і план дня.",
+      body: [
+        {
+          p: [
+            "Мигове на один день із Чернівців — найпростіший спосіб вибратися в гори без відпустки й довгих зборів. Село лежить приблизно за 60 км від міста, дорога займає близько години, тож до обіду ви вже на схилі чи лісовій стежці, а ввечері — вдома. Розповідаємо, як доїхати, що встигнути за день у кожен сезон і скільки це орієнтовно коштує.",
+          ],
+        },
+        {
+          h: "Як доїхати з Чернівців",
+          p: [
+            "Найзручніше — автомобілем: близько 60–63 км асфальтом у напрямку Берегомета й Вижниці, приблизно година дороги. У навігаторі шукайте «Мигове». Узимку обов’язкова зимова гума, а в снігопад закладайте більше часу.",
+            "Без машини можна поїхати маршруткою «Чернівці — Мигове» з центрального автовокзалу. Розклад змінюється, тож перевірте його напередодні й обов’язково дізнайтеся час останнього рейсу назад. Детальніше про всі варіанти — у статті «Як дістатися до Мигового: з Чернівців, Києва, Львова та Івано-Франківська».",
+          ],
+        },
+        {
+          h: "Узимку: лижі, ковзанка, тюбінг",
+          p: [
+            "Головна зимова причина приїхати — гірськолижний курорт. Тут дві основні траси на 1100 і 1300 метрів, навчальний схил із бебі-ліфтом і траса для тюбінгу. Сезон зазвичай триває з грудня до кінця березня; дату відкриття сезону 2026/27 станом на середину грудня ще не оголосили, тож перед виїздом перевірте, які траси працюють.",
+            "Орієнтовні ціни скіпасів на сезон 2026/27 за даними karpaty.rocks: година — 400 грн у будні та 500 грн у вихідні, три години — 700/800 грн, денний (9:00–18:00) — 1000/1150 грн, вечірнє катання (18:00–21:00) — 600/700 грн. За магнітну картку беруть заставу 50 грн. Прокат комплекту для дорослого — орієнтовно 400–450 грн за день. Ціни можуть змінитися, тож уточнюйте їх на касі.",
+            "Якщо лижі не для вас, є ковзанка просто неба: за даними курорту, година катання коштує 350 грн, і ковзани входять у вартість. Тюбінг — найвеселіший варіант для дітей.",
+          ],
+        },
+        {
+          h: "Коротка стежка замість схилу",
+          p: [
+            "Біля села є короткі марковані маршрути на годину-дві. «Стіжок» веде на гору над курортом із набором близько 329 метрів, «До вартових Недеї» — до музею просто неба на Малому Стіжку, а «Слідами графа Василька» — лісом, пов’язаним з історією роду Васильків. Узимку беріть накладки-шипи на взуття й повертайтеся засвітла: у грудні темніє ще до п’ятої. Опис маршрутів — у статті «Маршрути біля Мигового: короткі походи, нацпарк і водоспади».",
+          ],
+        },
+        {
+          h: "Зубри й нацпарк у Берегометі",
+          p: [
+            "Дорогою з Чернівців чи назад варто зупинитися в Берегометі — це за кілька кілометрів від Мигового. Тут адміністрація Вижницького національного парку й центр відтворення зубрів, де можна побачити цих велетнів зблизька. За наявними даними, центр працює в будні з 9:00 до 18:00, а у вихідні — за домовленістю, але ця інформація може бути застарілою, тож телефонуйте заздалегідь. Більше — у статті «Вижницький нацпарк і зубри в Берегометі: що побачити».",
+          ],
+        },
+        {
+          h: "Улітку й восени",
+          p: [
+            "У теплий сезон Мигове — це мотузковий парк, скеледром, квадроцикли, ролердром і кінні прогулянки. За пів години дороги — Буковинські водоспади в Розтоках і Сіручок у Товарниці: про те, як поєднати їх в один день, читайте в статті «Водоспади Буковини за один день: Сіручок, Сич і Гуки». Восени до цього додаються гриби й золоті букові ліси.",
+          ],
+        },
+        {
+          h: "Що взяти з собою",
+          p: [
+            "Паспорт або ID-картку, заряджений телефон і павербанк, трохи готівки на дрібні покупки й заставу за картку скіпаса. Термос із гарячим чаєм і перекус виручать на стежці й у черзі до витягу. Узимку — змінні шкарпетки й рукавиці, сонцезахисні окуляри та крем: на снігу сонце пече навіть у мороз.",
+            "Якщо їдете з дітьми, покладіть у машину сухий комплект одягу на зворотну дорогу — після тюбінгу й снігових баталій він знадобиться напевно. А тим, хто вперше стає на лижі, варто записатися на заняття в лижній школі: кілька годин з інструктором зекономлять сили й нерви.",
+          ],
+        },
+        {
+          h: "Приблизний план дня",
+          p: [
+            "Виїзд із Чернівців о 8:00, о 9:00 ви вже в Мигове. До обіду — схил або ковзанка, поки людей менше. Обід — у кафе біля курорту або з термосом і бутербродами. Після обіду — коротка стежка чи зупинка в Берегометі. Виїжджайте назад до сутінків, щоб не їхати гірською дорогою в темряві після втомливого дня.",
+            "Якщо хочеться ще й вечірнього катання, повертатися доведеться після 21:00 — і саме тоді виникає думка, що день у горах замалий.",
+          ],
+        },
+        {
+          h: "Коли одного дня мало",
+          p: [
+            "Один день — гарне знайомство, але справжній відпочинок починається, коли не треба поспішати назад. Залишившись на ніч, ви можете покататися ввечері, а потім зігрітися в критому басейні, джакузі чи чані на дровах «Хутора Солонець» — він у тихій частині того ж села. Криті басейни працюють щодня з 08:00 до 22:00, у котеджах — кухня, мангал і тераса з видом на гори, а паркінг безкоштовний.",
+            "Котеджі розраховані на компанії від 8 до 14 гостей, тож це зручно для кількох сімей чи друзів. Заїзд з 14:00, виїзд до 11:00; орієнтовна вартість — від 14 000 грн за добу за будинок, ціни на конкретні дати уточнюйте під час бронювання. Ідеї на довшу поїздку — у статті «Вихідні в Карпатах: план на 2–3 дні в Мигове». Залиште заявку — підберемо котедж і дати.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "A day trip to Myhove from Chernivtsi: what to fit in",
+      excerpt:
+        "A day trip to Myhove from Chernivtsi: an hour’s drive, skiing or skating, a short trail, bison in Berehomet. 2026/27 prices and a plan for the day.",
+      body: [
+        {
+          p: [
+            "A day trip to Myhove from Chernivtsi is the easiest way to get into the mountains without taking leave or packing for days. The village is about 60 km from the city and the drive takes around an hour, so by lunchtime you are on the slope or a forest trail, and in the evening you are home. Here is how to get there, what you can fit into a day in each season and roughly what it costs.",
+          ],
+        },
+        {
+          h: "Getting there from Chernivtsi",
+          p: [
+            "A car is the most convenient: about 60–63 km of tarmac towards Berehomet and Vyzhnytsia, roughly an hour’s drive. Enter “Myhove” in your navigator. Winter tyres are essential in winter, and in snowfall allow extra time.",
+            "Without a car you can take the “Chernivtsi — Myhove” minibus from the central bus station. The timetable changes, so check it the day before and be sure to find out when the last bus back leaves. More on all the options in our article “How to get to Myhove from Chernivtsi, Kyiv, Lviv and Ivano-Frankivsk”.",
+          ],
+        },
+        {
+          h: "Winter: skiing, skating, tubing",
+          p: [
+            "The main winter reason to come is the ski resort. It has two main runs of 1,100 and 1,300 metres, a training slope with a baby lift and a tubing track. The season usually runs from December to the end of March; as of mid-December the opening date for 2026/27 has not been announced, so check which runs are open before you set off.",
+            "Indicative ski pass prices for 2026/27 according to karpaty.rocks: one hour — 400 UAH on weekdays and 500 UAH at weekends, three hours — 700/800 UAH, a day pass (9:00–18:00) — 1,000/1,150 UAH, evening skiing (18:00–21:00) — 600/700 UAH. The magnetic card requires a 50 UAH deposit. An adult rental set costs roughly 400–450 UAH a day. Prices may change, so check at the ticket office.",
+            "If skiing is not for you, there is an open-air ice rink: according to the resort, an hour of skating costs 350 UAH with skates included. Tubing is the most fun option for children.",
+          ],
+        },
+        {
+          h: "A short trail instead of the slope",
+          p: [
+            "Near the village there are short marked trails of an hour or two. “Stizhok” climbs the hill above the resort with about 329 metres of ascent, “To the Guardians of Nedeia” leads to an open-air museum on Malyi Stizhok, and “In the Footsteps of Count Wassilko” goes through forest linked to the history of the Wassilko family. In winter bring ice grips for your boots and be back before dark: in December it gets dark before five. Route descriptions are in our article “Trails near Myhove: short hikes, a national park and waterfalls”.",
+          ],
+        },
+        {
+          h: "Bison and the national park in Berehomet",
+          p: [
+            "On the way from Chernivtsi or back, stop in Berehomet, a few kilometres from Myhove. It is home to the administration of Vyzhnytsia National Park and a bison breeding centre where you can see these giants up close. According to available information, the centre is open on weekdays from 9:00 to 18:00 and at weekends by arrangement, but this may be out of date, so call ahead. More in our article “Vyzhnytsia National Park and the bison of Berehomet”.",
+          ],
+        },
+        {
+          h: "Summer and autumn",
+          p: [
+            "In the warm season Myhove offers a rope park, a climbing wall, quad bikes, a roller rink and horse riding. Half an hour away are the Bukovyna Waterfalls in Roztoky and Siruchok in Tovarnytsia: see our article “Bukovyna waterfalls in one day: Siruchok, Sych and the Huks” for how to combine them. In autumn, add mushrooms and golden beech forests.",
+          ],
+        },
+        {
+          h: "What to bring",
+          p: [
+            "A passport or ID card, a charged phone and a power bank, and some cash for small purchases and the ski pass card deposit. A thermos of hot tea and a snack come in handy on the trail and in the lift queue. In winter — spare socks and gloves, sunglasses and sunscreen: on snow the sun burns even in frost.",
+            "If you are travelling with children, leave a dry set of clothes in the car for the drive home — after tubing and snowball fights you will definitely need it. And first-timers on skis should book a lesson at the ski school: a few hours with an instructor save both energy and nerves.",
+          ],
+        },
+        {
+          h: "A rough plan for the day",
+          p: [
+            "Leave Chernivtsi at 8:00 and you are in Myhove by 9:00. Before lunch — the slope or the rink, while it is less busy. Lunch at a café near the resort or from a thermos and sandwiches. After lunch — a short trail or a stop in Berehomet. Head back before dusk so you are not driving a mountain road in the dark after a tiring day.",
+            "If you also want evening skiing, you will be heading home after 21:00 — and that is usually when you realise one day in the mountains is not enough.",
+          ],
+        },
+        {
+          h: "When one day is not enough",
+          p: [
+            "One day is a good introduction, but real rest begins when you do not have to rush back. Stay the night and you can ski in the evening, then warm up in the indoor pool, jacuzzi or wood-fired hot tub at Hutir Solonets, in a quiet part of the same village. The indoor pools are open daily from 08:00 to 22:00, the cottages have a kitchen, a barbecue and a terrace with mountain views, and parking is free.",
+            "The cottages are designed for groups of 8 to 14 guests, which suits several families or friends. Check-in is from 14:00, check-out by 11:00; the indicative price is from 14,000 UAH per night for the whole house, and prices for specific dates are confirmed when booking. For a longer trip, see our article “A weekend in the Carpathians: a 2–3 day plan for Myhove”. Send us a request — we will find a cottage and dates for you.",
+          ],
+        },
+      ],
+    },
+  },
+  {
     slug: "mahura-lunhul-peaks",
     date: "2026-12-07",
     cover: "/assets/cottage-1-2.jpg",
