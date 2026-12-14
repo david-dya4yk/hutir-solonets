@@ -45,21 +45,24 @@
 - [x] Вершини біля Мигового: похід на Магуру і Лунгул — `mahura-lunhul-peaks` (2026-12-07)
 - [x] Буковинська кухня: що скуштувати в Карпатах — `bukovynian-cuisine` (2026-12-07)
 - [x] Урочище Солонець у Мигове: історія місця і солоного джерела — `solonets-history` (2026-12-07)
+- [x] Водохреще 2027 на Буковині: традиції й освячення води — `epiphany-bukovyna-2027` (2026-12-14)
+- [x] Віддалена робота в Карпатах: тиждень у котеджі в Мигове — `remote-work-carpathians` (2026-12-14)
+- [x] Мигове на один день із Чернівців: що встигнути — `myhove-day-trip-from-chernivtsi` (2026-12-14)
 
 ## Черга
 
 ### Свята (сезонні, пріоритет)
 
-- [ ] Водохреще на Буковині 2027: традиції й де побачити освячення води — до 6 січня
+_Наразі немає актуальних святкових тем._
 
 ### Відпочинок у Карпатах і Мигове
 
-- [ ] Віддалена робота в Карпатах: тиждень у котеджі з автономним живленням
-- [ ] Мигове на один день із Чернівців: що встигнути
+- [ ] Відпочинок у Карпатах посеред тижня: чому будні вигідніші й тихіші
 
 ### Зима
 
 - [ ] Перший раз на лижах у Мигове: поради новачкам і дітям
+- [ ] Лютий у Карпатах: найсніжніший місяць у Мигове — до 28 лютого
 
 ### Природа і походи
 
@@ -122,3 +125,9 @@
 - Солоні джерела Буковини, експедиція 1783 р., указ 1798 р.: https://ceeol.com/search/article-detail?id=1042106, https://ceeol.com/search/article-detail?id=1042491; галотопоніми: https://ceeol.com/search/article-detail?id=1193558
 - Солеварні Галичини й Буковини: https://ela.kpi.ua/items/73deeeaf-f0f2-486f-b3bf-9d7284e9bc43/full, https://zaxid.net/rekviyem_za_galitskoyu_sillyu_n1243792
 - Солонці для диких тварин: https://suspilne.media/193419-v-lisomislivskih-gospodarstvah-zakarpatta-rozklali-solonci-dla-dikih-tvarin/
+- Водохреще 2027 (6 січня, середа; старий стиль — 19 січня; святвечір, голодна кутя, хрест із льоду): https://vikna.tv/styl-zhyttya/svyata/vodohreshha-2027-roku-data-tradycziyi-znachennya-svyata/, https://zn.ua/ukr/UKRAINE/vodokhreshche-traditsiji-svjata.html
+- Освячення води в храмах Чернівців (розклад 2026): https://suspilne.media/chernivtsi/1205618-de-u-cernivcah-osvacuvatimut-vodu-na-vodohrese/; без облаштованих місць для купання: https://suspilne.media/chernivtsi/1204292-u-cernivcah-na-vodohrese-ne-budut-oblastovuvati-misca-dla-kupanna/
+- Безпечне занурення в ополонку (МОЗ: 3–5 с, до 2 хв; протипоказання): https://moz.gov.ua/uk/pjat-pravil-bezpechnogo-zanurennja; ДСНС (не більше 1 хв, обладнані ополонки): https://www.kmu.gov.ua/news/247876514
+- Дистанційна робота, ст. 60-2 КЗпП (місце за вибором працівника, період відключення): https://urst.com.ua/kzpp/st-60-2
+- Курорт Мигове 2026/27 (траси, витяги, скіпаси 400/500, 700/800, 1000/1150, вечір 600/700 грн, прокат 400–450 грн, маршрутка «Чернівці — Мигове»; дані суперечливі — «орієнтовно»): https://karpaty.rocks/girskolyzhnyy-kurort-mygovo; ціни 2025: https://zymaghory.com/tourism/myhove/ukr
+- Ковзанка в Мигове (350 грн/год, ковзани включено): https://www.migovo.com.ua/lodoviy-maydanchik-kovzanka
