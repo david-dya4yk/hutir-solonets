@@ -113,3 +113,22 @@
   height: 56px;
   padding: 0 30px;
 }
+
+@media (width < 900px) {
+  .hero {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+
+    /* Starts below the fixed header, so it does not cover the photo. */
+    margin-top: 68px;
+  }
+
+  .heroText {
+    padding-bottom: 52px;
+  }
+
+  .heroTitle {
+    font-size: clamp(36px, 9vw, 64px);
+  }
+}

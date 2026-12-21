@@ -14,7 +14,8 @@ import { LazyImage } from "@/components/ui/LazyImage";
 import { Lines } from "@/components/ui/Lines";
 import { Media } from "@/components/ui/Media";
 import { getContent } from "@/content";
-import { OFFERS_ENABLED } from "@/content/site";
+// Used by the hidden offer section below; restore together with it.
+// import { OFFERS_ENABLED } from "@/content/site";
 import { homeSchema } from "@/lib/schema";
 import { alternates } from "@/lib/seo";
 import { localePath } from "@/locales/config";
@@ -197,6 +198,7 @@ export default async function HomePage(props: PageProps<"/[locale]">): Promise<R
         </div>
       </section>
 
+      {/* Offer hidden for now.
       <section className={ui.soft}>
         <div className={ui.section}>
           <div className={styles.offer}>
@@ -225,6 +227,7 @@ export default async function HomePage(props: PageProps<"/[locale]">): Promise<R
           </div>
         </div>
       </section>
+      */}
 
       <section className={styles.faqSection}>
         <div className={styles.faq}>

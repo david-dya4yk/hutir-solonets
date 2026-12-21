@@ -6,7 +6,9 @@ import { useContent } from "@/content/ContentProvider";
 import { prefersReducedMotion } from "@/lib/ready";
 import { useI18n } from "@/locales/client";
 
-import type { Room } from "@/content/site";
+import { Slides } from "../ui/Slides";
+
+import type { CottageRoom, Room, SlideImage } from "@/content/site";
 import type { ReactNode } from "react";
 
 import styles from "./RoomTabs.module.css";
@@ -16,8 +18,10 @@ type Phase = "idle" | "out" | "in";
 
 export function RoomTabs({
   rooms: own,
+  photos,
 }: {
   readonly rooms?: readonly Room[] | undefined;
+  readonly photos?: Readonly<Partial<Record<CottageRoom, readonly SlideImage[]>>>;
 }): ReactNode {
   const [room, setRoom] = useState(0);
   const [phase, setPhase] = useState<Phase>("idle");
@@ -81,6 +85,8 @@ export function RoomTabs({
     return null;
   }
 
+  const images = (current.kind === undefined ? undefined : photos?.[current.kind]) ?? [];
+
   return (
     <>
       <div className={styles.tabsWrap} data-reveal="">
@@ -140,8 +146,21 @@ export function RoomTabs({
           </div>
         </div>
         <div className={`${ui.frame} ${styles.photo}`}>
-          <div className={`${ui.fill} ${ui.stripes}`} />
-          <span className={ui.caption}>{t("common.photo", { label: current.shot })}</span>
+          {images.length > 0 ? (
+            <Slides
+              key={current.title}
+              arrows
+              captionClass={ui.caption}
+              sizes="(max-width: 980px) 100vw, 50vw"
+              images={images}
+              labels={images.map((p) => p.alt)}
+            />
+          ) : (
+            <>
+              <div className={`${ui.fill} ${ui.stripes}`} />
+              <span className={ui.caption}>{t("common.photo", { label: current.shot })}</span>
+            </>
+          )}
         </div>
       </div>
     </>

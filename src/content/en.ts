@@ -1,19 +1,22 @@
 import type { Room } from "./site";
 import type { LocalContent } from "./types";
 
-const BEDROOM_1_2 = ["Double bed", "Two chairs and a table", "Wardrobe"];
-
-const ROOMS_1_2: readonly Room[] = [
+const ROOMS_1: readonly Room[] = [
   {
+    kind: "living",
     title: "Living room",
-    shot: "studio living room with kitchen",
-    text: "A spacious 32.3 m² studio living room with a kitchen, an electric fireplace and a set dining table.",
+    shot: "living room",
+    text: "A spacious studio living room with a kitchen, 32.3 m² in total: an electric fireplace, a sofa and a set dining table.",
+    items: ["Sofa bed", "Electric fireplace", "TV", "Set dining table"],
+  },
+  {
+    kind: "kitchen",
+    title: "Kitchen",
+    shot: "kitchen",
+    text: "A kitchen next to the living room, with everything to cook breakfast or dinner for the group.",
     items: [
-      "Sofa bed",
-      "Electric fireplace",
-      "TV",
-      "Set dining table",
       "Gas hob",
+      "Fridge",
       "Microwave",
       "Electric kettle",
       "Sink",
@@ -22,30 +25,21 @@ const ROOMS_1_2: readonly Room[] = [
     ],
   },
   {
-    title: "Bedroom 1",
-    shot: "bedroom 1",
-    text: "A 15 m² bedroom. The 5 m² bathroom is entered from the hallway.",
-    items: BEDROOM_1_2,
+    kind: "bedroom",
+    title: "Bedroom",
+    shot: "bedroom",
+    text: "Four bedrooms: two of 15 m² and two of 16.1 m². The two larger ones have their own bathrooms.",
+    items: ["Double bed", "Two chairs and a table", "Wardrobe"],
   },
   {
-    title: "Bedroom 2",
-    shot: "bedroom 2",
-    text: "A 16.1 m² bedroom with its own 5 m² bathroom.",
-    items: [...BEDROOM_1_2, "En-suite bathroom"],
+    kind: "bathroom",
+    title: "Bathroom",
+    shot: "bathroom",
+    text: "Bathrooms from 5 m²: two bedrooms have their own, and another is entered from the hallway.",
+    items: ["Shower", "Toilet", "Washbasin", "Heated towel rail", "Hair dryer"],
   },
   {
-    title: "Bedroom 3",
-    shot: "bedroom 3",
-    text: "A 16.1 m² bedroom with its own 5 m² bathroom.",
-    items: [...BEDROOM_1_2, "En-suite bathroom"],
-  },
-  {
-    title: "Bedroom 4",
-    shot: "bedroom 4",
-    text: "A 15 m² bedroom with a 5.4 m² bathroom.",
-    items: [...BEDROOM_1_2, "Bathroom"],
-  },
-  {
+    kind: "terrace",
     title: "Terrace",
     shot: "terrace",
     text: "A spot for morning coffee and evening talks in the fresh air.",
@@ -53,110 +47,123 @@ const ROOMS_1_2: readonly Room[] = [
   },
 ];
 
-const BEDROOM_3 = ["Double bed", "Bedside bench", "Clothes rack", "En-suite bathroom"];
-
 const ROOMS_3: readonly Room[] = [
   {
+    kind: "living",
     title: "Living room",
-    shot: "studio living room with kitchen",
+    shot: "living room",
     text: "A studio living room with a kitchen and a set dining table.",
-    items: [
-      "Sofa bed",
-      "Coffee table",
-      "TV",
-      "Set dining table",
-      "Electric hob",
-      "Microwave",
-      "Electric kettle",
-      "Sink",
-      "Extra dishes",
-    ],
+    items: ["Sofa bed", "Coffee table", "TV", "Set dining table"],
   },
   {
-    title: "Bedroom 1",
-    shot: "bedroom 1",
-    text: "A bedroom with a double bed and an extra sofa.",
-    items: ["Double bed", "Sofa"],
+    kind: "kitchen",
+    title: "Kitchen",
+    shot: "kitchen",
+    text: "A kitchen sharing one space with the living room and dining table.",
+    items: ["Electric hob", "Fridge", "Microwave", "Electric kettle", "Sink", "Extra dishes"],
   },
   {
+    kind: "bedroom",
+    title: "Bedroom",
+    shot: "bedroom",
+    text: "Three bedrooms: one with an extra sofa and two with their own bathrooms.",
+    items: ["Double bed", "Bedside bench", "Clothes rack"],
+  },
+  {
+    kind: "bathroom",
     title: "Bathroom",
     shot: "bathroom",
-    text: "A bathroom with a shower and a water heater.",
-    items: ["Shower", "Toilet", "Washbasin", "Water heater"],
+    text: "A bathroom with a shower and a water heater, plus en-suite bathrooms in two bedrooms.",
+    items: ["Shower", "Toilet", "Washbasin", "Water heater", "Hair dryer"],
   },
   {
-    title: "Bedroom 2",
-    shot: "bedroom 2",
-    text: "A bedroom with its own bathroom.",
-    items: BEDROOM_3,
-  },
-  {
-    title: "Bedroom 3",
-    shot: "bedroom 3",
-    text: "A bedroom with its own bathroom.",
-    items: BEDROOM_3,
+    kind: "terrace",
+    title: "Terrace",
+    shot: "terrace",
+    text: "A covered terrace with a forest view.",
+    items: ["Roof cover", "Forest view"],
   },
 ];
 
-const BEDROOM_5_6 = [
-  "Double bed",
-  "Wardrobe",
-  "Bedside bench",
-  "Bedside tables",
-  "Armchair",
-  "Lamp",
-  "En-suite bathroom",
-];
-
-const ROOMS_5_6: readonly Room[] = [
+const ROOMS_5: readonly Room[] = [
   {
+    kind: "living",
     title: "Living room",
-    shot: "living room with kitchen",
-    text: "A large 51 m² living room with a kitchen and a set dining table for 12 guests.",
+    shot: "living room",
+    text: "A large living room with a kitchen, 51 m² in total, and a set dining table for 12 guests.",
+    items: ["Sofa bed", "TV", "Set dining table", "12 chairs"],
+  },
+  {
+    kind: "kitchen",
+    title: "Kitchen",
+    shot: "kitchen",
+    text: "A kitchen open to the living room, so whoever cooks stays with the company.",
     items: [
-      "Sofa bed",
-      "TV",
-      "Set dining table",
-      "12 chairs",
       "Gas hob",
+      "Fridge",
       "Microwave",
       "Electric kettle",
-      "Fridge",
       "Extra dishes",
-      "Toilet",
+      "Bottled drinking water",
     ],
   },
   {
-    title: "Bedroom 1",
-    shot: "bedroom 1",
-    text: "A 16.7 m² ground-floor bedroom with its own 3.8 m² bathroom.",
-    items: BEDROOM_5_6,
+    kind: "bedroom",
+    title: "Bedroom",
+    shot: "bedroom",
+    text: "Five bedrooms from 10.6 to 17 m², one of them on the ground floor. Each has its own bathroom.",
+    items: ["Double bed", "Wardrobe", "Bedside bench", "Bedside tables", "Armchair", "Lamp"],
   },
   {
-    title: "Bedroom 2",
-    shot: "bedroom 2",
-    text: "A 17 m² bedroom with its own 3 m² bathroom.",
-    items: BEDROOM_5_6,
+    kind: "bathroom",
+    title: "Bathroom",
+    shot: "bathroom",
+    text: "An en-suite bathroom in every bedroom and a separate toilet by the living room.",
+    items: ["Shower", "Toilet", "Washbasin", "Heated towel rail", "Hair dryer"],
   },
   {
-    title: "Bedroom 3",
-    shot: "bedroom 3",
-    text: "A 17 m² bedroom with its own bathroom.",
-    items: BEDROOM_5_6,
-  },
-  {
-    title: "Bedroom 4",
-    shot: "bedroom 4",
-    text: "A 10.6 m² bedroom with its own bathroom.",
-    items: BEDROOM_5_6,
-  },
-  {
-    title: "Bedroom 5",
-    shot: "bedroom 5",
-    text: "A 14.3 m² bedroom with its own bathroom.",
-    items: BEDROOM_5_6,
+    kind: "terrace",
+    title: "Terrace",
+    shot: "terrace",
+    text: "A private terrace overlooking the forest.",
+    items: ["Table", "Sofas", "Forest view"],
   },
 ];
+
+const ROOMS_7: readonly Room[] = [
+  {
+    kind: "kitchen",
+    title: "Kitchen studio",
+    shot: "kitchen studio",
+    text: "A kitchen, a large dining table and a lounge area in one bright space.",
+    items: ["Set dining table", "Kitchen island", "Fridge", "Microwave", "Dishes", "Sofa", "TV"],
+  },
+  {
+    kind: "bedroom",
+    title: "Bedroom",
+    shot: "bedroom",
+    text: "Four bright bedrooms with large windows.",
+    items: ["Double bed", "Wardrobe", "Bedside tables", "Armchair"],
+  },
+  {
+    kind: "bathroom",
+    title: "Bathroom",
+    shot: "bathroom",
+    text: "A shower, soft light and fresh towels for every guest.",
+    items: ["Shower", "Toilet", "Washbasin", "Heated towel rail", "Hair dryer"],
+  },
+  {
+    kind: "terrace",
+    title: "Terrace",
+    shot: "terrace",
+    text: "A spacious terrace with a mountain view.",
+    items: ["Table", "Armchairs", "Mountain view"],
+  },
+];
+
+/** Tabs follow the photo folders: cottage 2 has no bathroom shots, cottage 6 no terrace ones. */
+const ROOMS_2 = ROOMS_1.filter((r) => r.kind !== "bathroom");
+const ROOMS_6 = ROOMS_5.filter((r) => r.kind !== "terrace");
 
 export const en: LocalContent = {
   cottages: [
@@ -164,13 +171,13 @@ export const en: LocalContent = {
       shot: "balcony with a ridge view",
       tagline: "Next to the pool.",
       desc: "A two-storey cottage with distinctive Ukrainian mountain architecture, set near the outdoor pool, slightly aside from the main poolside area. The windows look out over the grounds and the surrounding forest.",
-      rooms: ROOMS_1_2,
+      rooms: ROOMS_1,
     },
     {
       shot: "terrace and meadow",
       tagline: "Closest to the pool.",
       desc: "A two-storey cottage in the traditional Ukrainian mountain style, set right next to the outdoor pool. The windows look out over the pool, the grounds and the forest. Parking is close by.",
-      rooms: ROOMS_1_2,
+      rooms: ROOMS_2,
     },
     {
       shot: "forest edge, morning mist",
@@ -179,26 +186,22 @@ export const en: LocalContent = {
       rooms: ROOMS_3,
     },
     {
-      shot: "facade and barbecue area",
-      tagline: "For two families.",
-      desc: "The largest in the complex — for a big family or two families together. A private barbecue area is right next to it.",
-    },
-    {
       shot: "terrace by the playground",
       tagline: "Closer to nature.",
       desc: "A two-storey cottage in Scandinavian minimalist style, set in the modern part of the complex, closest to the forest. It has its own terrace overlooking the forest and a barbecue area. The windows look out over the forest and the grounds.",
-      rooms: ROOMS_5_6,
+      rooms: ROOMS_5,
     },
     {
       shot: "panoramic windows, mountains",
       tagline: "Overlooking the meadow.",
       desc: "A two-storey cottage in Scandinavian minimalist style, set at the far left of the modern part of the complex. It has its own terrace overlooking a green meadow and a barbecue area. The windows look out over nature and the grounds.",
-      rooms: ROOMS_5_6,
+      rooms: ROOMS_6,
     },
     {
       shot: "path to the hot tub",
       tagline: "With a panoramic mountain view.",
       desc: "A special cottage in Scandinavian minimalist style, on the upper floor of the building with a separate entrance. The only single-level cottage in the complex. The windows open onto a picturesque view of the mountains and the grounds of Hutir Solonets. The ground floor of the building houses the indoor pool, open to all guests.",
+      rooms: ROOMS_7,
     },
   ],
   features: [
@@ -282,24 +285,22 @@ export const en: LocalContent = {
       title: "Two indoor pools",
       text: "The warm pools are open in any weather. Large windows look out onto the forest — swim and watch the leaves fall.",
       slides: [
-        "indoor pool, windows onto the garden",
-        "a walk along the pool",
-        "kids in the lit pool",
-        "friends at the pool edge",
-        "the pool in the evening",
+        "indoor pool and loungers",
         "the second indoor pool",
-        "the second pool, windows onto the forest",
+        "kids in the lit pool",
+        "loungers by the water",
+        "the second pool, stairs and armchairs",
       ],
       images: [
         {
-          src: "/assets/pool-indoor-1.jpg",
-          alt: "Indoor pool with light lines on the ceiling, wicker lamps and floor-to-ceiling windows onto the garden",
-          position: "center 55%",
+          src: "/assets/pool-new-1.jpg",
+          alt: "Indoor pool with panoramic windows, wooden armchairs and loungers",
+          position: "center 60%",
         },
         {
-          src: "/assets/pool-indoor-2.jpg",
-          alt: "A guest walking along the indoor pool past the large windows",
-          position: "center 45%",
+          src: "/assets/pool-old-1.jpg",
+          alt: "The second indoor pool with mosaic tiles and windows on both sides",
+          position: "center 60%",
         },
         {
           src: "/assets/pool-indoor-3.jpg",
@@ -307,23 +308,13 @@ export const en: LocalContent = {
           position: "center 55%",
         },
         {
-          src: "/assets/pool-indoor-4.jpg",
-          alt: "Three friends leaning on the edge of the indoor pool",
-          position: "center 40%",
+          src: "/assets/pool-new-2.jpg",
+          alt: "Striped loungers under wicker lamps by the pool",
+          position: "center 50%",
         },
         {
-          src: "/assets/pool-indoor-5.jpg",
-          alt: "Two guests in the indoor pool lit for the evening",
-          position: "center 65%",
-        },
-        {
-          src: "/assets/pool-indoor-6.jpg",
-          alt: "The second indoor pool with mosaic tiles and a lounger by the windows",
-          position: "center 55%",
-        },
-        {
-          src: "/assets/pool-indoor-7.jpg",
-          alt: "The second indoor pool with the terrace and forest through the windows",
+          src: "/assets/pool-old-2.jpg",
+          alt: "The second indoor pool with stairs to a mezzanine and wicker armchairs",
           position: "center 55%",
         },
       ],
@@ -387,7 +378,24 @@ export const en: LocalContent = {
     {
       title: "Finnish sauna",
       text: "Dry heat, the scent of wood and silence. After the steam room — into the pool or out into the fresh air, then back into the warmth.",
-      slides: ["sauna, wooden benches"],
+      slides: ["sauna, wooden benches", "sauna, stone wall and stove", "bucket and ladle"],
+      images: [
+        {
+          src: "/assets/sauna-1.jpg",
+          alt: "Finnish sauna with wooden benches in warm light",
+          position: "center 55%",
+        },
+        {
+          src: "/assets/sauna-2.jpg",
+          alt: "Sauna with a stone wall and stove, the indoor pool seen through the door",
+          position: "center 55%",
+        },
+        {
+          src: "/assets/sauna-3.jpg",
+          alt: "Wooden bucket and ladle on a sauna bench",
+          position: "center 60%",
+        },
+      ],
     },
   ],
   faq: [

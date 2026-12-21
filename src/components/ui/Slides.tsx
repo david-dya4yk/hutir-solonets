@@ -15,11 +15,16 @@ const INTERVAL = 6000;
 
 const SWIPE_PX = 40;
 
+/** Short sets are repeated, so a slide leaving the view is never the one coming in. */
+const MIN_CELLS = 5;
+
 type SlidesProps = {
   readonly labels: readonly string[];
   readonly captionClass: string;
   readonly shade?: boolean;
   readonly segments?: "edge" | "inset";
+  /** Previous/next buttons with a counter, for sets too long for segments. */
+  readonly arrows?: boolean;
   readonly images?: readonly (SlideImage | undefined)[];
   readonly sizes?: string;
   readonly offset?: number;
@@ -30,20 +35,33 @@ export function Slides({
   captionClass,
   shade = false,
   segments,
+  arrows = false,
   images = [],
   sizes = "(max-width: 900px) 100vw, 60vw",
   offset = 0,
 }: SlidesProps): ReactNode {
-  const [index, setIndex] = useState(0);
+  // Grows without wrapping: the track only ever moves on, and slides are re-placed ahead of it.
+  const [pos, setPos] = useState(0);
   const t = useI18n();
   const n = labels.length;
+  const index = n === 0 ? 0 : ((pos % n) + n) % n;
+  const cells = n < 2 ? n : n * Math.ceil(MIN_CELLS / n);
 
   const started = useRef(false);
   const swipe = useRef<{ x: number; y: number } | null>(null);
 
   const go = (delta: number): void => {
-    setIndex((i) => (i + delta + n) % n);
+    setPos((p) => p + delta);
   };
+
+  /** Takes the shorter way round to slide `j`. */
+  const goTo = (j: number): void => {
+    const ahead = (j - index + n) % n;
+    go(ahead > n / 2 ? ahead - n : ahead);
+  };
+
+  /** Nearest place to the current position where cell `c` repeats. */
+  const placeOf = (c: number): number => c + cells * Math.ceil((pos - c) / cells - 0.5);
 
   const onPointerDown = (e: PointerEvent<HTMLDivElement>): void => {
     swipe.current = { x: e.clientX, y: e.clientY };
@@ -70,30 +88,37 @@ export function Slides({
     const t = window.setTimeout(
       () => {
         started.current = true;
-        setIndex((i) => (i + 1) % n);
+        setPos((p) => p + 1);
       },
       INTERVAL + (started.current ? 0 : offset),
     );
     return () => {
       window.clearTimeout(t);
     };
-  }, [index, n, offset]);
+  }, [pos, n, offset]);
 
   return (
     <>
       <div
         className={n > 1 ? styles.trackSwipe : styles.track}
-        style={{ transform: `translateX(-${String(index * 100)}%)` }}
+        style={{ transform: `translateX(-${String(pos * 100)}%)` }}
         onPointerDown={onPointerDown}
         onPointerUp={onPointerUp}
         onPointerCancel={() => {
           swipe.current = null;
         }}
       >
-        {labels.map((label, j) => {
+        {Array.from({ length: cells }, (_, c) => {
+          const j = c % n;
+          const label = labels[j];
           const image = images[j];
           return (
-            <div key={image?.src ?? label} className={styles.slide}>
+            <div
+              key={c}
+              className={styles.slide}
+              style={{ transform: `translateX(${String(placeOf(c) * 100)}%)` }}
+              aria-hidden={j !== index}
+            >
               {image === undefined ? null : (
                 <Image
                   src={image.src}
@@ -121,12 +146,39 @@ export function Slides({
               aria-label={t("slides.photo", { n: j + 1 })}
               aria-current={j === index}
               onClick={() => {
-                setIndex(j);
+                goTo(j);
               }}
             >
               <span className={j === index ? styles.barOn : styles.bar} />
             </button>
           ))}
+        </div>
+      )}
+      {arrows && n > 1 && (
+        <div className={styles.controls}>
+          <button
+            type="button"
+            className={styles.arrow}
+            aria-label={t("reviews.prev")}
+            onClick={() => {
+              go(-1);
+            }}
+          >
+            ‹
+          </button>
+          <span className={styles.count}>
+            {index + 1} / {n}
+          </span>
+          <button
+            type="button"
+            className={styles.arrow}
+            aria-label={t("reviews.next")}
+            onClick={() => {
+              go(1);
+            }}
+          >
+            ›
+          </button>
         </div>
       )}
     </>

@@ -5,10 +5,10 @@ export default {
     title: "Hutir Solonets — cottages and SPA in the Carpathians, Myhove",
     template: "%s · Hutir Solonets",
     description:
-      "Cottages for 8–14 guests, pools, a jacuzzi and a wood-fired hot tub in the forest near Myhove, Bukovynian Carpathians.",
-    cottagesTitle: "Cottages in the Carpathians for 8–14 guests",
+      "Cottages for 8–12 guests, pools, a jacuzzi and a wood-fired hot tub in the forest near Myhove, Bukovynian Carpathians.",
+    cottagesTitle: "Cottages in the Carpathians for 8–12 guests",
     cottagesDescription:
-      "Cottages in the Carpathians for 8–14 guests in the forest in Myhove: kitchen, terrace, barbecue, pools and a hot tub on site. Prices, photos and booking.",
+      "Cottages in the Carpathians for 8–12 guests in the forest in Myhove: kitchen, terrace, barbecue, pools and a hot tub on site. Prices, photos and booking.",
     cottageTitle: "Carpathian cottage for {guests} guests — No. {n}",
     cottageDescription: "{area} m² · up to {guests} guests · bedrooms: {beds}. {desc}",
     spaTitle: "SPA, pools and hot tub in the Carpathians",
@@ -63,7 +63,7 @@ export default {
     introBody:
       "We have created a place where you want to stay a little longer. Among the Carpathian mountains, where Bukovynian hospitality meets modern comfort.",
     cottagesTile: "Cottages",
-    cottagesEyebrow: "SLEEP: 6 TO 14 GUESTS.",
+    cottagesEyebrow: "SLEEP: 6 TO 12 GUESTS.",
     cottagesText:
       "A space where every detail of your stay has been thought through. Our cottages are fully equipped with everything you need to feel at home.",
     spaTile: "SPA & pools",
@@ -110,7 +110,7 @@ export default {
   cottages: {
     title1: "Cottages.",
     title2: "Choose yours.",
-    lead: "Cottages for 8–14 guests. Choose yours and send a request — we will call you back to confirm the dates.",
+    lead: "Cottages for 8–12 guests. Choose yours and send a request — we will call you back to confirm the dates.",
     more: "Learn more",
     photoAlt: "Wooden cottages by the outdoor pool, a hammock on the deck",
     shot: "cottage {n}, {shot}",
@@ -124,6 +124,8 @@ export default {
       bedroom: "bedroom",
       bathroom: "bathroom",
       terrace: "terrace",
+      balcony: "balcony",
+      hall: "hallway",
     },
     photoAlt: "{cottage} — {room}",
     shotLiving: "living room in the evening light",

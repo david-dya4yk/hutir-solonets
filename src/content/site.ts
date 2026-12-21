@@ -1,7 +1,15 @@
 import type { Locale } from "@/locales/config";
 
 export type CottageRoom =
-  "exterior" | "dining" | "living" | "kitchen" | "bedroom" | "bathroom" | "terrace";
+  | "exterior"
+  | "dining"
+  | "living"
+  | "kitchen"
+  | "bedroom"
+  | "bathroom"
+  | "terrace"
+  | "balcony"
+  | "hall";
 
 export type CottagePhoto = {
   readonly src: string;
@@ -35,6 +43,8 @@ export type Feature = {
 };
 
 export type Room = {
+  /** Links the tab to its photos; tabs without one show a placeholder. */
+  readonly kind?: CottageRoom;
   readonly title: string;
   readonly shot: string;
   readonly text: string;
@@ -137,47 +147,41 @@ export const COTTAGE_SPECS: readonly CottageSpec[] = [
     area: 160,
     guests: 10,
     beds: 4,
-    photo: { src: "/assets/cottage-1-2.jpg", position: "center 60%" },
+    photo: { src: "/assets/cottage-1-exterior.jpg", position: "center 60%", room: "exterior" },
+    gallery: [
+      { src: "/assets/cottage-1-exterior.jpg", position: "center 60%", room: "exterior" },
+      { src: "/assets/cottage-1-balcony.jpg", position: "center 55%", room: "balcony" },
+      { src: "/assets/cottage-1-hall.jpg", position: "center 55%", room: "hall" },
+      { src: "/assets/cottage-1-bedroom.jpg", position: "center 36%", room: "bedroom" },
+      { src: "/assets/cottage-1-dining.jpg", position: "center 42%", room: "dining" },
+    ],
   },
   {
     n: 2,
     area: 140,
     guests: 8,
     beds: 4,
-    photo: { src: "/assets/cottage-1-2.jpg", position: "center 60%" },
+    photo: { src: "/assets/cottage-2-exterior.jpg", position: "center 60%", room: "exterior" },
+    gallery: [
+      { src: "/assets/cottage-2-exterior.jpg", position: "center 60%", room: "exterior" },
+      { src: "/assets/cottage-2-bedroom.jpg", position: "center 65%", room: "bedroom" },
+      { src: "/assets/cottage-2-kitchen.jpg", position: "center 55%", room: "kitchen" },
+      { src: "/assets/cottage-2-exterior-2.jpg", position: "center 55%", room: "exterior" },
+    ],
   },
   {
     n: 3,
     area: 150,
     guests: 8,
     beds: 3,
-    photo: { src: "/assets/cottage-3-ext.jpg", position: "center 62%", room: "exterior" },
+    photo: { src: "/assets/cottage-3-exterior.jpg", position: "center 60%", room: "exterior" },
     gallery: [
-      { src: "/assets/cottage-3-dining.jpg", position: "center 62%", room: "dining" },
-      { src: "/assets/cottage-3-living.jpg", position: "center 62%", room: "living" },
-      { src: "/assets/cottage-3-kitchen.jpg", position: "center 55%", room: "kitchen" },
-      { src: "/assets/cottage-3-bedroom-1.jpg", position: "center 62%", room: "bedroom" },
-      { src: "/assets/cottage-3-bedroom-2.jpg", position: "center 62%", room: "bedroom" },
-      { src: "/assets/cottage-3-bath.jpg", position: "center 55%", room: "bathroom" },
-      { src: "/assets/cottage-3-ext.jpg", position: "center 62%", room: "exterior" },
-    ],
-  },
-  {
-    n: 4,
-    area: 190,
-    guests: 14,
-    beds: 5,
-    photo: { src: "/assets/cottage-4-exterior.jpg", position: "center 60%", room: "exterior" },
-    gallery: [
-      { src: "/assets/cottage-4-exterior.jpg", position: "center 60%", room: "exterior" },
-      { src: "/assets/cottage-4-dining.jpg", position: "center 60%", room: "dining" },
-      { src: "/assets/cottage-4-terrace-view.jpg", position: "center 55%", room: "terrace" },
-      { src: "/assets/cottage-4-bedroom.jpg", position: "center 60%", room: "bedroom" },
-      { src: "/assets/cottage-4-kitchen.jpg", position: "center 55%", room: "kitchen" },
-      { src: "/assets/cottage-4-bedroom-2.jpg", position: "center 65%", room: "bedroom" },
-      { src: "/assets/cottage-4-dining-2.jpg", position: "center 55%", room: "dining" },
-      { src: "/assets/cottage-4-kitchen-2.jpg", position: "center 50%", room: "kitchen" },
-      { src: "/assets/cottage-4-terrace.jpg", position: "center 60%", room: "terrace" },
+      { src: "/assets/cottage-3-exterior.jpg", position: "center 60%", room: "exterior" },
+      { src: "/assets/cottage-3-hall.jpg", position: "center 55%", room: "hall" },
+      { src: "/assets/cottage-3-yard.jpg", position: "center 50%", room: "exterior" },
+      { src: "/assets/cottage-3-balcony.jpg", position: "center 42%", room: "balcony" },
+      { src: "/assets/cottage-3-living-2.jpg", position: "center 60%", room: "living" },
+      { src: "/assets/cottage-3-kitchen-2.jpg", position: "center 60%", room: "kitchen" },
     ],
   },
   {
@@ -188,39 +192,38 @@ export const COTTAGE_SPECS: readonly CottageSpec[] = [
     photo: { src: "/assets/cottage-5-exterior.jpg", position: "center 55%", room: "exterior" },
     gallery: [
       { src: "/assets/cottage-5-exterior.jpg", position: "center 55%", room: "exterior" },
-      { src: "/assets/cottage-5-dining.jpg", position: "center 55%", room: "dining" },
-      { src: "/assets/cottage-5-living.jpg", position: "center 60%", room: "living" },
-      { src: "/assets/cottage-5-bedroom.jpg", position: "center 60%", room: "bedroom" },
-      { src: "/assets/cottage-5-kitchen.jpg", position: "center 55%", room: "kitchen" },
-      { src: "/assets/cottage-5-bedroom-2.jpg", position: "center 55%", room: "bedroom" },
-      { src: "/assets/cottage-5-bath.jpg", position: "center 50%", room: "bathroom" },
-      { src: "/assets/cottage-5-dining-2.jpg", position: "center 60%", room: "dining" },
-      { src: "/assets/cottage-5-kitchen-2.jpg", position: "center 60%", room: "kitchen" },
-      { src: "/assets/cottage-5-bedroom-3.jpg", position: "center 55%", room: "bedroom" },
-      { src: "/assets/cottage-5-kitchen-3.jpg", position: "center 55%", room: "kitchen" },
-      { src: "/assets/cottage-5-exterior-2.jpg", position: "center 55%", room: "exterior" },
+      { src: "/assets/cottage-5-living-2.jpg", position: "center 62%", room: "living" },
+      { src: "/assets/cottage-5-living-3.jpg", position: "center 58%", room: "living" },
+      { src: "/assets/cottage-5-dining-3.jpg", position: "center 60%", room: "dining" },
+      { src: "/assets/cottage-5-terrace.jpg", position: "center 60%", room: "terrace" },
     ],
   },
-  { n: 6, area: 200, guests: 12, beds: 5 },
+  {
+    n: 6,
+    area: 200,
+    guests: 12,
+    beds: 5,
+    photo: { src: "/assets/cottage-6-exterior.jpg", position: "center 60%", room: "exterior" },
+    gallery: [
+      { src: "/assets/cottage-6-exterior.jpg", position: "center 60%", room: "exterior" },
+      { src: "/assets/cottage-6-balcony.jpg", position: "center 60%", room: "balcony" },
+      { src: "/assets/cottage-6-hall.jpg", position: "center 55%", room: "hall" },
+      { src: "/assets/cottage-6-bedroom.jpg", position: "center 70%", room: "bedroom" },
+      { src: "/assets/cottage-6-living.jpg", position: "center 65%", room: "living" },
+    ],
+  },
   {
     n: 7,
     area: 175,
     guests: 10,
     beds: 4,
-    photo: { src: "/assets/cottage-7-exterior.jpg", position: "center 60%", room: "exterior" },
+    photo: { src: "/assets/cottage-7-exterior-2.jpg", position: "center 60%", room: "exterior" },
     gallery: [
-      { src: "/assets/cottage-7-exterior.jpg", position: "center 60%", room: "exterior" },
-      { src: "/assets/cottage-7-dining.jpg", position: "center 55%", room: "dining" },
-      { src: "/assets/cottage-7-bedroom.jpg", position: "center 60%", room: "bedroom" },
-      { src: "/assets/cottage-7-living.jpg", position: "center 55%", room: "living" },
-      { src: "/assets/cottage-7-bedroom-2.jpg", position: "center 60%", room: "bedroom" },
-      { src: "/assets/cottage-7-dining-2.jpg", position: "center 60%", room: "dining" },
-      { src: "/assets/cottage-7-bedroom-3.jpg", position: "center 55%", room: "bedroom" },
-      { src: "/assets/cottage-7-bath.jpg", position: "center 50%", room: "bathroom" },
-      { src: "/assets/cottage-7-bedroom-4.jpg", position: "center 55%", room: "bedroom" },
-      { src: "/assets/cottage-7-living-2.jpg", position: "center 55%", room: "living" },
-      { src: "/assets/cottage-7-bedroom-5.jpg", position: "center 55%", room: "bedroom" },
-      { src: "/assets/cottage-7-bath-2.jpg", position: "center 50%", room: "bathroom" },
+      { src: "/assets/cottage-7-exterior-2.jpg", position: "center 60%", room: "exterior" },
+      { src: "/assets/cottage-7-balcony-2.jpg", position: "center 55%", room: "balcony" },
+      { src: "/assets/cottage-7-hall-2.jpg", position: "center 60%", room: "hall" },
+      { src: "/assets/cottage-7-kitchen-studio.jpg", position: "center 60%", room: "kitchen" },
+      { src: "/assets/cottage-7-bedroom-sun.jpg", position: "center 60%", room: "bedroom" },
     ],
   },
 ];
@@ -236,7 +239,8 @@ const ALL_NAV: readonly NavItem[] = [
   { href: "/", key: "home" },
   { href: "/cottages", key: "cottages" },
   { href: "/spa", key: "spa" },
-  { href: "/offers", key: "offers" },
+  // Offers page hidden for now; restore together with OFFERS_ENABLED.
+  // { href: "/offers", key: "offers" },
   { href: "/contacts", key: "contacts" },
 ];
 

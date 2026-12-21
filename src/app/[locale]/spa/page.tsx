@@ -47,17 +47,24 @@ export default async function SpaPage(props: PageProps<"/[locale]/spa">): Promis
         {spa.map((s, i) => (
           <section
             key={s.title}
-            className={`${styles.block} ${i % 2 === 1 ? styles.blockAlt : ""}`}
+            className={
+              s.images === undefined
+                ? styles.blockText
+                : `${styles.block} ${i % 2 === 1 ? styles.blockAlt : ""}`
+            }
           >
-            <div className={`${ui.frame} ${styles.media}`} data-reveal="">
-              <Slides
-                segments="inset"
-                offset={(i * 6000) / spa.length}
-                labels={s.slides.map((l) => t("common.photo", { label: l }))}
-                {...(s.images === undefined ? {} : { images: s.images })}
-                captionClass={styles.slideCaption}
-              />
-            </div>
+            {/* Blocks without photos yet show only their text. */}
+            {s.images !== undefined && (
+              <div className={`${ui.frame} ${styles.media}`} data-reveal="">
+                <Slides
+                  segments="inset"
+                  offset={(i * 6000) / spa.length}
+                  labels={s.slides.map((l) => t("common.photo", { label: l }))}
+                  images={s.images}
+                  captionClass={styles.slideCaption}
+                />
+              </div>
+            )}
             <div className={styles.text} data-reveal="">
               <h2 className={styles.blockTitle}>{s.title}</h2>
               <p className={ui.body}>{s.text}</p>
