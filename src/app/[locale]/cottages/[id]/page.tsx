@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { Lines } from "@/components/ui/Lines";
 import { Slides } from "@/components/ui/Slides";
 import { findCottage, getContent } from "@/content";
+import { roomPhotos } from "@/content/roomPhotos";
 import { COTTAGE_SPECS, cottageHref, pad, PRICE_PER_NIGHT } from "@/content/site";
 import { breadcrumbSchema } from "@/lib/schema";
 import { alternates } from "@/lib/seo";
@@ -98,6 +99,21 @@ export default async function CottagePage(
     p.room === undefined
       ? t("cottages.photoAlt")
       : t("cottage.photoAlt", { cottage: titleOf(n), room: t(`cottage.rooms.${p.room}`) });
+  const tabPhotos = Object.fromEntries(
+    (cur.rooms ?? []).flatMap(({ kind }) =>
+      kind === undefined
+        ? []
+        : [
+            [
+              kind,
+              roomPhotos(cur.n, kind).map((src) => ({
+                src,
+                alt: altOf(cur.n, { src, room: kind }),
+              })),
+            ],
+          ],
+    ),
+  );
   const slides = cur.gallery ?? (cur.photo === undefined ? [] : [cur.photo]);
 
   return (
@@ -172,7 +188,7 @@ export default async function CottagePage(
           className={styles.amenTitle}
           lines={[t("cottage.amenities1"), t("cottage.amenities2")]}
         />
-        <RoomTabs key={cur.n} rooms={cur.rooms} />
+        <RoomTabs key={cur.n} rooms={cur.rooms} photos={tabPhotos} />
       </section>
 
       <section className={styles.othersSection}>

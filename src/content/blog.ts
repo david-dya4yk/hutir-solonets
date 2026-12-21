@@ -85,7 +85,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           h: "Подарунок до Дня матері",
           p: [
             "9 травня 2027 року — День матері, і поїздка в гори може стати найкращим подарунком. Замість чергового букета — вихідні без кухонної рутини й побутових справ: ранкова кава на терасі з видом на гори, тепла вода в басейні й вечір у чані, поки хтось інший готує вечерю.",
-            "Котеджі на хуторі орендуються повністю і розраховані на 8–14 гостей, тож можна поїхати кількома поколіннями — з бабусями, дітьми й онуками. Якщо хочеться зробити сюрприз, запитайте про подарунковий сертифікат: умови уточнимо під час дзвінка.",
+            "Котеджі на хуторі орендуються повністю і розраховані на 8–12 гостей, тож можна поїхати кількома поколіннями — з бабусями, дітьми й онуками. Якщо хочеться зробити сюрприз, запитайте про подарунковий сертифікат: умови уточнимо під час дзвінка.",
           ],
         },
         {
@@ -160,7 +160,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           h: "A Mother’s Day gift",
           p: [
             "9 May 2027 is Mother’s Day, and a trip to the mountains can be the best present. Instead of another bouquet — a weekend without kitchen routine and household chores: morning coffee on a terrace overlooking the mountains, warm water in the pool and an evening in the hot tub while someone else cooks dinner.",
-            "The cottages are rented as a whole and sleep 8–14 guests, so several generations can travel together — grandparents, children and grandchildren. If you want to make it a surprise, ask about a gift certificate: we will go over the terms on the phone.",
+            "The cottages are rented as a whole and sleep 8–12 guests, so several generations can travel together — grandparents, children and grandchildren. If you want to make it a surprise, ask about a gift certificate: we will go over the terms on the phone.",
           ],
         },
         {
@@ -239,7 +239,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Який котедж обрати",
           p: [
-            "Усі сім котеджів хутора орендуються повністю і розраховані на компанії — від 8 до 14 гостей. Якщо влітку для вас головне — відкритий басейн, зверніть увагу на котеджі 01 і 02: вони стоять поруч із ним. Для великої родини або двох сімей підійде котедж 04 — найбільший, до 14 гостей, з окремою мангальною зоною.",
+            "Усі шість котеджів хутора орендуються повністю і розраховані на компанії — від 8 до 12 гостей. Якщо влітку для вас головне — відкритий басейн, зверніть увагу на котеджі 01 і 02: вони стоять поруч із ним. Для великої родини або двох сімей підійде котедж 06 — найбільший, до 12 гостей.",
             "Котеджі 05 і 06 мають по п’ять спалень, кожна з власним санвузлом, і велику вітальню зі столом на 12 гостей — зручно, коли після SPA всі збираються на спільну вечерю. Детальніше про вибір читайте в статті «Як обрати котедж на хуторі: короткий путівник».",
           ],
         },
@@ -313,7 +313,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Which cottage to choose",
           p: [
-            "All seven cottages are rented as a whole and are designed for groups of 8 to 14 guests. If the outdoor pool is your summer priority, look at cottages 01 and 02: they stand right next to it. For a large family or two families, cottage 04 is the largest, sleeping up to 14, with its own barbecue area.",
+            "All six cottages are rented as a whole and are designed for groups of 8 to 12 guests. If the outdoor pool is your summer priority, look at cottages 01 and 02: they stand right next to it. For a large family or two families, cottage 06 is the largest, sleeping up to 12.",
             "Cottages 05 and 06 each have five bedrooms, every one with its own bathroom, and a large living room with a table for 12 — handy when everyone gathers for dinner after the spa. Read more in our article “How to choose a cottage at the farmstead: a short guide”.",
           ],
         },
@@ -333,7 +333,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     uk: {
       title: "День народження в Карпатах: котедж із басейном для свята",
       excerpt:
-        "День народження в Карпатах: котедж для 8–14 гостей, басейн і чан, вечеря з мангалу та розваги в будь-який сезон. Як організувати свято в Мигове.",
+        "День народження в Карпатах: котедж для 8–12 гостей, басейн і чан, вечеря з мангалу та розваги в будь-який сезон. Як організувати свято в Мигове.",
       body: [
         {
           p: [
@@ -351,8 +351,8 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Скільки гостей і який будинок",
           p: [
-            "На хуторі сім котеджів, розрахованих на 8–14 гостей. Для великої компанії підійде котедж 04 — найбільший, до 14 гостей, з окремою мангальною зоною. Котеджі 05 і 06 мають по п’ять спалень, кожна з власним санвузлом, і велику вітальню зі столом на 12 гостей — ідеально для святкової вечері, коли всі хочуть сидіти разом.",
-            "Орієнтовна вартість — від 14 000 грн за добу за весь котедж; постільна білизна, рушники й паркінг уже входять у вартість. Ціни на конкретні дати, особливо святкові, уточнюйте під час бронювання. Якщо компанія більша, ніж уміщує один будинок, запитайте про сусідні котеджі. Більше про вибір — у статті «Котедж у Карпатах для великої компанії на 10–14 осіб».",
+            "На хуторі шість котеджів, розрахованих на 8–12 гостей. Для великої компанії підійде котедж 06 — найбільший, до 12 гостей. Котеджі 05 і 06 мають по п’ять спалень, кожна з власним санвузлом, і велику вітальню зі столом на 12 гостей — ідеально для святкової вечері, коли всі хочуть сидіти разом.",
+            "Орієнтовна вартість — від 14 000 грн за добу за весь котедж; постільна білизна, рушники й паркінг уже входять у вартість. Ціни на конкретні дати, особливо святкові, уточнюйте під час бронювання. Якщо компанія більша, ніж уміщує один будинок, запитайте про сусідні котеджі. Більше про вибір — у статті «Котедж у Карпатах для великої компанії на 10–12 осіб».",
           ],
         },
         {
@@ -409,7 +409,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     en: {
       title: "A birthday in the Carpathians: a cottage with a pool",
       excerpt:
-        "A birthday in the Carpathians: a cottage for 8–14 guests, pools and a hot tub, a barbecue dinner and fun in any season. How to plan a party in Myhove.",
+        "A birthday in the Carpathians: a cottage for 8–12 guests, pools and a hot tub, a barbecue dinner and fun in any season. How to plan a party in Myhove.",
       body: [
         {
           p: [
@@ -427,8 +427,8 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "How many guests and which house",
           p: [
-            "The farmstead has seven cottages for 8–14 guests. For a large group, cottage 04 is the largest, sleeping up to 14, with its own barbecue area. Cottages 05 and 06 each have five bedrooms, every one with its own bathroom, and a large living room with a table for 12 — perfect for a birthday dinner when everyone wants to sit together.",
-            "The indicative price is from UAH 14,000 per night for the whole cottage; bed linen, towels and parking are included. Prices for specific dates, especially holidays, are confirmed when you book. If your group is bigger than one house, ask about neighbouring cottages. More on choosing in our article “A Carpathian cottage for a large group of 10–14 people”.",
+            "The farmstead has six cottages for 8–12 guests. For a large group, cottage 06 is the largest, sleeping up to 12. Cottages 05 and 06 each have five bedrooms, every one with its own bathroom, and a large living room with a table for 12 — perfect for a birthday dinner when everyone wants to sit together.",
+            "The indicative price is from UAH 14,000 per night for the whole cottage; bed linen, towels and parking are included. Prices for specific dates, especially holidays, are confirmed when you book. If your group is bigger than one house, ask about neighbouring cottages. More on choosing in our article “A Carpathian cottage for a large group of 10–12 people”.",
           ],
         },
         {
@@ -551,7 +551,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Удвох чи з друзями",
           p: [
-            "Важливо знати: котеджі на хуторі орендуються повністю, і вони розраховані на компанії — від 8 до 14 гостей. Для пари це означає багато простору й повну приватність: ніяких сусідів за стіною. Орієнтовна вартість — від 14 000 грн за добу за будинок; ціни й умови на святкові дати уточнюйте під час дзвінка.",
+            "Важливо знати: котеджі на хуторі орендуються повністю, і вони розраховані на компанії — від 8 до 12 гостей. Для пари це означає багато простору й повну приватність: ніяких сусідів за стіною. Орієнтовна вартість — від 14 000 грн за добу за будинок; ціни й умови на святкові дати уточнюйте під час дзвінка.",
             "Якщо хочеться розділити вихідні з близькими, поїдьте кількома парами. Кожна має свою спальню, вечеряти можна разом, а в чані й басейні вистачить місця всім. Такий формат часто виходить навіть затишнішим, ніж поїздка вдвох.",
           ],
         },
@@ -627,7 +627,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Just the two of you or with friends",
           p: [
-            "It is worth knowing that the farmstead’s cottages are rented as a whole and are designed for groups of 8 to 14 guests. For a couple, that means plenty of space and complete privacy, with no neighbours behind the wall. The approximate price is from 14,000 UAH per night for the house; please check prices and terms for holiday dates when we call.",
+            "It is worth knowing that the farmstead’s cottages are rented as a whole and are designed for groups of 8 to 12 guests. For a couple, that means plenty of space and complete privacy, with no neighbours behind the wall. The approximate price is from 14,000 UAH per night for the house; please check prices and terms for holiday dates when we call.",
             "If you’d like to share the weekend with close friends, come as several couples. Each has its own bedroom, dinners can be shared, and there is room for everyone in the hot tub and pool. This format often turns out even cosier than a trip for two.",
           ],
         },
@@ -666,7 +666,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           h: "Кому підійде такий подарунок",
           p: [
             "Коханій — як романтичні вихідні вдвох або разом із друзями. Мамі — як нагода нарешті відпочити, поки хтось інший готує сніданок. Подругам — як «дівочий» виїзд: розмови до ночі, SPA вдень і жодних побутових справ.",
-            "Котеджі на хуторі орендуються повністю й розраховані на 8–14 гостей, тому формат «кілька подруг чи вся родина в одному будинку» тут особливо вдалий. У кожного своя спальня, а вечеряти можна за одним великим столом.",
+            "Котеджі на хуторі орендуються повністю й розраховані на 8–12 гостей, тому формат «кілька подруг чи вся родина в одному будинку» тут особливо вдалий. У кожного своя спальня, а вечеряти можна за одним великим столом.",
           ],
         },
         {
@@ -743,7 +743,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           h: "Who this gift suits",
           p: [
             "Your partner — as a romantic weekend for two or together with friends. Your mum — as a chance to finally rest while someone else makes breakfast. Your friends — as a girls’ trip: talking late into the night, spa time by day and no chores at all.",
-            "The farmstead’s cottages are rented as a whole and designed for 8 to 14 guests, so a group of friends or the whole family in one house works especially well here. Everyone has a bedroom, and dinner can be shared at one big table.",
+            "The farmstead’s cottages are rented as a whole and designed for 8 to 12 guests, so a group of friends or the whole family in one house works especially well here. Everyone has a bedroom, and dinner can be shared at one big table.",
           ],
         },
         {
@@ -865,7 +865,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Великдень для великої родини",
           p: [
-            "Великдень — свято, на яке з’їжджаються всі: батьки, діти, онуки, хрещені. Котеджі на хуторі орендуються повністю й вміщують від 8 до 14 гостей, а якщо родина більша, можна забронювати кілька будинків поруч — разом вони розраховані на 72 гостей. Детальніше про те, як обрати будинок для великої компанії, читайте в статті «Котедж у Карпатах для великої компанії на 10–14 осіб».",
+            "Великдень — свято, на яке з’їжджаються всі: батьки, діти, онуки, хрещені. Котеджі на хуторі орендуються повністю й вміщують від 8 до 12 гостей, а якщо родина більша, можна забронювати кілька будинків поруч — разом вони розраховані на 58 гостей. Детальніше про те, як обрати будинок для великої компанії, читайте в статті «Котедж у Карпатах для великої компанії на 10–12 осіб».",
             "Постільна білизна, рушники й паркінг уже входять у вартість, а завдяки автономному живленню світло й тепло не залежать від графіків відключень. Орієнтовна вартість — від 14 000 грн за добу за будинок; ціни й умови на святкові дати уточнюйте під час бронювання.",
           ],
         },
@@ -939,7 +939,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Easter for a big family",
           p: [
-            "Easter is a holiday that brings everyone together: parents, children, grandchildren and godparents. The farmstead’s cottages are rented as a whole and sleep 8 to 14 guests, and if your family is bigger you can book several houses next to each other — together they sleep 72 guests. For tips on choosing a house for a large group, read “A Carpathian cottage for a large group of 10–14 people”.",
+            "Easter is a holiday that brings everyone together: parents, children, grandchildren and godparents. The farmstead’s cottages are rented as a whole and sleep 8 to 12 guests, and if your family is bigger you can book several houses next to each other — together they sleep 58 guests. For tips on choosing a house for a large group, read “A Carpathian cottage for a large group of 10–12 people”.",
             "Bed linen, towels and parking are included in the price, and thanks to backup power, light and heat do not depend on outage schedules. The approximate price is from 14,000 UAH per night for the house; please check prices and terms for holiday dates when booking.",
           ],
         },
@@ -957,13 +957,13 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     date: "2026-11-04",
     cover: "/assets/cottage-4-dining.jpg",
     uk: {
-      title: "Котедж у Карпатах для великої компанії на 10–14 осіб",
+      title: "Котедж у Карпатах для великої компанії на 10–12 осіб",
       excerpt:
         "Як обрати будинок у горах для великої родини чи друзів: кількість спалень, стіл на всіх, кухня, басейн і чан поруч. Підказки на прикладі котеджів у Мигове.",
       body: [
         {
           p: [
-            "Знайти котедж у Карпатах для великої компанії складніше, ніж здається. Будинків на 4–6 гостей багато, а от таких, де 10–14 людей не тіснитимуться, сядуть за один стіл і матимуть де відпочити окремо, значно менше. Розповідаємо, на що дивитися, щоб відпочинок великою родиною чи компанією друзів удався, і як ми облаштували котеджі «Хутора Солонець» у Мигове саме під такі поїздки.",
+            "Знайти котедж у Карпатах для великої компанії складніше, ніж здається. Будинків на 4–6 гостей багато, а от таких, де 10–12 людей не тіснитимуться, сядуть за один стіл і матимуть де відпочити окремо, значно менше. Розповідаємо, на що дивитися, щоб відпочинок великою родиною чи компанією друзів удався, і як ми облаштували котеджі «Хутора Солонець» у Мигове саме під такі поїздки.",
           ],
         },
         {
@@ -976,13 +976,13 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Стіл, за яким помістяться всі",
           p: [
-            "Головне у відпочинку великою компанією — спільні вечері. Тому перевірте, чи є в будинку обідній стіл на всіх, а не кілька маленьких. У котеджах 05 і 06 велика вітальня зі столом на 12 гостей, а котедж 04, найбільший на хуторі, розрахований на велику родину або дві сім’ї разом.",
+            "Головне у відпочинку великою компанією — спільні вечері. Тому перевірте, чи є в будинку обідній стіл на всіх, а не кілька маленьких. У котеджах 05 і 06 велика вітальня зі столом на 12 гостей, тож за нього сяде велика родина або дві сім’ї разом.",
           ],
         },
         {
           h: "Кухня, мангал і тераса",
           p: [
-            "Для 10–14 людей ресторан щовечора — це дорого й незручно. Набагато простіше готувати разом: повністю обладнана кухня, сервірований стіл, мангал на терасі. У котеджах хутора все це вже є, а в котеджі 04 — ще й окрема мангальна зона.",
+            "Для 10–12 людей ресторан щовечора — це дорого й незручно. Набагато простіше готувати разом: повністю обладнана кухня, сервірований стіл, мангал на терасі. У котеджах хутора все це вже є.",
             "Порада з досвіду: домовтеся заздалегідь, хто що везе і хто відповідає за яку вечерю. Так ніхто не простоїть усі вихідні біля плити.",
           ],
         },
@@ -996,14 +996,14 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Якщо компанія більша за один будинок",
           p: [
-            "Буває, що їде 20 чи 30 людей — дві родини з друзями, ювілей або корпоратив. Тоді можна забронювати кілька котеджів на одній території: кожна сім’я має свій простір, а вечеряти й відпочивати в SPA можна разом. Разом котеджі хутора вміщують до 72 гостей.",
+            "Буває, що їде 20 чи 30 людей — дві родини з друзями, ювілей або корпоратив. Тоді можна забронювати кілька котеджів на одній території: кожна сім’я має свій простір, а вечеряти й відпочивати в SPA можна разом. Разом котеджі хутора вміщують до 58 гостей.",
             "Якщо до вас приїдуть друзі лише на вечір, без ночівлі, вони можуть приєднатися за окрему плату, у яку входять басейни й рушники.",
           ],
         },
         {
           h: "Практичні дрібниці",
           p: [
-            "Великою компанією зазвичай їдуть кількома авто, тож звертайте увагу на паркінг. На хуторі він безкоштовний і розташований біля будинків. Постільна білизна та рушники вже входять у вартість, тому не треба везти їх на 14 людей.",
+            "Великою компанією зазвичай їдуть кількома авто, тож звертайте увагу на паркінг. На хуторі він безкоштовний і розташований біля будинків. Постільна білизна та рушники вже входять у вартість, тому не треба везти їх на 12 людей.",
             "Ще одне важливе питання взимку — електрика. Котеджі мають автономне живлення, тож світло й тепло не залежать від графіків відключень.",
           ],
         },
@@ -1016,13 +1016,13 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       ],
     },
     en: {
-      title: "A Carpathian cottage for a large group of 10–14 people",
+      title: "A Carpathian cottage for a large group of 10–12 people",
       excerpt:
         "How to choose a mountain house for a big family or friends: bedrooms, a table for everyone, a kitchen, pools and a hot tub nearby. Tips based on cottages in Myhove.",
       body: [
         {
           p: [
-            "Finding a cottage in the Carpathians for a large group is harder than it seems. There are plenty of houses for 4 to 6 guests, but far fewer where 10 to 14 people won’t feel cramped, can sit at one table and still find space to rest apart. Here is what to look for so a trip with a big family or group of friends goes well, and how we set up the cottages at Hutir Solonets in Myhove for exactly this kind of stay.",
+            "Finding a cottage in the Carpathians for a large group is harder than it seems. There are plenty of houses for 4 to 6 guests, but far fewer where 10 to 12 people won’t feel cramped, can sit at one table and still find space to rest apart. Here is what to look for so a trip with a big family or group of friends goes well, and how we set up the cottages at Hutir Solonets in Myhove for exactly this kind of stay.",
           ],
         },
         {
@@ -1035,13 +1035,13 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "A table that fits everyone",
           p: [
-            "The heart of a group holiday is the shared dinner. So check that the house has one dining table for everyone, not several small ones. Cottages 05 and 06 have a large living room with a table for 12 guests, and cottage 04, the largest at the farmstead, is designed for a big family or two families together.",
+            "The heart of a group holiday is the shared dinner. So check that the house has one dining table for everyone, not several small ones. Cottages 05 and 06 have a large living room with a table for 12 guests, enough for a big family or two families together.",
           ],
         },
         {
           h: "Kitchen, barbecue and terrace",
           p: [
-            "For 10 to 14 people, eating out every evening is expensive and awkward. Cooking together is much easier: a fully equipped kitchen, a set table and a barbecue on the terrace. The farmstead’s cottages have all of this, and cottage 04 also has its own barbecue area.",
+            "For 10 to 12 people, eating out every evening is expensive and awkward. Cooking together is much easier: a fully equipped kitchen, a set table and a barbecue on the terrace. The farmstead’s cottages have all of this.",
             "A tip from experience: agree in advance who brings what and who is in charge of which dinner. That way nobody spends the whole weekend at the stove.",
           ],
         },
@@ -1055,14 +1055,14 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "If your group is bigger than one house",
           p: [
-            "Sometimes 20 or 30 people travel together — two families with friends, an anniversary or a corporate trip. Then you can book several cottages on the same site: each family has its own space, while dinners and spa time can be shared. Together the farmstead’s cottages sleep up to 72 guests.",
+            "Sometimes 20 or 30 people travel together — two families with friends, an anniversary or a corporate trip. Then you can book several cottages on the same site: each family has its own space, while dinners and spa time can be shared. Together the farmstead’s cottages sleep up to 58 guests.",
             "Friends who come only for the evening without staying overnight can join for an extra fee, which includes the pools and towels.",
           ],
         },
         {
           h: "Practical details",
           p: [
-            "Large groups usually arrive in several cars, so check the parking. At the farmstead it is free and right next to the houses. Bed linen and towels are included in the price, so you don’t need to bring them for 14 people.",
+            "Large groups usually arrive in several cars, so check the parking. At the farmstead it is free and right next to the houses. Bed linen and towels are included in the price, so you don’t need to bring them for 12 people.",
             "Another important question in winter is electricity. The cottages have backup power, so light and heat do not depend on outage schedules.",
           ],
         },
@@ -1330,7 +1330,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     uk: {
       title: "Новий рік у Карпатах 2027: як обрати котедж для компанії",
       excerpt:
-        "Свій будинок для 8–14 гостей, басейни, чан на дровах і лижі поруч. Розповідаємо, як зустріти Новий рік у Буковинських Карпатах і коли бронювати.",
+        "Свій будинок для 8–12 гостей, басейни, чан на дровах і лижі поруч. Розповідаємо, як зустріти Новий рік у Буковинських Карпатах і коли бронювати.",
       body: [
         {
           p: [
@@ -1341,13 +1341,13 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           h: "Чому котедж, а не готель",
           p: [
             "Новий рік — свято для своїх. В окремому котеджі ніхто не заважає сусідам і ніхто не заважає вам: можна накрити великий стіл, засидітися до ранку, увімкнути свою музику і не підлаштовуватися під розклад ресторану. Кухня, обідній стіл на всю компанію, мангал і тераса з видом на гори — усе вже є в будинку.",
-            "У «Хуторі Солонець» котедж орендується повністю, а постільна білизна, рушники й паркінг уже входять у вартість. Будинки розраховані на 8–14 гостей, тож можна їхати великою родиною, кількома сім’ями або компанією друзів.",
+            "У «Хуторі Солонець» котедж орендується повністю, а постільна білизна, рушники й паркінг уже входять у вартість. Будинки розраховані на 8–12 гостей, тож можна їхати великою родиною, кількома сім’ями або компанією друзів.",
           ],
         },
         {
           h: "Як обрати котедж під свою компанію",
           p: [
-            "Почніть із кількості гостей: на хуторі є будинки на 8, 10, 12 і 14 людей. Якщо їдете з дітьми, зручніше обрати котедж біля басейнів. Якщо хочеться тиші — будинок на краю лісу. Для великої компанії підійдуть котеджі з п’ятьма спальнями і столом на 12 гостей.",
+            "Почніть із кількості гостей: на хуторі є будинки на 8, 10 і 12 людей. Якщо їдете з дітьми, зручніше обрати котедж біля басейнів. Якщо хочеться тиші — будинок на краю лісу. Для великої компанії підійдуть котеджі з п’ятьма спальнями і столом на 12 гостей.",
             "Детальніше про кожен будинок ми розповіли в статті «Як обрати котедж на хуторі». А якщо сумніваєтеся, просто залиште заявку з датами — підкажемо, що вільне.",
           ],
         },
@@ -1382,7 +1382,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     en: {
       title: "New Year in the Carpathians 2027: how to choose a cottage for your group",
       excerpt:
-        "A house of your own for 8–14 guests, pools, a wood-fired hot tub and skiing nearby. Here is how to celebrate New Year in the Bukovynian Carpathians and when to book.",
+        "A house of your own for 8–12 guests, pools, a wood-fired hot tub and skiing nearby. Here is how to celebrate New Year in the Bukovynian Carpathians and when to book.",
       body: [
         {
           p: [
@@ -1393,13 +1393,13 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           h: "Why a cottage, not a hotel",
           p: [
             "New Year is a celebration for your own people. In a private cottage you don’t disturb neighbours and nobody disturbs you: set a big table, stay up until morning, play your own music and forget about a restaurant’s schedule. A kitchen, a dining table for the whole group, a barbecue and a terrace with mountain views are all in the house.",
-            "At Hutir Solonets you rent the whole cottage, and bed linen, towels and parking are already included. The houses sleep 8 to 14 guests, so you can come as a big family, several families or a group of friends.",
+            "At Hutir Solonets you rent the whole cottage, and bed linen, towels and parking are already included. The houses sleep 8 to 12 guests, so you can come as a big family, several families or a group of friends.",
           ],
         },
         {
           h: "How to choose a cottage for your group",
           p: [
-            "Start with the number of guests: there are houses for 8, 10, 12 and 14 people. With children, a cottage near the pools is most convenient. If you want silence, choose a house at the edge of the forest. For a large group, the cottages with five bedrooms and a table for 12 are a good fit.",
+            "Start with the number of guests: there are houses for 8, 10 and 12 people. With children, a cottage near the pools is most convenient. If you want silence, choose a house at the edge of the forest. For a large group, the cottages with five bedrooms and a table for 12 are a good fit.",
             "We describe each house in our article “How to choose a cottage at the farmstead”. If you are unsure, just send a request with your dates and we will tell you what is available.",
           ],
         },
@@ -1536,7 +1536,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     uk: {
       title: "Корпоратив у Карпатах: як організувати виїзд команди в Мигове",
       excerpt:
-        "Сім котеджів на одній території, басейни, чан і ліс довкола. Розповідаємо, як провести корпоратив або тімбілдинг у Буковинських Карпатах для команди від 10 до 70 людей.",
+        "Шість котеджів на одній території, басейни, чан і ліс довкола. Розповідаємо, як провести корпоратив або тімбілдинг у Буковинських Карпатах для команди від 10 до 70 людей.",
       body: [
         {
           p: [
@@ -1546,7 +1546,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Чому котеджі, а не готель",
           p: [
-            "Котеджі дають команді і спільний простір, і можливість відпочити окремо. На території «Хутора Солонець» сім будинків на 8–14 гостей кожен, тож можна забронювати один котедж для невеликого відділу або кілька будинків поруч для всієї компанії. Разом котеджі вміщують до 72 гостей.",
+            "Котеджі дають команді і спільний простір, і можливість відпочити окремо. На території «Хутора Солонець» шість будинків на 8–12 гостей кожен, тож можна забронювати один котедж для невеликого відділу або кілька будинків поруч для всієї компанії. Разом котеджі вміщують до 58 гостей.",
             "У кожному будинку кухня, обідній стіл, мангал і тераса. Вечеря всією командою, гра в настільні ігри чи розмови біля мангалу проходять у затишній атмосфері без чужих людей довкола.",
           ],
         },
@@ -1587,7 +1587,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     en: {
       title: "A corporate retreat in the Carpathians: how to plan a team trip to Myhove",
       excerpt:
-        "Seven cottages on one site, pools, a wood-fired hot tub and forest all around. Here is how to run a corporate party or team-building trip in the Bukovynian Carpathians for 10 to 70 people.",
+        "Six cottages on one site, pools, a wood-fired hot tub and forest all around. Here is how to run a corporate party or team-building trip in the Bukovynian Carpathians for 10 to 70 people.",
       body: [
         {
           p: [
@@ -1597,7 +1597,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Why cottages, not a hotel",
           p: [
-            "Cottages give a team both shared space and room to rest apart. Hutir Solonets has seven houses for 8 to 14 guests each, so you can book one cottage for a small department or several neighbouring houses for the whole company. Together the cottages sleep up to 72 guests.",
+            "Cottages give a team both shared space and room to rest apart. Hutir Solonets has six houses for 8 to 12 guests each, so you can book one cottage for a small department or several neighbouring houses for the whole company. Together the cottages sleep up to 58 guests.",
             "Every house has a kitchen, a dining table, a barbecue and a terrace. A team dinner, board games or conversations by the grill happen in a cosy setting with no strangers around.",
           ],
         },
@@ -1684,7 +1684,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Де зупинитися в Мигове",
           p: [
-            "«Хутір Солонець» розташований у тихій частині села, в урочищі, яке здавна називають Солонцем. Сім котеджів на 8–14 гостей, автономне живлення, безкоштовний паркінг біля кожного будинку і pet-friendly умови для невеликих улюбленців. Залиште заявку — підберемо котедж і дати під вашу компанію.",
+            "«Хутір Солонець» розташований у тихій частині села, в урочищі, яке здавна називають Солонцем. Шість котеджів на 8–12 гостей, автономне живлення, безкоштовний паркінг біля кожного будинку і pet-friendly умови для невеликих улюбленців. Залиште заявку — підберемо котедж і дати під вашу компанію.",
           ],
         },
       ],
@@ -1733,7 +1733,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Where to stay in Myhove",
           p: [
-            "Hutir Solonets is in a quiet part of the village, in an area long known as Solonets. Seven cottages for 8 to 14 guests, backup power, free parking by every house and pet-friendly terms for small pets. Send us a request and we will find a cottage and dates for your group.",
+            "Hutir Solonets is in a quiet part of the village, in an area long known as Solonets. Six cottages for 8 to 12 guests, backup power, free parking by every house and pet-friendly terms for small pets. Send us a request and we will find a cottage and dates for your group.",
           ],
         },
       ],
@@ -1787,7 +1787,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Відпочинок у Мигове з SPA",
           p: [
-            "«Хутір Солонець» — сім котеджів на 8–14 гостей у тихій частині Мигового з двома критими басейнами, відкритим басейном, джакузі та чаном на дровах. Покаталися на лижах зранку — увечері відпочиваєте в теплій воді серед лісу. Залиште заявку, і ми підберемо котедж під вашу компанію.",
+            "«Хутір Солонець» — шість котеджів на 8–12 гостей у тихій частині Мигового з двома критими басейнами, відкритим басейном, джакузі та чаном на дровах. Покаталися на лижах зранку — увечері відпочиваєте в теплій воді серед лісу. Залиште заявку, і ми підберемо котедж під вашу компанію.",
           ],
         },
       ],
@@ -1836,7 +1836,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "A spa holiday in Myhove",
           p: [
-            "Hutir Solonets has seven cottages for 8 to 14 guests in a quiet part of Myhove, with two indoor pools, an outdoor pool, a jacuzzi and a wood-fired hot tub. Ski in the morning and rest in warm water in the forest in the evening. Send us a request and we will find a cottage for your group.",
+            "Hutir Solonets has six cottages for 8 to 12 guests in a quiet part of Myhove, with two indoor pools, an outdoor pool, a jacuzzi and a wood-fired hot tub. Ski in the morning and rest in warm water in the forest in the evening. Send us a request and we will find a cottage for your group.",
           ],
         },
       ],
@@ -2098,7 +2098,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Де зупинитися",
           p: [
-            "Із дітьми зручніше жити в окремому котеджі: свій простір, кухня, де можна приготувати звичну їжу, і ніхто не заважає денному сну. Котеджі хутора розраховані на 8–14 гостей, тож можна поїхати двома-трьома сім’ями. А котедж біля басейнів дозволяє відпускати старших дітей плавати буквально за кілька кроків. Залиште заявку, і ми підкажемо, який будинок зручніший для сім’ї.",
+            "Із дітьми зручніше жити в окремому котеджі: свій простір, кухня, де можна приготувати звичну їжу, і ніхто не заважає денному сну. Котеджі хутора розраховані на 8–12 гостей, тож можна поїхати двома-трьома сім’ями. А котедж біля басейнів дозволяє відпускати старших дітей плавати буквально за кілька кроків. Залиште заявку, і ми підкажемо, який будинок зручніший для сім’ї.",
           ],
         },
       ],
@@ -2147,7 +2147,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Where to stay",
           p: [
-            "With children a private cottage is more convenient: your own space, a kitchen to cook familiar food and nobody disturbing nap time. The farmstead’s cottages sleep 8 to 14 guests, so two or three families can travel together. A cottage near the pools lets older children go swimming just a few steps away. Send us a request and we will suggest the most family-friendly house.",
+            "With children a private cottage is more convenient: your own space, a kitchen to cook familiar food and nobody disturbing nap time. The farmstead’s cottages sleep 8 to 12 guests, so two or three families can travel together. A cottage near the pools lets older children go swimming just a few steps away. Send us a request and we will suggest the most family-friendly house.",
           ],
         },
       ],
@@ -2319,7 +2319,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           h: "Лижі зранку — чан увечері",
           p: [
             "Найкращий зимовий день у горах закінчується теплом. У «Хуторі Солонець» гостей чекають два криті басейни, які працюють щодня з 08:00 до 22:00, джакузі та чан на дровах. Після катання м’язи відпочивають у гарячій воді, а над чаном у морозний вечір піднімається пара — заради цього варто приїхати.",
-            "У котеджах — кухня, мангал і тераса з видом на гори, а завдяки автономному живленню світло й тепло не залежать від графіків відключень. Будинки розраховані на компанії від 8 до 14 гостей, тому їхати можна родиною, з друзями або двома сім’ями разом.",
+            "У котеджах — кухня, мангал і тераса з видом на гори, а завдяки автономному живленню світло й тепло не залежать від графіків відключень. Будинки розраховані на компанії від 8 до 12 гостей, тому їхати можна родиною, з друзями або двома сім’ями разом.",
           ],
         },
         {
@@ -2386,7 +2386,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           h: "Skiing in the morning, a hot tub at night",
           p: [
             "The best winter day in the mountains ends in warmth. At Hutir Solonets guests have two indoor pools open daily from 08:00 to 22:00, a jacuzzi and a wood-fired hot tub. After skiing, your muscles rest in hot water, and on a frosty evening steam rises over the tub — reason enough to come.",
-            "The cottages have a kitchen, a barbecue and a terrace with mountain views, and thanks to backup power, light and heat do not depend on outage schedules. The houses sleep groups of 8 to 14, so you can come as a family, with friends or as two families together.",
+            "The cottages have a kitchen, a barbecue and a terrace with mountain views, and thanks to backup power, light and heat do not depend on outage schedules. The houses sleep groups of 8 to 12, so you can come as a family, with friends or as two families together.",
           ],
         },
         {
@@ -2491,11 +2491,11 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     uk: {
       title: "Як обрати котедж на хуторі: короткий путівник",
       excerpt:
-        "Біля басейну, на краю лісу чи з панорамою на гори — підказуємо, який із семи котеджів підійде саме вашій компанії.",
+        "Біля басейну, на краю лісу чи з панорамою на гори — підказуємо, який із шести котеджів підійде саме вашій компанії.",
       body: [
         {
           p: [
-            "У «Хуторі Солонець» сім котеджів, і кожен має свій характер. Усі вони — з обладнаною кухнею, сервірованим обіднім столом, безкоштовним паркінгом поруч і автономним живленням, тож затишно буде за будь-яких умов. Різниця — у розташуванні, стилі та кількості гостей.",
+            "У «Хуторі Солонець» шість котеджів, і кожен має свій характер. Усі вони — з обладнаною кухнею, сервірованим обіднім столом, безкоштовним паркінгом поруч і автономним живленням, тож затишно буде за будь-яких умов. Різниця — у розташуванні, стилі та кількості гостей.",
           ],
         },
         {
@@ -2511,9 +2511,9 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           ],
         },
         {
-          h: "Для великої компанії — котеджі 04, 05 і 06",
+          h: "Для великої компанії — котеджі 05 і 06",
           p: [
-            "Котедж 04 — найбільший у комплексі, розрахований на велику родину або дві сім’ї, з окремою мангальною зоною. Котеджі 05 і 06 — у стилі скандинавського мінімалізму, з п’ятьма спальнями, кожна з власним санвузлом, великою вітальнею зі столом на 12 гостей, власною терасою та мангалом.",
+            "Котеджі 05 і 06 — у стилі скандинавського мінімалізму, з п’ятьма спальнями, кожна з власним санвузлом, великою вітальнею зі столом на 12 гостей, власною терасою та мангалом.",
           ],
         },
         {
@@ -2533,11 +2533,11 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     en: {
       title: "How to choose a cottage at the farmstead: a short guide",
       excerpt:
-        "By the pool, at the edge of the forest or with a mountain panorama — here is which of the seven cottages suits your group best.",
+        "By the pool, at the edge of the forest or with a mountain panorama — here is which of the six cottages suits your group best.",
       body: [
         {
           p: [
-            "Hutir Solonets has seven cottages, each with its own character. All of them have a fully equipped kitchen, a set dining table, free parking nearby and an independent power supply, so they stay cosy whatever happens. The difference is in location, style and the number of guests.",
+            "Hutir Solonets has six cottages, each with its own character. All of them have a fully equipped kitchen, a set dining table, free parking nearby and an independent power supply, so they stay cosy whatever happens. The difference is in location, style and the number of guests.",
           ],
         },
         {
@@ -2553,9 +2553,9 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           ],
         },
         {
-          h: "For a large group — cottages 04, 05 and 06",
+          h: "For a large group — cottages 05 and 06",
           p: [
-            "Cottage 04 is the largest in the complex, made for a big family or two families, with its own barbecue area. Cottages 05 and 06 are in a Scandinavian minimalist style, with five bedrooms, each with its own bathroom, a large living room with a table for 12, a private terrace and a barbecue.",
+            "Cottages 05 and 06 are in a Scandinavian minimalist style, with five bedrooms, each with its own bathroom, a large living room with a table for 12, a private terrace and a barbecue.",
           ],
         },
         {

@@ -1,7 +1,6 @@
 .track {
   position: absolute;
   inset: 0;
-  display: flex;
   transition: transform 1.2s var(--ease-slide);
 }
 
@@ -17,9 +16,8 @@
 }
 
 .slide {
-  position: relative;
-  flex: 0 0 100%;
-  height: 100%;
+  position: absolute;
+  inset: 0;
   background: var(--stripes);
 }
 
@@ -40,6 +38,17 @@
   left: var(--gutter);
   display: flex;
   gap: 10px;
+}
+
+@media (width < 900px) {
+  .segs {
+    bottom: 14px;
+    gap: 6px;
+  }
+
+  .segs .seg {
+    max-width: 20px;
+  }
 }
 
 .segsInset {
@@ -77,4 +86,35 @@
 .barOn {
   composes: bar;
   background: var(--white);
+}
+
+.controls {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  color: var(--white);
+  background: rgb(0 0 0 / 50%);
+  border-radius: 999px;
+}
+
+.arrow {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  font-size: 26px;
+  line-height: 1;
+  color: inherit;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.count {
+  min-width: 52px;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
 }

@@ -75,6 +75,10 @@
   max-width: 46ch;
 }
 
+.blockText {
+  display: block;
+}
+
 .blockAlt {
   grid-template-columns: minmax(0, 1fr) minmax(0, 600px);
   align-items: end;
@@ -87,6 +91,10 @@
 .blockAlt .text {
   order: 1;
   padding-bottom: clamp(24px, 4vw, 64px);
+}
+
+.blockText .text {
+  max-width: 60ch;
 }
 
 .slideCaption {
@@ -120,6 +128,14 @@
 }
 
 @media (width < 900px) {
+  .hero {
+    min-height: 100svh;
+  }
+
+  .media {
+    aspect-ratio: 4 / 3;
+  }
+
   .block,
   .blockAlt {
     grid-template-columns: minmax(0, 1fr);

@@ -59,9 +59,8 @@ export default async function CottagesPage(
                         room: t(`cottage.rooms.${c.photo.room}`),
                       })
                 }
-                sizes="(max-width: 900px) 100vw, 50vw"
+                sizes="50vw"
               />
-              <span className={ui.tag}>№ {pad(c.n)}</span>
               {c.photo === undefined && (
                 <span className={ui.caption}>
                   {t("common.photo", { label: t("cottages.shot", { n: c.n, shot: c.shot }) })}
