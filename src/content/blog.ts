@@ -19,6 +19,403 @@ export type BlogPost = {
 
 export const BLOG_POSTS: readonly BlogPost[] = [
   {
+    slug: "february-in-carpathians",
+    date: "2026-12-21",
+    cover: "/assets/spa-jacuzzi-3.jpg",
+    uk: {
+      title: "Лютий у Карпатах: зимовий відпочинок у Мигове",
+      excerpt:
+        "Лютий у Карпатах — сніг, морози й тихіші схили після свят. Погода, ціни курорту Мигове 2026/27, свята лютого 2027 і план відпочинку в котеджі.",
+      body: [
+        {
+          p: [
+            "Лютий у Карпатах — мабуть, найнедооціненіший зимовий місяць. Новорічні свята й Маланка позаду, ціни й черги на витягах повертаються до звичних, а зима ще в повній силі: сніг лежить, морози тримаються, і схили Мигового працюють на повну. Розповідаємо, яка погода чекає в лютому, що робити на курорті й поза ним і як спланувати поїздку на кілька днів.",
+          ],
+        },
+        {
+          h: "Яка погода в лютому",
+          p: [
+            "За багаторічними даними weatherapi.com, у сусідній Вижниці в лютому вдень у середньому близько +2 °C, а вночі — близько −5 °C, і за місяць набирається приблизно 111 сонячних годин. Мигове лежить вище — курорт розташований на висоті 500–740 метрів, — тож тут зазвичай на кілька градусів холодніше, а сніг тримається довше, ніж у долині.",
+            "Для лижників це важливо: снігові гармати на курорті, за словами його менеджерки у коментарі molbuk, ефективно працюють приблизно від −5 °C. Стабільні лютневі морози дають змогу підтримувати траси навіть тоді, коли природного снігу мало. Водночас погода в горах мінлива: бувають і відлиги з мокрим снігом, тож прогноз перевіряйте за кілька днів до виїзду.",
+          ],
+        },
+        {
+          h: "Чому лютий — вдалий час для поїздки",
+          p: [
+            "Найбільший наплив гостей у Карпатах припадає на період від Нового року до Водохреща. У лютому людей помітно менше, особливо в будні, тож на схилі не доводиться довго чекати витяга, а в лісі можна гуляти, не зустрівши нікого.",
+            "Ще одна перевага — день. На початку лютого світлий час уже довший, ніж наприкінці грудня, і до кінця місяця він помітно зростає. Це означає більше часу на схилі чи стежці й менше поспіху, щоб повернутися до сутінків.",
+            "І нарешті, бронювати простіше. Новорічний подвійний тариф уже не діє, а вільних котеджів на лютневі дати зазвичай більше, ніж на свята. Тому в лютому реально зібратися спонтанно — за тиждень-два, коли з’явиться гарний прогноз і вільні дні у відпустці.",
+          ],
+        },
+        {
+          h: "Лижі й ковзанка в Мигове",
+          p: [
+            "На курорті Мигове дві основні траси — 1100 і 1300 метрів, навчальний схил на 100 метрів із бебі-ліфтом і окрема траса для тюбінгу. Сезон зазвичай триває з грудня до кінця березня, тож лютий — його середина.",
+            "Ціни сезону 2026/27 у різних джерелах відрізняються, тому наводимо їх орієнтовно. За даними molbuk з посиланням на курорт (грудень 2026 року), година катання коштує 300 грн у будні й 400 грн у вихідні, денний скіпас — 900 і 1100 грн, вечірнє катання — 500 і 600 грн; у високий сезон тарифи вищі. Karpaty.rocks подає інші цифри, тож перед поїздкою уточнюйте актуальний прайс на касі. Ковзанка, за даними того ж molbuk, коштує близько 300 грн на годину разом із прокатом ковзанів.",
+            "Якщо в компанії є ті, хто стає на лижі вперше, зазирніть у статтю «Перший раз на лижах у Мигове: поради новачкам і дітям». А для тих, хто не катається, — «Мигове взимку без лиж: ковзанка, тюбінг, ліс і SPA».",
+          ],
+        },
+        {
+          h: "Свята й приводи приїхати в лютому 2027",
+          p: [
+            "2 лютого — Стрітення Господнє, яке за новим календарем тепер відзначають саме цього дня. У народі казали, що на Стрітення зима з весною зустрічаються, і за погодою цього дня ворожили, якою буде весна. У 2027 році свято припадає на вівторок.",
+            "14 лютого 2027 року — неділя, тож День закоханих зручно поєднати з вихідними 12–14 лютого. Ідеї для такої поїздки ми зібрали в статті «Романтичний відпочинок у Карпатах на День закоханих». А для дружньої компанії лютий — нагода влаштувати зимовий день народження в котеджі.",
+          ],
+        },
+        {
+          h: "Що робити, крім схилу",
+          p: [
+            "Лютневий ліс довкола Мигового — це глибокий сніг, сліди звірів і тиша. Короткі стежки біля села, зокрема на гору Стіжок, узимку цілком доступні, якщо мати зручне взуття й виходити вдень. Про маршрути — у статті «Маршрути біля Мигового: короткі походи, нацпарк і водоспади».",
+            "У морози варто поїхати подивитися на замерзлі водоспади або до зубрів у Берегомет — це кілька кілометрів від Мигового. Великі вершини на кшталт Магури й Лунгула взимку краще залишити досвідченим групам: глибокий сніг і короткий день роблять похід довгим і ризикованим.",
+          ],
+        },
+        {
+          h: "Вечори в теплі: басейни, сауна і чан",
+          p: [
+            "Після морозного дня найкраще — тепло. На «Хуторі Солонець» два криті басейни працюють щодня з 08:00 до 22:00, а ще є джакузі, сауна і чан на дровах просто неба. Сидіти в гарячій воді, коли довкола сніг і мороз, — один із найкращих зимових спогадів.",
+            "Котеджі розраховані на 8–14 гостей, мають повністю обладнану кухню, терасу й доступ до мангалу, а завдяки автономному живленню світло й тепло не залежать від графіків відключень. Постільна білизна, рушники й паркінг уже входять у вартість.",
+            "У сильний мороз не засиджуйтеся в гарячій воді надто довго, пийте воду й чергуйте тепло з відпочинком у будинку: різкі перепади температури — навантаження на серце. Як правильно паритися, ми розповіли в статті «Чан на дровах у Карпатах: що це і як правильно паритися».",
+          ],
+        },
+        {
+          h: "Як спланувати лютневу поїздку",
+          p: [
+            "Оптимально — два-три дні. Заїзд з 14:00, виїзд до 11:00: у перший день можна встигнути заселитися й піти в басейн, другий присвятити схилу чи лісу, а третій — неспішному сніданку й дорозі додому. Якщо можете приїхати в будні, на схилі й у басейнах буде ще тихіше.",
+            "Візьміть теплий одяг шарами, запасні рукавиці й шкарпетки, термос і сонцезахисні окуляри — повний перелік є в статті «Що взяти в Карпати взимку: чекліст для сім’ї». Орієнтовна вартість проживання — від 14 000 грн за добу за весь будинок; ціни на конкретні лютневі дати уточнюйте під час бронювання. Залиште заявку з датами й кількістю гостей — ми перевіримо вільні котеджі й підтвердимо бронювання телефоном.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "February in the Carpathians: a winter break in Myhove",
+      excerpt:
+        "February in the Carpathians: snow, frost and quieter slopes after the holidays. Weather, Myhove resort prices for 2026/27, February 2027 dates and a plan.",
+      body: [
+        {
+          p: [
+            "February in the Carpathians is probably the most underrated winter month. The New Year holidays and Malanka are over, lift queues and prices return to normal, yet winter is still in full force: the snow lies deep, the frost holds and the Myhove slopes are in full swing. Here is what weather to expect in February, what to do on and off the slopes and how to plan a trip of a few days.",
+          ],
+        },
+        {
+          h: "What the weather is like in February",
+          p: [
+            "According to long-term averages from weatherapi.com, neighbouring Vyzhnytsia sees about +2 °C by day and about −5 °C at night in February, with around 111 hours of sunshine over the month. Myhove lies higher — the resort sits at 500–740 metres — so it is usually a few degrees colder here and the snow lasts longer than in the valley.",
+            "This matters for skiers: according to the resort’s manager, quoted by molbuk, the snow cannons work well from about −5 °C. Steady February frosts make it possible to keep the runs in shape even when there is little natural snow. Mountain weather is changeable, though, and thaws with wet snow do happen, so check the forecast a few days before you set off.",
+          ],
+        },
+        {
+          h: "Why February is a good time to go",
+          p: [
+            "The biggest crowds in the Carpathians come between New Year and Epiphany. In February there are noticeably fewer people, especially on weekdays, so you will not wait long for a lift, and you can walk in the forest without meeting anyone.",
+            "Another advantage is daylight. In early February the days are already longer than at the end of December, and by the end of the month they grow noticeably. That means more time on the slope or trail and less rushing to get back before dusk.",
+            "Finally, booking is easier. The double New Year rate no longer applies, and there are usually more free cottages for February dates than for the holidays. So in February you can realistically plan a trip at short notice — a week or two ahead, once a good forecast and free days off line up.",
+          ],
+        },
+        {
+          h: "Skiing and skating in Myhove",
+          p: [
+            "Myhove resort has two main runs of 1,100 and 1,300 metres, a 100-metre training slope with a baby lift and a separate tubing track. The season usually runs from December to the end of March, so February is right in the middle of it.",
+            "Prices for 2026/27 differ between sources, so treat these as indicative. According to molbuk, citing the resort (December 2026), an hour of skiing costs 300 UAH on weekdays and 400 UAH at weekends, a day pass 900 and 1,100 UAH, and evening skiing 500 and 600 UAH; high-season rates are higher. Karpaty.rocks gives different figures, so check the current price list at the ticket office before you go. The ice rink, according to the same molbuk report, costs about 300 UAH an hour including skate hire.",
+            "If someone in your group is skiing for the first time, see our article “First time skiing in Myhove: tips for beginners and kids”. For those who do not ski, there is “Myhove in winter without skiing: skating, tubing and a spa”.",
+          ],
+        },
+        {
+          h: "Holidays and reasons to come in February 2027",
+          p: [
+            "2 February is the Feast of the Presentation of the Lord, known in Ukraine as Stritennia, which under the new calendar is now marked on this day. Folk wisdom says that on Stritennia winter meets spring, and people used the day’s weather to predict what spring would be like. In 2027 it falls on a Tuesday.",
+            "14 February 2027 is a Sunday, so Valentine’s Day fits neatly into the weekend of 12–14 February. We gathered ideas for such a trip in “A romantic Valentine’s Day getaway in the Carpathians”. For a group of friends, February is also a good excuse for a winter birthday in a cottage.",
+          ],
+        },
+        {
+          h: "What to do besides skiing",
+          p: [
+            "The February forest around Myhove means deep snow, animal tracks and silence. The short trails near the village, including the one up Stizhok hill, are quite doable in winter if you have sturdy footwear and go out in daylight. The routes are described in “Trails near Myhove: short hikes, a national park and waterfalls”.",
+            "In frosty weather it is worth driving out to see the frozen waterfalls or visiting the bison in Berehomet, a few kilometres from Myhove. Big summits such as Mahura and Lunhul are best left to experienced groups in winter: deep snow and short days make the hike long and risky.",
+          ],
+        },
+        {
+          h: "Warm evenings: pools, sauna and hot tub",
+          p: [
+            "After a frosty day, warmth is the best thing. Hutir Solonets has two indoor pools open daily from 08:00 to 22:00, plus a jacuzzi, a sauna and a wood-fired hot tub under the open sky. Sitting in hot water with snow and frost all around is one of the best winter memories there is.",
+            "The cottages sleep 8–14 guests and have a fully equipped kitchen, a terrace and barbecue access, and thanks to their own power supply light and heat do not depend on outage schedules. Bed linen, towels and parking are included in the price.",
+            "In hard frost, do not stay in the hot water too long, drink water and alternate the heat with breaks indoors: sharp temperature swings put strain on the heart. We explain how to use it properly in “A wood-fired hot tub in the Carpathians: what it is and how to enjoy it”.",
+          ],
+        },
+        {
+          h: "How to plan a February trip",
+          p: [
+            "Two or three days is ideal. Check-in is from 14:00 and check-out by 11:00: on the first day you can settle in and go for a swim, spend the second on the slope or in the forest, and keep the third for a slow breakfast and the drive home. If you can come on weekdays, the slope and the pools will be even quieter.",
+            "Bring warm clothes in layers, spare gloves and socks, a thermos and sunglasses — the full list is in “What to pack for the Carpathians in winter: a family checklist”. The indicative price is from 14,000 UAH per night for the whole house; ask about prices for specific February dates when booking. Send us a request with your dates and number of guests — we will check which cottages are free and confirm the booking by phone.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "first-time-skiing-myhove",
+    date: "2026-12-21",
+    cover: "/assets/cottage-4-exterior.jpg",
+    uk: {
+      title: "Перший раз на лижах у Мигове: поради новачкам і дітям",
+      excerpt:
+        "Перший раз на лижах у Мигове: навчальний схил, лижна школа з 3–4 років, прокат, орієнтовні ціни сезону 2026/27 і поради, як не боятися схилу.",
+      body: [
+        {
+          p: [
+            "Перший раз на лижах у Мигове — гарний вибір для новачків і дітей. Курорт невеликий і спокійний, тут є окремий навчальний схил із бебі-ліфтом і лижна школа, а траси не такі переповнені, як на великих курортах. Розповідаємо, як підготуватися, що взяти напрокат, скільки це орієнтовно коштує і як зробити так, щоб перший день на схилі запам’ятався радістю, а не синцями.",
+          ],
+        },
+        {
+          h: "Чому Мигове підходить новачкам",
+          p: [
+            "За даними karpaty.rocks, на курорті дві основні траси завдовжки 1100 і 1300 метрів, перепад висот — 181 метр, а ще навчальний схил на 100 метрів із бебі-ліфтом і два мультиліфти для початківців. Тобто вчитися можна окремо від тих, хто вже впевнено спускається з гори.",
+            "Ще один плюс — компактність. Каса, прокат, навчальний схил і ковзанка поруч, тож батькам легко стежити за дітьми, а тим, хто втомився, — перейти на тюбінг чи просто випити чаю.",
+          ],
+        },
+        {
+          h: "Як підготуватися до першого катання",
+          p: [
+            "Лижі навантажують ноги, спину й прес, тож за кілька тижнів до поїздки варто додати прості вправи: присідання, випади, планку. Навіть 15 хвилин кілька разів на тиждень помітно полегшать перший день на схилі.",
+            "Одяг — шарами: термобілизна, що відводить вологу, флісова кофта і непромокаючі куртка та штани. Додайте шапку під шолом, баф, дві пари рукавиць, теплі шкарпетки й окуляри — на снігу сонце сліпить навіть у похмурий день. Не забудьте крем від сонця: обпекти обличчя в горах узимку легше, ніж здається.",
+            "Налаштуйтеся й морально. Перші спуски часто лякають, і це нормально: дайте собі час і не поспішайте на справжню трасу. На навчальному схилі спершу вчаться стояти на лижах, гальмувати «плугом» — зводячи носки лиж разом — і безпечно падати на бік. Коли ці три речі виходять упевнено, страх помітно відступає.",
+          ],
+        },
+        {
+          h: "Прокат: що взяти і скільки це коштує",
+          p: [
+            "Купувати спорядження для першого разу немає сенсу — беріть напрокат. Черевики мають сидіти щільно, але не тиснути; лижі новачкові підійдуть середньої довжини, легкі й керовані. Палиці, поставлені вертикально, мають діставати приблизно до ліктя. Пояснюйте в прокаті, що ви початківець, — вам підберуть комплект.",
+            "Ціни сезону 2026/27 у різних джерелах відрізняються, тож наводимо їх орієнтовно. За даними molbuk з посиланням на курорт, прокат дорослих лиж коштує 350 грн у будні й 400 грн у вихідні, дитячих — 300 і 350 грн, черевиків — 180 і 200 грн, шолома — 130 і 150 грн за день. Є й коротший прокат на 3,5 години. Шолом беріть обов’язково, навіть якщо вам здається, що на навчальному схилі він ні до чого.",
+          ],
+        },
+        {
+          h: "Лижна школа та інструктор",
+          p: [
+            "Найкраща інвестиція першого дня — заняття з інструктором. Кілька годин навчання зекономлять сили, нерви й убережуть від поганих звичок, які потім важко виправити. За даними molbuk, лижна школа в Мигове працює за стандартами Асоціації професійних гірськолижних інструкторів України (APSI) і бере дітей приблизно з 3–4 років; для наймолодших є окрема ігрова зона.",
+            "Орієнтовні ціни на будні, за тим самим джерелом: індивідуальне заняття — 1000 грн на годину, заняття для двох — 900 грн з людини на годину, група від чотирьох людей — 1500 грн з людини за дві години. Ціни у вихідні й актуальний розклад інструкторів уточнюйте на місці.",
+          ],
+        },
+        {
+          h: "Діти на лижах: на що зважити",
+          p: [
+            "Маленьким дітям важко довго концентруватися, тож перші заняття мають бути короткими й веселими. Краще година з інструктором і потім ковзанка чи тюбінг, ніж цілий день на схилі зі сльозами. Не порівнюйте дитину з іншими: хтось їде вже за пів години, комусь потрібні два-три дні.",
+            "Одягайте дітей так само шарами, беріть запасні рукавиці й сухий одяг, а шолом — без винятків. І ще порада батькам: якщо ви самі лише вчитеся, не намагайтеся паралельно навчати дитину — довірте це інструктору. Більше ідей для зимового відпочинку з дітьми — у статті «Карпати з дітьми взимку: чим зайнятися в Мигове».",
+          ],
+        },
+        {
+          h: "Правила безпеки на схилі",
+          p: [
+            "Починайте з найлегших трас і переходьте на складніші лише тоді, коли попередня стала зовсім простою. Перевагу має той, хто їде попереду й нижче, — він не бачить, що відбувається за спиною. Не зупиняйтеся посеред траси чи за перегином, де вас не видно, і не з’їжджайте з розмічених схилів.",
+            "Розімніться перед першим спуском, робіть перерви й пийте воду або теплий чай. Алкоголь і лижі несумісні. Збережіть у телефоні номери рятувальників і курорту, візьміть павербанк — на морозі батарея сідає швидше.",
+            "Не катайтеся наодинці, особливо в перші дні, і домовтеся з компанією про місце зустрічі біля каси чи прокату. Якщо відчуваєте, що ноги вже не слухаються, — завершуйте день: більшість травм у новачків трапляється на «останньому спуску», коли сил уже немає.",
+          ],
+        },
+        {
+          h: "Як спланувати поїздку для початківців",
+          p: [
+            "Для першого знайомства з лижами варто закласти щонайменше два дні: першого — заняття з інструктором, другого — самостійна практика, коли тіло вже пам’ятає рухи. Якщо є змога, приїжджайте в будні: за даними molbuk, скіпаси й прокат у будні дешевші, а на схилі менше людей. Дату відкриття трас і стан снігу перевіряйте перед виїздом.",
+            "Після схилу м’язам допоможе тепло. На «Хуторі Солонець» два криті басейни працюють щодня з 08:00 до 22:00, є джакузі, сауна і чан на дровах, а в котеджах на 8–14 гостей — обладнана кухня, щоб приготувати вечерю для всієї компанії. Орієнтовна вартість — від 14 000 грн за добу за будинок. Залиште заявку з датами й кількістю гостей — ми підберемо котедж і підтвердимо бронювання телефоном.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "First time skiing in Myhove: tips for beginners and kids",
+      excerpt:
+        "First time skiing in Myhove: a training slope, ski school from age 3–4, rental, indicative 2026/27 prices and tips for beating your fear of the slope.",
+      body: [
+        {
+          p: [
+            "First time skiing in Myhove is a good choice for beginners and children. The resort is small and calm, with a separate training slope with a baby lift and a ski school, and the runs are less crowded than at the big resorts. Here is how to prepare, what to rent, roughly what it costs and how to make your first day on the slope a happy memory rather than a bruised one.",
+          ],
+        },
+        {
+          h: "Why Myhove suits beginners",
+          p: [
+            "According to karpaty.rocks, the resort has two main runs of 1,100 and 1,300 metres with a vertical drop of 181 metres, plus a 100-metre training slope with a baby lift and two multi-lifts for beginners. So you can learn away from those already confidently heading down the mountain.",
+            "Another plus is that everything is close together. The ticket office, rental, training slope and ice rink are next to each other, so parents can easily keep an eye on children, and anyone who gets tired can switch to tubing or simply have a cup of tea.",
+          ],
+        },
+        {
+          h: "How to prepare for your first time",
+          p: [
+            "Skiing works your legs, back and core, so a few weeks before the trip add some simple exercises: squats, lunges, planks. Even 15 minutes a few times a week will make the first day on the slope noticeably easier.",
+            "Dress in layers: moisture-wicking thermal underwear, a fleece and waterproof jacket and trousers. Add a hat that fits under a helmet, a buff, two pairs of gloves, warm socks and goggles — the sun on snow is dazzling even on a cloudy day. Do not forget sunscreen: it is easier to burn your face in the mountains in winter than you might think.",
+            "Prepare mentally too. The first runs are often scary, and that is normal: give yourself time and do not rush onto a real run. On the training slope you first learn to stand on skis, brake with a “snowplough” by bringing the ski tips together, and fall safely to the side. Once those three things feel confident, the fear fades noticeably.",
+          ],
+        },
+        {
+          h: "Rental: what to get and what it costs",
+          p: [
+            "There is no point buying gear for your first time — rent it. Boots should fit snugly without pinching; beginners do best with medium-length skis that are light and easy to control. Poles held upright should reach roughly to your elbow. Tell the rental staff you are a beginner and they will pick a set for you.",
+            "Prices for 2026/27 differ between sources, so treat these as indicative. According to molbuk, citing the resort, adult skis cost 350 UAH on weekdays and 400 UAH at weekends, children’s skis 300 and 350 UAH, boots 180 and 200 UAH and a helmet 130 and 150 UAH per day. Shorter 3.5-hour rental is also available. Always take a helmet, even if it seems unnecessary on the training slope.",
+          ],
+        },
+        {
+          h: "Ski school and instructors",
+          p: [
+            "The best investment on day one is a lesson with an instructor. A few hours of tuition save energy and nerves and keep you from bad habits that are hard to fix later. According to molbuk, the ski school in Myhove follows the standards of the Association of Professional Ski Instructors of Ukraine (APSI) and takes children from about 3–4 years old; there is a separate play area for the youngest.",
+            "Indicative weekday prices from the same source: a private lesson costs 1,000 UAH an hour, a lesson for two 900 UAH per person per hour, and a group of four or more 1,500 UAH per person for two hours. Check weekend prices and instructor availability on site.",
+          ],
+        },
+        {
+          h: "Children on skis: what to keep in mind",
+          p: [
+            "Young children find it hard to concentrate for long, so the first lessons should be short and fun. An hour with an instructor followed by the ice rink or tubing is better than a whole day on the slope in tears. Do not compare your child with others: some ride off after half an hour, others need two or three days.",
+            "Dress children in layers too, bring spare gloves and dry clothes, and a helmet without exception. One more tip for parents: if you are only learning yourselves, do not try to teach your child at the same time — leave that to the instructor. More ideas for a winter break with kids are in “The Carpathians with children in winter: what to do in Myhove”.",
+          ],
+        },
+        {
+          h: "Safety rules on the slope",
+          p: [
+            "Start on the easiest runs and move to harder ones only when the previous one has become truly easy. The skier ahead and below you has priority, because they cannot see what is happening behind them. Do not stop in the middle of a run or below a ridge where you cannot be seen, and do not leave the marked slopes.",
+            "Warm up before your first run, take breaks and drink water or warm tea. Alcohol and skiing do not mix. Save the rescue service and resort numbers in your phone and bring a power bank — batteries drain faster in the cold.",
+            "Do not ski alone, especially in the first days, and agree with your group on a meeting point by the ticket office or rental. When your legs stop listening, call it a day: most beginner injuries happen on the “last run”, when there is no strength left.",
+          ],
+        },
+        {
+          h: "How to plan a trip for beginners",
+          p: [
+            "For a first encounter with skiing, allow at least two days: on the first, a lesson with an instructor; on the second, practice on your own while your body still remembers the moves. If you can, come on weekdays: according to molbuk, ski passes and rental are cheaper then, and the slope is less busy. Check which runs are open and the snow conditions before setting off.",
+            "After the slope, warmth helps tired muscles. Hutir Solonets has two indoor pools open daily from 08:00 to 22:00, a jacuzzi, a sauna and a wood-fired hot tub, and the cottages for 8–14 guests have an equipped kitchen to cook dinner for the whole group. The indicative price is from 14,000 UAH per night for the whole house. Send us a request with your dates and number of guests — we will find a cottage and confirm the booking by phone.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "weekday-holiday-carpathians",
+    date: "2026-12-21",
+    cover: "/assets/pool-indoor-6.jpg",
+    uk: {
+      title: "Відпочинок у Карпатах у будні: тихіше й вигідніше",
+      excerpt:
+        "Відпочинок у Карпатах у будні: менше людей на схилах і в басейнах, дешевші скіпаси й прокат у Мигове. Як спланувати поїздку з неділі до четверга.",
+      body: [
+        {
+          p: [
+            "Відпочинок у Карпатах у будні — простий спосіб отримати від гір більше. У п’ятницю ввечері на дорогах затори, у суботу — черги до витягів, а в неділю всі одночасно їдуть додому. Посеред тижня все інакше: тихі стежки, вільні схили, спокійні басейни. Розповідаємо, чому будні вигідніші, кому вони підходять і як спланувати таку поїздку в Мигове.",
+          ],
+        },
+        {
+          h: "Менше людей — більше відпочинку",
+          p: [
+            "Головна перевага будніх днів — тиша. На курорті Мигове в будні менше черг до витягів, тож за той самий час ви встигнете більше спусків. На стежках біля села можна йти годину й не зустріти нікого, а в басейні — плавати, а не обходити інших.",
+            "Для тих, хто їде в гори саме відпочити, а не потусуватися, це суттєво. Ранок у лісі без голосів, вечір у чані під зорями без сусідніх компаній — саме те, заради чого люди й тікають із міста.",
+            "Особливо це відчують родини з дітьми: на дитячому майданчику й на навчальному схилі вільно, інструктори не поспішають, а малеча не губиться в натовпі. Та й самим батькам спокійніше, коли довкола немає гамірних компаній.",
+          ],
+        },
+        {
+          h: "Скіпаси й прокат дешевші",
+          p: [
+            "На курорті Мигове ціни на будні й вихідні різні. За даними molbuk з посиланням на курорт (грудень 2026 року), година катання в будні коштує 300 грн, а у вихідні — 400 грн; денний скіпас — 900 і 1100 грн; вечірнє катання — 500 і 600 грн. Прокат дорослих лиж — 350 грн у будні проти 400 грн у вихідні. Різні джерела наводять різні цифри, тож це орієнтовні ціни — уточнюйте їх на касі.",
+            "Для компанії з чотирьох лижників на два дні різниця в кілька сотень гривень на людину на день уже відчутна. А якщо в компанії є новачки, у будні легше знайти вільного інструктора. Про це — у статті «Перший раз на лижах у Мигове: поради новачкам і дітям».",
+            "Один нюанс: за тим самим джерелом, вечірнє катання до 21:00 у Мигове працює по суботах, а в інші дні витяги зупиняються о 18:00. Якщо хочете покататися під ліхтарями, перевірте розклад заздалегідь.",
+          ],
+        },
+        {
+          h: "Дорога без заторів",
+          p: [
+            "Мигове — приблизно за 60 км від Чернівців. У будні дорога зазвичай вільніша, ніж у п’ятницю ввечері чи в неділю по обіді, коли тисячі людей одночасно їдуть у гори й назад. Виїхавши в неділю ввечері чи в понеділок зранку, ви приїдете відпочилими, а не після кількох годин у пробках.",
+            "Як дістатися з різних міст, ми розповіли в статті «Як дістатися до Мигового: з Чернівців, Києва, Львова та Івано-Франківська». Узимку враховуйте, що гірські дороги після снігопаду можуть бути слизькими, тож виїжджайте завидна.",
+          ],
+        },
+        {
+          h: "Кому підходять будні",
+          p: [
+            "Родинам із дітьми дошкільного віку, для яких вихідні не прив’язані до школи. Парам, які хочуть тиші й романтики без гамірних компаній по сусідству. Тим, хто працює віддалено: ранок за ноутбуком, обід на схилі, вечір у басейні — детальніше про такий формат у статті «Віддалена робота в Карпатах: тиждень у котеджі в Мигове».",
+            "А ще — людям старшого віку, які не люблять натовпу, і всім, хто може взяти кілька днів відпустки. Добре працює і змішаний варіант: заїзд у неділю, виїзд у середу чи четвер — ви захоплюєте шматочок вихідних, але основний час проводите в тиші.",
+          ],
+        },
+        {
+          h: "Що робити в Мигове посеред тижня",
+          p: [
+            "Взимку — лижі, тюбінг і ковзанка, а в будні все це без поспіху. Можна з’їздити до центру відтворення зубрів у Берегометі: за наявними даними, він працює саме в будні, а у вихідні — за домовленістю. Детальніше — у статті «Вижницький нацпарк і зубри в Берегометі: що побачити».",
+            "Будні — також найкращий час для коротких стежок біля села і поїздки до водоспадів, де у вихідні буває людно. План на кілька днів з ідеями на кожен день є в статті «Вихідні в Карпатах: план на 2–3 дні в Мигове» — він так само добре працює посеред тижня.",
+          ],
+        },
+        {
+          h: "Тихий басейн і чан увечері",
+          p: [
+            "На «Хуторі Солонець» два криті басейни працюють щодня з 08:00 до 22:00, а ще є джакузі, сауна і чан на дровах. У будні ранкове плавання у великій воді з видом на ліс — майже приватне задоволення.",
+            "Котедж орендується повністю: кухня, тераса з видом на гори, доступ до мангалу, а постільна білизна, рушники й паркінг уже входять у вартість. Завдяки автономному живленню світло й тепло не залежать від графіків відключень — це важливо, якщо ви поєднуєте відпочинок із роботою.",
+          ],
+        },
+        {
+          h: "Як забронювати будні дати",
+          p: [
+            "Заїзд у котеджі з 14:00, виїзд до 11:00. Котеджі розраховані на 8–14 гостей, орієнтовна вартість — від 14 000 грн за добу за весь будинок. Чи діють спеціальні умови на будні дати чи тривале проживання, уточнюйте під час бронювання. Для підтвердження бронювання потрібна передоплата 2000 грн за кожну добу.",
+            "Якщо плани зміняться, умови повернення передоплати залежать від терміну скасування: за 14 і більше днів до заїзду повертаємо 90%, за 7–13 днів — 50%, а менш ніж за 7 днів передоплата не повертається. Перенести дати можна не пізніше ніж за 10 днів до заїзду.",
+            "Будні дати, на відміну від вихідних і свят, зазвичай легше отримати навіть за кілька днів до поїздки. Залиште заявку з датами й кількістю гостей — ми перевіримо вільні котеджі й зателефонуємо, щоб усе підтвердити.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "A weekday holiday in the Carpathians: quieter and cheaper",
+      excerpt:
+        "A weekday holiday in the Carpathians: fewer people on the slopes and in the pools, cheaper ski passes and rental in Myhove. How to plan a Sunday–Thursday trip.",
+      body: [
+        {
+          p: [
+            "A weekday holiday in the Carpathians is a simple way to get more out of the mountains. On Friday evening the roads are jammed, on Saturday there are queues for the lifts, and on Sunday everyone heads home at once. Midweek is different: quiet trails, free slopes, calm pools. Here is why weekdays are better value, who they suit and how to plan such a trip to Myhove.",
+          ],
+        },
+        {
+          h: "Fewer people, more rest",
+          p: [
+            "The main advantage of weekdays is quiet. At Myhove resort the lift queues are shorter on weekdays, so you fit in more runs in the same time. On the trails near the village you can walk for an hour without meeting anyone, and in the pool you can actually swim rather than dodge other people.",
+            "For those who go to the mountains to rest rather than to party, this makes a real difference. A morning in the forest without voices, an evening in the hot tub under the stars without neighbouring groups — exactly what people leave the city for.",
+            "Families with children will feel it most: the playground and the training slope are free, instructors are not in a hurry and little ones do not get lost in the crowd. Parents relax more, too, when there are no noisy groups around.",
+          ],
+        },
+        {
+          h: "Ski passes and rental are cheaper",
+          p: [
+            "Myhove resort has different prices for weekdays and weekends. According to molbuk, citing the resort (December 2026), an hour of skiing costs 300 UAH on weekdays and 400 UAH at weekends; a day pass 900 and 1,100 UAH; evening skiing 500 and 600 UAH. Adult ski rental is 350 UAH on weekdays versus 400 UAH at weekends. Different sources quote different figures, so these are indicative — check them at the ticket office.",
+            "For a group of four skiers over two days, a difference of a few hundred hryvnias per person per day adds up. And if there are beginners in the group, it is easier to find a free instructor on weekdays. More on this in “First time skiing in Myhove: tips for beginners and kids”.",
+            "One caveat: according to the same source, evening skiing until 21:00 runs on Saturdays in Myhove, while on other days the lifts stop at 18:00. If you want to ski under the lights, check the schedule in advance.",
+          ],
+        },
+        {
+          h: "A drive without traffic jams",
+          p: [
+            "Myhove is about 60 km from Chernivtsi. On weekdays the road is usually clearer than on Friday evening or Sunday afternoon, when thousands of people head to the mountains and back at the same time. Leave on Sunday evening or Monday morning and you will arrive rested rather than after hours in traffic.",
+            "We explain how to get here from different cities in “How to get to Myhove from Chernivtsi, Kyiv, Lviv and Ivano-Frankivsk”. In winter, remember that mountain roads can be slippery after snowfall, so travel in daylight.",
+          ],
+        },
+        {
+          h: "Who weekdays suit best",
+          p: [
+            "Families with preschool children, whose days off are not tied to school. Couples who want peace and romance without noisy groups next door. People who work remotely: a morning at the laptop, lunch on the slope, an evening in the pool — more on this format in “Remote work in the Carpathians: a week in a cottage in Myhove”.",
+            "Also older travellers who dislike crowds, and anyone who can take a few days off. A mixed option works well too: arrive on Sunday and leave on Wednesday or Thursday — you catch a bit of the weekend but spend most of your time in the quiet.",
+          ],
+        },
+        {
+          h: "What to do in Myhove midweek",
+          p: [
+            "In winter — skiing, tubing and the ice rink, all without rushing on weekdays. You can drive to the bison breeding centre in Berehomet: according to available information, it is open on weekdays, and at weekends only by arrangement. More in “Vyzhnytsia National Park and the bison of Berehomet”.",
+            "Weekdays are also the best time for short trails near the village and a trip to the waterfalls, which can get busy at weekends. A multi-day plan with ideas for each day is in “A weekend in the Carpathians: a 2–3 day plan for Myhove” — it works just as well midweek.",
+          ],
+        },
+        {
+          h: "A quiet pool and a hot tub in the evening",
+          p: [
+            "Hutir Solonets has two indoor pools open daily from 08:00 to 22:00, plus a jacuzzi, a sauna and a wood-fired hot tub. On weekdays, a morning swim in a big pool with a forest view feels almost private.",
+            "The cottage is rented as a whole: a kitchen, a terrace with mountain views and barbecue access, with bed linen, towels and parking included in the price. Thanks to their own power supply, light and heat do not depend on outage schedules — which matters if you are combining rest with work.",
+          ],
+        },
+        {
+          h: "How to book weekday dates",
+          p: [
+            "Check-in is from 14:00 and check-out by 11:00. The cottages sleep 8–14 guests, and the indicative price is from 14,000 UAH per night for the whole house. Ask about any special terms for weekday dates or longer stays when booking. A prepayment of 2,000 UAH per night confirms the booking.",
+            "If your plans change, the refund of the prepayment depends on when you cancel: 14 or more days before arrival we return 90%, 7–13 days before — 50%, and less than 7 days before the prepayment is not refunded. Dates can be moved no later than 10 days before arrival.",
+            "Unlike weekends and holidays, weekday dates are usually easier to get even a few days before the trip. Send us a request with your dates and number of guests — we will check which cottages are free and call you to confirm everything.",
+          ],
+        },
+      ],
+    },
+  },
+  {
     slug: "epiphany-bukovyna-2027",
     date: "2026-12-14",
     cover: "/assets/spa-jacuzzi-2.jpg",
