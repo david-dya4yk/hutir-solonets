@@ -3,7 +3,8 @@ import Link from "next/link";
 import { CottagePhoto } from "@/components/cottage/CottagePhoto";
 import { Lines } from "@/components/ui/Lines";
 import { getContent } from "@/content";
-import { cottageHref, pad, PRICE_PER_NIGHT } from "@/content/site";
+import { cottageHref, HOLIDAY_UNTIL, pad } from "@/content/site";
+import { dayMonthLabel } from "@/lib/dates";
 import { alternates } from "@/lib/seo";
 import { formatPrice, localePath } from "@/locales/config";
 import { getI18n, initLocale } from "@/locales/server";
@@ -75,8 +76,14 @@ export default async function CottagesPage(
             </div>
             <div className={styles.priceRow}>
               <span className={styles.price}>
-                {t("common.from", { price: formatPrice(locale, PRICE_PER_NIGHT) })}{" "}
+                {formatPrice(locale, c.price.holiday)}{" "}
                 <span className={styles.per}>{t("common.perNight")}</span>
+                <span className={styles.after}>
+                  {t("common.priceAfter", {
+                    date: dayMonthLabel(locale, HOLIDAY_UNTIL),
+                    price: formatPrice(locale, c.price.regular),
+                  })}
+                </span>
               </span>
               <Link href={localePath(locale, cottageHref(c))} className={ui.btnSm}>
                 {t("cottages.more")}

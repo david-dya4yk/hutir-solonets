@@ -1,4 +1,4 @@
-import { COTTAGE_SPECS, EMAIL, GOOGLE_PLACE_ID, PHONE_HREF, PRICE_PER_NIGHT } from "@/content/site";
+import { COTTAGE_SPECS, EMAIL, GOOGLE_PLACE_ID, MIN_PRICE, PHONE_HREF } from "@/content/site";
 import { SITE_URL } from "@/lib/seo";
 import { localePath } from "@/locales/config";
 
@@ -73,8 +73,8 @@ const business = (locale: Locale): Schema => {
     email: EMAIL,
     priceRange:
       locale === "uk"
-        ? `від ${String(PRICE_PER_NIGHT)} грн за ніч`
-        : `from UAH ${String(PRICE_PER_NIGHT)} per night`,
+        ? `від ${String(MIN_PRICE)} грн за ніч`
+        : `from UAH ${String(MIN_PRICE)} per night`,
     currenciesAccepted: "UAH",
     numberOfRooms: COTTAGE_SPECS.length,
     petsAllowed: true,

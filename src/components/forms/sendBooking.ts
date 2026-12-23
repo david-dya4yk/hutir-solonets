@@ -1,6 +1,6 @@
 "use server";
 
-import { PRICE_PER_NIGHT } from "@/content/site";
+import { cheapestStay, priceOf, stayPrice } from "@/content/site";
 import { formatPrice } from "@/locales/config";
 
 export type BookingRequest = {
@@ -9,6 +9,7 @@ export type BookingRequest = {
   readonly checkin: string;
   readonly checkout: string;
   readonly cottage: string;
+  readonly cottageNumber: number | null;
   readonly comment: string;
   readonly locale: string;
 };
@@ -55,6 +56,11 @@ export async function sendBooking(input: BookingRequest): Promise<boolean> {
   }
 
   const count = nights(checkin, checkout);
+  const chosen = typeof input.cottageNumber === "number" ? priceOf(input.cottageNumber) : undefined;
+  const estimate =
+    chosen === undefined
+      ? `від ${formatPrice("uk", cheapestStay(checkin, count))}`
+      : formatPrice("uk", stayPrice(chosen, checkin, count));
   const text = [
     "🏡 <b>Нова заявка на бронювання</b>",
     "",
@@ -64,7 +70,7 @@ export async function sendBooking(input: BookingRequest): Promise<boolean> {
     row("📅", "Дати", `${formatDate(checkin)} — ${formatDate(checkout)}`),
     row("🌙", "Ночей", String(count)),
     row("🏠", "Котедж", cottage),
-    row("💰", "Орієнтовно", formatPrice("uk", count * PRICE_PER_NIGHT)),
+    row("💰", "Орієнтовно", estimate),
     ...(comment === "" ? [] : ["", row("💬", "Коментар", comment)]),
     "",
     row("🌐", "Мова сайту", locale.toUpperCase()),
