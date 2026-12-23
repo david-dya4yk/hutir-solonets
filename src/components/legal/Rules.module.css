@@ -1,0 +1,278 @@
+.rules {
+  display: grid;
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+
+.toc {
+  position: sticky;
+  top: 110px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.toc ol {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.toc a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.toc a:hover {
+  text-decoration: underline;
+}
+
+.toc li {
+  transition: color 0.2s;
+}
+
+.toc li::marker {
+  font-weight: 600;
+}
+
+.tocActive,
+.toc .tocActive a {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.tocTitle {
+  font-family: var(--font-display);
+  font-size: 20px;
+}
+
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(40px, 5vw, 64px);
+  min-width: 0;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 28px;
+  scroll-margin-top: 110px;
+  border-top: 1px solid var(--gold-line);
+}
+
+.sectionTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(24px, 2.4vw, 34px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 12px;
+  scroll-margin-top: 110px;
+}
+
+.groupTitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.point {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 12px;
+}
+
+.point:has(> .pointBody:only-child) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.num {
+  padding-top: 2px;
+  font-size: 15px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.pointBody {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.75;
+  text-wrap: pretty;
+}
+
+.list,
+.terms {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 22px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  font-size: 15px;
+  line-height: 1.5;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 12px 14px;
+  vertical-align: top;
+  text-align: left;
+  border-bottom: 1px solid var(--gold-line);
+}
+
+.table th {
+  font-weight: 600;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.amount {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.requisites {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 28px;
+  font-size: 15px;
+  line-height: 1.6;
+  border-top: 1px solid var(--gold-line);
+}
+
+.requisites .groupTitle {
+  margin-bottom: 8px;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.fact {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px;
+  background: var(--white);
+  border: 1px solid var(--gold-tab);
+  border-radius: 14px;
+}
+
+.factValue {
+  font-family: var(--font-display);
+  font-size: clamp(18px, 1.7vw, 24px);
+  line-height: 1.1;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.factLabel {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.plain {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 22px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.plainItem::marker {
+  color: var(--accent);
+}
+
+.plainItem .list {
+  margin-top: 8px;
+}
+
+.official {
+  padding-top: 28px;
+  scroll-margin-top: 110px;
+  border-top: 1px solid var(--gold-line);
+}
+
+.officialSummary {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  list-style-position: outside;
+}
+
+.officialHint {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-muted, inherit);
+}
+
+.officialBody {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(40px, 5vw, 64px);
+  margin-top: 32px;
+}
+
+@media (width < 900px) {
+  .rules {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .toc {
+    position: static;
+  }
+
+  .facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .point {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+
+  .table th,
+  .table td {
+    padding: 10px 8px;
+  }
+}

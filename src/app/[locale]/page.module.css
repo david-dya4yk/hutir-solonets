@@ -391,3 +391,10 @@
 .faqPhoto {
   min-height: 520px;
 }
+
+/* The FAQ reads on its own on phones; the photo only pushes it down. */
+@media (width < 900px) {
+  .faqPhoto {
+    display: none;
+  }
+}

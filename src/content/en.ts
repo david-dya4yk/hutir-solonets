@@ -506,7 +506,7 @@ export const en: LocalContent = {
       items: [
         [
           "Who processes the data",
-          "The data controller is sole proprietor Surname I. P. (tax ID 0000000000), Hutir Solonets complex, Solonytska St., Myhove village. Contact for data questions: hello@solonets.com.ua.",
+          "The data controller is sole proprietor Kristina Viktorivna Martyniuk (tax ID 3485602360), Hutir Solonets complex, Solonytska St., Myhove village. Contact for data questions: +38 050 743 77 72.",
         ],
         [
           "What data we collect",
@@ -534,7 +534,7 @@ export const en: LocalContent = {
         ],
         [
           "Your rights",
-          "You can find out what data we hold, correct or delete it, withdraw your consent at any time, or file a complaint with the Ukrainian Parliament Commissioner for Human Rights. Write to us at hello@solonets.com.ua.",
+          "You can find out what data we hold, correct or delete it, withdraw your consent at any time, or file a complaint with the Ukrainian Parliament Commissioner for Human Rights. Call us at +38 050 743 77 72.",
         ],
       ],
     },
@@ -562,29 +562,41 @@ export const en: LocalContent = {
       ],
     },
     terms: {
-      title: "Booking Terms",
+      title: "House Rules and Booking Terms",
       tab: "Booking terms",
-      lead: "A short guide to how booking works at Hutir Solonets. We confirm the final terms by phone.",
+      lead: "A summary of the house rules of Hutir Solonets. The full rules are published in Ukrainian, and the Ukrainian version is the binding one — you can download it below.",
       items: [
         [
-          "Request",
-          "A request on the website is not a final booking. We will call you back, clarify the details and confirm the dates.",
-        ],
-        [
-          "Prepayment",
-          "A prepayment may be required to secure the dates — we will tell you the amount and payment method during the call. There is no online payment on the website.",
+          "Booking and prepayment",
+          "A request on the website is not a final booking. A booking is confirmed once we have confirmed it in writing and received the prepayment, which is due within two banking days of receiving the payment details. The full price is paid no later than the day of arrival.",
         ],
         [
           "Cancellation",
-          "90% of the prepayment is refunded if you cancel 14 or more days before check-in, 50% if you cancel 7–13 days before. Less than 7 days before, the prepayment is non-refundable.",
+          "90% of the prepayment is refunded if you cancel 14 or more days before check-in, 50% if you cancel 7–13 days before. Less than 7 days before, or if you do not arrive, the prepayment is non-refundable.",
+        ],
+        [
+          "Changing dates",
+          "Dates can be moved on a written request made at least 10 days before check-in, if the cottage is free on the new dates. The prepayment is carried over for one year.",
         ],
         [
           "Check-in and check-out",
-          "Check-in is from 14:00, check-out is until 11:00. An identity document is required at check-in.",
+          "Check-in is from 14:00, check-out is until 11:00. Every guest needs an identity document. Early check-in and late check-out cost 50–100% of a night, depending on the time.",
         ],
         [
-          "House rules",
-          "Quiet hours are from 23:00 to 08:00. Smoking is not allowed in the cottages. Please let us know about pets in advance.",
+          "Children",
+          "Children under 5 stay free when they share a bed with their parents. Guests under 18 stay only with an adult who is responsible for them.",
+        ],
+        [
+          "Visitors",
+          "Day visitors are agreed with the administration in advance and cost UAH 800 per person, pools included. They leave by 21:00.",
+        ],
+        [
+          "Pets",
+          "Pets are welcome only with prior written consent of the administration, for an extra fee. They are not allowed in the pool areas.",
+        ],
+        [
+          "Quiet hours and safety",
+          "Quiet hours are from 22:00 to 08:00. Smoking is allowed only in designated areas. Fireworks and drones need prior approval. Breaking the rules may lead to the penalties set out in Appendix 4.",
         ],
       ],
     },

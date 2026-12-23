@@ -1,4 +1,4 @@
-import { COTTAGE_SPECS, EMAIL, GOOGLE_PLACE_ID, MIN_PRICE, PHONE_HREF } from "@/content/site";
+import { COTTAGE_SPECS, GOOGLE_PLACE_ID, MIN_PRICE, PHONE_HREF } from "@/content/site";
 import { SITE_URL } from "@/lib/seo";
 import { localePath } from "@/locales/config";
 
@@ -70,7 +70,6 @@ const business = (locale: Locale): Schema => {
       absoluteUrl("/assets/territory-map.jpg"),
     ],
     telephone: PHONE_HREF.replace("tel:", ""),
-    email: EMAIL,
     priceRange:
       locale === "uk"
         ? `від ${String(MIN_PRICE)} грн за ніч`

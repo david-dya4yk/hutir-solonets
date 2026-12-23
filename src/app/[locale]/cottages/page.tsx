@@ -3,8 +3,8 @@ import Link from "next/link";
 import { CottagePhoto } from "@/components/cottage/CottagePhoto";
 import { Lines } from "@/components/ui/Lines";
 import { getContent } from "@/content";
-import { cottageHref, HOLIDAY_UNTIL, pad } from "@/content/site";
-import { dayMonthLabel } from "@/lib/dates";
+import { cottageHref, pad } from "@/content/site";
+import { priceToday } from "@/lib/priceToday";
 import { alternates } from "@/lib/seo";
 import { formatPrice, localePath } from "@/locales/config";
 import { getI18n, initLocale } from "@/locales/server";
@@ -31,6 +31,7 @@ export default async function CottagesPage(
   const locale = await initLocale(props.params);
   const t = await getI18n();
   const { cottages } = getContent(locale);
+  const prices = await Promise.all(cottages.map(async (c) => priceToday(c.price)));
   return (
     <section className={`${ui.pageTop} ${styles.page}`}>
       <div className={styles.head}>
@@ -44,7 +45,7 @@ export default async function CottagesPage(
         </p>
       </div>
       <div className={styles.grid}>
-        {cottages.map((c) => (
+        {cottages.map((c, i) => (
           <article key={c.n} className={styles.card} data-reveal="">
             <Link
               href={localePath(locale, cottageHref(c))}
@@ -76,14 +77,8 @@ export default async function CottagesPage(
             </div>
             <div className={styles.priceRow}>
               <span className={styles.price}>
-                {formatPrice(locale, c.price.holiday)}{" "}
+                {formatPrice(locale, prices[i] ?? c.price.regular)}{" "}
                 <span className={styles.per}>{t("common.perNight")}</span>
-                <span className={styles.after}>
-                  {t("common.priceAfter", {
-                    date: dayMonthLabel(locale, HOLIDAY_UNTIL),
-                    price: formatPrice(locale, c.price.regular),
-                  })}
-                </span>
               </span>
               <Link href={localePath(locale, cottageHref(c))} className={ui.btnSm}>
                 {t("cottages.more")}
