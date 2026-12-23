@@ -4,7 +4,15 @@ import { BookButton } from "@/components/booking/BookButton";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { LazyImage } from "@/components/ui/LazyImage";
 import { getContent } from "@/content";
-import { cottageHref, NEW_YEAR, pad } from "@/content/site";
+import {
+  cottageHref,
+  HOLIDAY_UNTIL,
+  MIN_HOLIDAY_PRICE,
+  NEW_YEAR,
+  pad,
+  priceOf,
+} from "@/content/site";
+import { dayMonthLabel } from "@/lib/dates";
 import { breadcrumbSchema } from "@/lib/schema";
 import { alternates } from "@/lib/seo";
 import { formatPrice, localePath } from "@/locales/config";
@@ -24,7 +32,7 @@ export async function generateMetadata(props: PageProps<"/[locale]/new-year">): 
   const t = await getI18n();
   const title = t("newYear.metaTitle");
   const description = t("newYear.metaDescription", {
-    price: formatPrice(locale, NEW_YEAR.pricePerNight),
+    price: formatPrice(locale, MIN_HOLIDAY_PRICE),
   });
   return {
     title,
@@ -41,6 +49,7 @@ export default async function NewYearPage(
   const t = await getI18n();
   const cottages = getContent(locale).cottages.filter((c) => NEW_YEAR.cottages.includes(c.n));
   const price = (n: number): string => formatPrice(locale, n);
+  const holiday = (n: number): string => price(priceOf(n)?.holiday ?? MIN_HOLIDAY_PRICE);
   return (
     <article className={styles.article}>
       <JsonLd
@@ -65,7 +74,9 @@ export default async function NewYearPage(
       <div className={ui.rowList}>
         <div className={ui.row}>
           <span>{t("newYear.priceLabel")}</span>
-          <span className={ui.strong}>{price(NEW_YEAR.pricePerNight)}</span>
+          <span className={ui.strong}>
+            {t("newYear.priceValue", { price: price(MIN_HOLIDAY_PRICE) })}
+          </span>
         </div>
         <div className={ui.row}>
           <span>{t("newYear.minLabel")}</span>
@@ -75,12 +86,19 @@ export default async function NewYearPage(
           <span>{t("newYear.totalLabel")}</span>
           <span className={ui.strong}>
             {t("newYear.totalValue", {
-              price: price(NEW_YEAR.pricePerNight * NEW_YEAR.minNights),
+              price: price(MIN_HOLIDAY_PRICE * NEW_YEAR.minNights),
             })}
           </span>
         </div>
       </div>
-      <p className={styles.p}>{t("newYear.note")}</p>
+      <p className={styles.p}>
+        {t("newYear.note", {
+          date: dayMonthLabel(locale, HOLIDAY_UNTIL),
+          p12: holiday(1),
+          p3: holiday(3),
+          p567: holiday(5),
+        })}
+      </p>
       <BookButton className={`${ui.btn} ${styles.cta}`}>{t("newYear.cta")}</BookButton>
       <section className={styles.body}>
         <h2 className={styles.h2}>{t("newYear.whyTitle")}</h2>
@@ -96,7 +114,13 @@ export default async function NewYearPage(
           {cottages.map((c) => (
             <Link key={c.n} href={localePath(locale, cottageHref(c))} className={ui.row}>
               <span className={ui.strong}>{t("common.cottage", { n: pad(c.n) })}</span>
-              <span>{t("newYear.cottageRow", { guests: c.guests, area: c.area })}</span>
+              <span>
+                {t("newYear.cottageRow", {
+                  guests: c.guests,
+                  area: c.area,
+                  price: price(c.price.holiday),
+                })}
+              </span>
             </Link>
           ))}
         </div>

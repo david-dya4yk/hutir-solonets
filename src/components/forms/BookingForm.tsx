@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 import { useContent } from "@/content/ContentProvider";
-import { PRICE_PER_NIGHT, pad } from "@/content/site";
+import { cheapestStay, pad, priceOf, stayPrice } from "@/content/site";
 import { dayMonthLabel, nightsBetween, shortLabel } from "@/lib/dates";
 import { useCurrentLocale, useI18n } from "@/locales/client";
 import { formatPrice } from "@/locales/config";
@@ -126,6 +126,7 @@ export function BookingForm({
       checkin: form.checkin,
       checkout: form.checkout,
       cottage: cottageLabel,
+      cottageNumber: form.cottage === "any" ? null : Number(form.cottage),
       comment: form.comment,
       locale,
     })
@@ -147,13 +148,24 @@ export function BookingForm({
     form.checkin === "" || form.checkout === "" || form.checkout <= form.checkin
       ? 0
       : nightsBetween(form.checkin, form.checkout);
-  const estimate =
-    nights === 0
-      ? ""
-      : t("booking.estimate", {
-          nights: t("booking.nights", { count: nights }),
-          price: formatPrice(locale, nights * PRICE_PER_NIGHT),
-        });
+  const chosen = form.cottage === "any" ? undefined : priceOf(Number(form.cottage));
+  const nightsLabel = t("booking.nights", { count: nights });
+  const estimateOf = (): string => {
+    if (nights === 0) {
+      return "";
+    }
+    if (chosen === undefined) {
+      return t("booking.estimateFrom", {
+        nights: nightsLabel,
+        price: formatPrice(locale, cheapestStay(form.checkin, nights)),
+      });
+    }
+    return t("booking.estimate", {
+      nights: nightsLabel,
+      price: formatPrice(locale, stayPrice(chosen, form.checkin, nights)),
+    });
+  };
+  const estimate = estimateOf();
   const range = [form.checkin, form.checkout] as const;
   const datesLabel =
     form.checkin === ""

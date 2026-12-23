@@ -91,7 +91,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Як забронювати травневі вихідні",
           p: [
-            "Травневі свята та Великдень — популярні дати, тож будинки на них бронюють заздалегідь. Орієнтовна вартість — від 14 000 грн за добу за весь котедж; постільна білизна, рушники й паркінг уже входять у вартість, а ціни на святкові дати уточнюйте під час бронювання. Заїзд — з 14:00, виїзд — до 11:00.",
+            "Травневі свята та Великдень — популярні дати, тож будинки на них бронюють заздалегідь. Орієнтовна вартість — від 9 000 грн за добу за весь котедж; постільна білизна, рушники й паркінг уже входять у вартість, а ціни на святкові дати уточнюйте під час бронювання. Заїзд — з 14:00, виїзд — до 11:00.",
             "Залиште заявку з датами, кількістю гостей і побажаннями щодо чану чи джакузі. Ми зателефонуємо, підтвердимо дати й підкажемо, який будинок найкраще підійде вашій компанії.",
           ],
         },
@@ -166,7 +166,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "How to book the May holidays",
           p: [
-            "The May holidays and Easter are popular dates, so cottages get booked early. The indicative price is from UAH 14,000 per night for the whole cottage; bed linen, towels and parking are included, and holiday-date prices are confirmed when you book. Check-in is from 14:00, check-out by 11:00.",
+            "The May holidays and Easter are popular dates, so cottages get booked early. The indicative price is from UAH 9,000 per night for the whole cottage; bed linen, towels and parking are included, and holiday-date prices are confirmed when you book. Check-in is from 14:00, check-out by 11:00.",
             "Leave a request with your dates, the number of guests and any wishes about the hot tub or jacuzzi. We will call you back, confirm the dates and suggest the cottage that suits your group best.",
           ],
         },
@@ -246,7 +246,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Як забронювати відпочинок із SPA",
           p: [
-            "Орієнтовна вартість — від 14 000 грн за добу за весь котедж; постільна білизна, рушники й паркінг уже входять у вартість, а актуальні ціни на ваші дати уточнюйте під час бронювання. Залиште заявку з датами, кількістю гостей і побажаннями щодо чану чи джакузі — ми зателефонуємо, підтвердимо дати й підкажемо, як найкраще спланувати ваш SPA-відпочинок у горах.",
+            "Орієнтовна вартість — від 9 000 грн за добу за весь котедж; постільна білизна, рушники й паркінг уже входять у вартість, а актуальні ціни на ваші дати уточнюйте під час бронювання. Залиште заявку з датами, кількістю гостей і побажаннями щодо чану чи джакузі — ми зателефонуємо, підтвердимо дати й підкажемо, як найкраще спланувати ваш SPA-відпочинок у горах.",
           ],
         },
       ],
@@ -320,7 +320,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "How to book a spa break",
           p: [
-            "The indicative price is from UAH 14,000 per night for the whole cottage; bed linen, towels and parking are included, and current prices for your dates are confirmed when you book. Leave a request with your dates, the number of guests and any wishes about the hot tub or jacuzzi — we will call you back, confirm the dates and help you plan your spa break in the mountains.",
+            "The indicative price is from UAH 9,000 per night for the whole cottage; bed linen, towels and parking are included, and current prices for your dates are confirmed when you book. Leave a request with your dates, the number of guests and any wishes about the hot tub or jacuzzi — we will call you back, confirm the dates and help you plan your spa break in the mountains.",
           ],
         },
       ],
@@ -352,7 +352,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           h: "Скільки гостей і який будинок",
           p: [
             "На хуторі шість котеджів, розрахованих на 8–12 гостей. Для великої компанії підійде котедж 06 — найбільший, до 12 гостей. Котеджі 05 і 06 мають по п’ять спалень, кожна з власним санвузлом, і велику вітальню зі столом на 12 гостей — ідеально для святкової вечері, коли всі хочуть сидіти разом.",
-            "Орієнтовна вартість — від 14 000 грн за добу за весь котедж; постільна білизна, рушники й паркінг уже входять у вартість. Ціни на конкретні дати, особливо святкові, уточнюйте під час бронювання. Якщо компанія більша, ніж уміщує один будинок, запитайте про сусідні котеджі. Більше про вибір — у статті «Котедж у Карпатах для великої компанії на 10–12 осіб».",
+            "Орієнтовна вартість — від 9 000 грн за добу за весь котедж; постільна білизна, рушники й паркінг уже входять у вартість. Ціни на конкретні дати, особливо святкові, уточнюйте під час бронювання. Якщо компанія більша, ніж уміщує один будинок, запитайте про сусідні котеджі. Більше про вибір — у статті «Котедж у Карпатах для великої компанії на 10–12 осіб».",
           ],
         },
         {
@@ -428,7 +428,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           h: "How many guests and which house",
           p: [
             "The farmstead has six cottages for 8–12 guests. For a large group, cottage 06 is the largest, sleeping up to 12. Cottages 05 and 06 each have five bedrooms, every one with its own bathroom, and a large living room with a table for 12 — perfect for a birthday dinner when everyone wants to sit together.",
-            "The indicative price is from UAH 14,000 per night for the whole cottage; bed linen, towels and parking are included. Prices for specific dates, especially holidays, are confirmed when you book. If your group is bigger than one house, ask about neighbouring cottages. More on choosing in our article “A Carpathian cottage for a large group of 10–12 people”.",
+            "The indicative price is from UAH 9,000 per night for the whole cottage; bed linen, towels and parking are included. Prices for specific dates, especially holidays, are confirmed when you book. If your group is bigger than one house, ask about neighbouring cottages. More on choosing in our article “A Carpathian cottage for a large group of 10–12 people”.",
           ],
         },
         {
@@ -551,7 +551,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
         {
           h: "Удвох чи з друзями",
           p: [
-            "Важливо знати: котеджі на хуторі орендуються повністю, і вони розраховані на компанії — від 8 до 12 гостей. Для пари це означає багато простору й повну приватність: ніяких сусідів за стіною. Орієнтовна вартість — від 14 000 грн за добу за будинок; ціни й умови на святкові дати уточнюйте під час дзвінка.",
+            "Важливо знати: котеджі на хуторі орендуються повністю, і вони розраховані на компанії — від 8 до 12 гостей. Для пари це означає багато простору й повну приватність: ніяких сусідів за стіною. Орієнтовна вартість — від 9 000 грн за добу за будинок; ціни й умови на святкові дати уточнюйте під час дзвінка.",
             "Якщо хочеться розділити вихідні з близькими, поїдьте кількома парами. Кожна має свою спальню, вечеряти можна разом, а в чані й басейні вистачить місця всім. Такий формат часто виходить навіть затишнішим, ніж поїздка вдвох.",
           ],
         },
@@ -710,7 +710,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           h: "Практичні дрібниці",
           p: [
             "Заїзд у котеджі з 14:00, виїзд до 11:00. Постільна білизна, рушники й паркінг уже входять у вартість, тож везти потрібно лише особисті речі, купальники та теплий одяг. Котеджі мають автономне живлення, тож світло й тепло не залежать від графіків відключень.",
-            "Орієнтовна вартість — від 14 000 грн за добу за будинок. Ціни на березневі святкові вихідні можуть відрізнятися, тому уточнюйте їх під час бронювання. Як дістатися до Мигового з різних міст, ми розповіли в статті «Як дістатися до Мигового: з Чернівців, Києва, Львова та Івано-Франківська».",
+            "Орієнтовна вартість — від 9 000 грн за добу за будинок. Ціни на березневі святкові вихідні можуть відрізнятися, тому уточнюйте їх під час бронювання. Як дістатися до Мигового з різних міст, ми розповіли в статті «Як дістатися до Мигового: з Чернівців, Києва, Львова та Івано-Франківська».",
           ],
         },
         {
@@ -866,7 +866,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           h: "Великдень для великої родини",
           p: [
             "Великдень — свято, на яке з’їжджаються всі: батьки, діти, онуки, хрещені. Котеджі на хуторі орендуються повністю й вміщують від 8 до 12 гостей, а якщо родина більша, можна забронювати кілька будинків поруч — разом вони розраховані на 58 гостей. Детальніше про те, як обрати будинок для великої компанії, читайте в статті «Котедж у Карпатах для великої компанії на 10–12 осіб».",
-            "Постільна білизна, рушники й паркінг уже входять у вартість, а завдяки автономному живленню світло й тепло не залежать від графіків відключень. Орієнтовна вартість — від 14 000 грн за добу за будинок; ціни й умови на святкові дати уточнюйте під час бронювання.",
+            "Постільна білизна, рушники й паркінг уже входять у вартість, а завдяки автономному живленню світло й тепло не залежать від графіків відключень. Орієнтовна вартість — від 9 000 грн за добу за будинок; ціни й умови на святкові дати уточнюйте під час бронювання.",
           ],
         },
         {

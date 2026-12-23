@@ -17,11 +17,19 @@ export type CottagePhoto = {
   readonly room?: CottageRoom;
 };
 
+/** Price of one night for the whole cottage, UAH. */
+export type CottagePrice = {
+  /** Nights before `HOLIDAY_UNTIL`. */
+  readonly holiday: number;
+  readonly regular: number;
+};
+
 export type CottageSpec = {
   readonly n: number;
   readonly area: number;
   readonly guests: number;
   readonly beds: number;
+  readonly price: CottagePrice;
   readonly photo?: CottagePhoto;
   readonly gallery?: readonly CottagePhoto[];
 };
@@ -131,9 +139,10 @@ export const ROUTE_HREF = `https://www.google.com/maps/dir/?api=1&destination=${
 export const GOOGLE_PLACE_ID = "ChIJWZ1xnFKfNkcRFrbqxyx6lzg";
 export const REVIEW_HREF = `https://search.google.com/local/writereview?placeid=${GOOGLE_PLACE_ID}`;
 export const GOOGLE_RATING = { value: 4.3, count: 244 } as const;
-export const PRICE_PER_NIGHT = 14000;
+/** The holiday rate covers every night that starts before this date. */
+export const HOLIDAY_UNTIL = "2027-01-11";
+
 export const NEW_YEAR = {
-  pricePerNight: PRICE_PER_NIGHT * 2,
   minNights: 3,
   cottages: [1, 2, 3, 5, 6, 7] as readonly number[],
   cover: "/assets/hero.jpg",
@@ -144,6 +153,7 @@ export const pad = (n: number): string => String(n).padStart(2, "0");
 export const COTTAGE_SPECS: readonly CottageSpec[] = [
   {
     n: 1,
+    price: { holiday: 12000, regular: 11000 },
     area: 160,
     guests: 10,
     beds: 4,
@@ -158,6 +168,7 @@ export const COTTAGE_SPECS: readonly CottageSpec[] = [
   },
   {
     n: 2,
+    price: { holiday: 12000, regular: 11000 },
     area: 140,
     guests: 8,
     beds: 4,
@@ -171,6 +182,7 @@ export const COTTAGE_SPECS: readonly CottageSpec[] = [
   },
   {
     n: 3,
+    price: { holiday: 10000, regular: 9000 },
     area: 150,
     guests: 8,
     beds: 3,
@@ -186,6 +198,7 @@ export const COTTAGE_SPECS: readonly CottageSpec[] = [
   },
   {
     n: 5,
+    price: { holiday: 17000, regular: 16000 },
     area: 165,
     guests: 10,
     beds: 5,
@@ -200,6 +213,7 @@ export const COTTAGE_SPECS: readonly CottageSpec[] = [
   },
   {
     n: 6,
+    price: { holiday: 17000, regular: 16000 },
     area: 200,
     guests: 12,
     beds: 5,
@@ -214,6 +228,7 @@ export const COTTAGE_SPECS: readonly CottageSpec[] = [
   },
   {
     n: 7,
+    price: { holiday: 17000, regular: 16000 },
     area: 175,
     guests: 10,
     beds: 4,
@@ -227,6 +242,31 @@ export const COTTAGE_SPECS: readonly CottageSpec[] = [
     ],
   },
 ];
+
+const prices = COTTAGE_SPECS.map((c) => c.price);
+
+/** The lowest regular rate, for "from …" prices that cover every cottage. */
+export const MIN_PRICE = Math.min(...prices.map((p) => p.regular));
+
+/** The lowest holiday rate. */
+export const MIN_HOLIDAY_PRICE = Math.min(...prices.map((p) => p.holiday));
+
+export const priceOf = (n: number): CottagePrice | undefined =>
+  COTTAGE_SPECS.find((c) => c.n === n)?.price;
+
+const addDay = (iso: string, days: number): string =>
+  new Date(Date.parse(iso) + days * 86_400_000).toISOString().slice(0, 10);
+
+/** Price of a stay: each night is charged at the rate of the date it starts on. */
+export const stayPrice = (p: CottagePrice, checkin: string, nights: number): number =>
+  Array.from({ length: nights }, (_, i) => addDay(checkin, i)).reduce(
+    (sum, night) => sum + (night < HOLIDAY_UNTIL ? p.holiday : p.regular),
+    0,
+  );
+
+/** The cheapest cottage for these dates, for requests without a chosen cottage. */
+export const cheapestStay = (checkin: string, nights: number): number =>
+  Math.min(...prices.map((p) => stayPrice(p, checkin, nights)));
 
 export const cottageHref = (c: CottageSpec): string => `/cottages/${String(c.n)}`;
 

@@ -9,7 +9,8 @@ import { Lines } from "@/components/ui/Lines";
 import { Slides } from "@/components/ui/Slides";
 import { findCottage, getContent } from "@/content";
 import { roomPhotos } from "@/content/roomPhotos";
-import { COTTAGE_SPECS, cottageHref, pad, PRICE_PER_NIGHT } from "@/content/site";
+import { COTTAGE_SPECS, cottageHref, HOLIDAY_UNTIL, pad } from "@/content/site";
+import { dayMonthLabel } from "@/lib/dates";
 import { breadcrumbSchema } from "@/lib/schema";
 import { alternates } from "@/lib/seo";
 import { formatPrice, LOCALES, localePath } from "@/locales/config";
@@ -92,7 +93,11 @@ export default async function CottagePage(
   const metaOf = (c: { readonly area: number; readonly guests: number }): string =>
     `${t("common.area", { n: c.area })} · ${t("common.upToGuests", { n: c.guests })}`;
   const title = titleOf(cur.n);
-  const price = formatPrice(locale, PRICE_PER_NIGHT);
+  const price = formatPrice(locale, cur.price.holiday);
+  const priceAfter = t("common.priceAfter", {
+    date: dayMonthLabel(locale, HOLIDAY_UNTIL),
+    price: formatPrice(locale, cur.price.regular),
+  });
   const positionOf = (p: { readonly position?: string }): { position?: string } =>
     p.position === undefined ? {} : { position: p.position };
   const altOf = (n: number, p: CottagePhotoData): string =>
@@ -175,6 +180,7 @@ export default async function CottagePage(
               <span className={styles.price}>
                 {price} <span className={styles.per}>{t("common.perNight")}</span>
               </span>
+              <span className={styles.after}>{priceAfter}</span>
             </Spec>
             <BookButton className={`${ui.btnLg} ${styles.book}`} cottage={cur.n} magnet>
               {t("cottage.book", { n: pad(cur.n) })}
