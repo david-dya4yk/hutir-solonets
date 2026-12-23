@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { EMAIL, NAV, PHONE_DISPLAY, PHONE_HREF, ROUTE_HREF, SOCIALS } from "@/content/site";
+import { NAV, PHONE_DISPLAY, PHONE_HREF, ROUTE_HREF, SOCIALS } from "@/content/site";
 import { localePath } from "@/locales/config";
 import { getCurrentLocale, getI18n } from "@/locales/server";
 
@@ -49,7 +49,6 @@ export async function Footer(): Promise<ReactNode> {
           <div className={styles.col}>
             <span className={styles.colTitle}>{t("footer.feedback")}</span>
             <span className={styles.bold}>{t("common.brand")}</span>
-            <span className={styles.item}>{EMAIL}</span>
             <span className={styles.item}>{t("footer.phone", { phone: PHONE_DISPLAY })}</span>
           </div>
           <div className={styles.col}>

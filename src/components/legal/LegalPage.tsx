@@ -11,13 +11,24 @@ import type { ReactNode } from "react";
 
 import styles from "./LegalPage.module.css";
 
+type LegalPageProps = {
+  readonly locale: Locale;
+  readonly doc: LegalKey;
+  /** Replaces the default revision line; null hides it. */
+  readonly revision?: string | null;
+  /** PDF copies of the document. */
+  readonly files?: readonly { readonly href: string; readonly title: string }[];
+  /** Replaces the short item list with the document's own layout. */
+  readonly children?: ReactNode;
+};
+
 export async function LegalPage({
   locale,
   doc,
-}: {
-  readonly locale: Locale;
-  readonly doc: LegalKey;
-}): Promise<ReactNode> {
+  revision,
+  files,
+  children,
+}: LegalPageProps): Promise<ReactNode> {
   const t = await getI18n();
   const { legal } = getContent(locale);
   const cur = legal[doc];
@@ -37,19 +48,42 @@ export async function LegalPage({
       </nav>
       <div className={styles.head}>
         <h1 className={styles.title}>{cur.title}</h1>
-        <span className={styles.date}>{t("legal.revision")}</span>
-        <p className={styles.lead}>{cur.lead}</p>
-      </div>
-      <div className={styles.items}>
-        {cur.items.map(([h, t], i) => (
-          <div key={h} className={styles.item}>
-            <h2 className={styles.itemTitle}>
-              {i + 1}. {h}
-            </h2>
-            <p className={styles.itemText}>{t}</p>
-          </div>
+        {revision !== null && (
+          <span className={styles.date}>{revision ?? t("legal.revision")}</span>
+        )}
+        {cur.lead.split("\n\n").map((para) => (
+          <p key={para} className={styles.lead}>
+            {para}
+          </p>
         ))}
       </div>
+      {children ?? (
+        <div className={styles.items}>
+          {cur.items.map(([h, t], i) => (
+            <div key={h} className={styles.item}>
+              <h2 className={styles.itemTitle}>
+                {i + 1}. {h}
+              </h2>
+              <p className={styles.itemText}>{t}</p>
+            </div>
+          ))}
+        </div>
+      )}
+      {files !== undefined && files.length > 0 && (
+        <div className={styles.files}>
+          <span className={styles.filesTitle}>{t("legal.files")}</span>
+          <ul className={styles.fileList}>
+            {files.map((f) => (
+              <li key={f.href}>
+                <a href={f.href} download className={styles.file}>
+                  <span>{f.title}</span>
+                  <span className={styles.fileType}>PDF ↓</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </section>
   );
 }

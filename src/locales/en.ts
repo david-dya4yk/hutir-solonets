@@ -5,10 +5,10 @@ export default {
     title: "Hutir Solonets — cottages and SPA in the Carpathians, Myhove",
     template: "%s · Hutir Solonets",
     description:
-      "Cottages for 8–12 guests, pools, a jacuzzi and a wood-fired hot tub in the forest near Myhove, Bukovynian Carpathians.",
-    cottagesTitle: "Cottages in the Carpathians for 8–12 guests",
+      "Cottages for 8–14 guests, pools, a jacuzzi and a wood-fired hot tub in the forest near Myhove, Bukovynian Carpathians.",
+    cottagesTitle: "Cottages in the Carpathians for 8–14 guests",
     cottagesDescription:
-      "Cottages in the Carpathians for 8–12 guests in the forest in Myhove: kitchen, terrace, barbecue, pools and a hot tub on site. Prices, photos and booking.",
+      "Cottages in the Carpathians for 8–14 guests in the forest in Myhove: kitchen, terrace, barbecue, pools and a hot tub on site. Prices, photos and booking.",
     cottageTitle: "Carpathian cottage for {guests} guests — No. {n}",
     cottageDescription: "{area} m² · up to {guests} guests · bedrooms: {beds}. {desc}",
     spaTitle: "SPA, pools and hot tub in the Carpathians",
@@ -25,7 +25,6 @@ export default {
     photo: "photo · {label}",
     perNight: "/ night",
     from: "from {price}",
-    priceAfter: "from {date}: {price}",
     cottage: "Cottage {n}",
     upToGuests: "up to {n} guests",
     upTo: "up to {n}",
@@ -111,7 +110,7 @@ export default {
   cottages: {
     title1: "Cottages.",
     title2: "Choose yours.",
-    lead: "Cottages for 8–12 guests. Choose yours and send a request — we will call you back to confirm the dates.",
+    lead: "Cottages for 8–14 guests. Choose yours and send a request — we will call you back to confirm the dates.",
     more: "Learn more",
     photoAlt: "Wooden cottages by the outdoor pool, a hammock on the deck",
     shot: "cottage {n}, {shot}",
@@ -164,7 +163,6 @@ export default {
     title1: "How to",
     title2: "reach us.",
     lead: "Message us in any messenger or give us a call — we will help you choose a cottage and dates.",
-    email: "Email",
     mapTitle: "Hutir Solonets on Google Maps",
     find: "How to find us",
   },
@@ -236,7 +234,7 @@ export default {
     cookies: "Cookie Policy",
     terms: "Booking Terms",
     cookieSettings: "Cookie settings",
-    fop: "Sole proprietor Surname I. P. · Tax ID 0000000000",
+    fop: "Sole proprietor Martyniuk K. V. · Tax ID 3485602360",
     language: "Language",
   },
   cookieBar: {
@@ -248,6 +246,19 @@ export default {
   },
   legal: {
     aria: "Documents",
+    files: "Documents to download (in Ukrainian)",
+    contents: "Contents",
+    keyFacts: "Key facts",
+    official: "Official text of the rules",
+    fines: "Appendix 4. Penalties",
+    finesStay: "Violations during the stay",
+    finesViolation: "Violation",
+    finesClause: "Clause",
+    finesAmount: "Penalty, UAH",
+    finesCancel: "Cancellation and no-show",
+    finesBase: "Reason",
+    finesShare: "Share of the prepayment",
+    requisites: "Business details",
     revision: "Version of 1 October 2026",
   },
   blog: {
@@ -260,7 +271,7 @@ export default {
   newYear: {
     metaTitle: "New Year in the Carpathians — cottages in Myhove",
     metaDescription:
-      "Celebrate New Year in a forest cottage in Myhove: 8–12 guests, pools, a jacuzzi and a hot tub. Minimum stay 3 nights, from {price} per night.",
+      "Celebrate New Year in a forest cottage in Myhove: 8–14 guests, pools, a jacuzzi and a hot tub. Minimum stay 3 nights, from {price} per night.",
     eyebrow: "New Year holidays",
     title: "New Year in the Carpathians",
     lead: "Celebrate New Year in your own cottage in the forest in Myhove: a big group around one table, warm pools, a wood-fired hot tub under the stars and the quiet of the Bukovynian Carpathians all around.",

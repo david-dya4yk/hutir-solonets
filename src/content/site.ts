@@ -131,7 +131,6 @@ export type NavKey = "home" | "cottages" | "spa" | "offers" | "contacts";
 
 export const PHONE_DISPLAY = "+38 050 743 77 72";
 export const PHONE_HREF = "tel:+380507437772";
-export const EMAIL = "hello@solonets.com.ua";
 export const INSTAGRAM_URL = "https://www.instagram.com/hutir_solonets?cplk=MmVkanRqbXY2NXMy";
 export const mapEmbedSrc = (locale: Locale): string =>
   `https://www.google.com/maps?q=${encodeURIComponent('Котеджний комплекс "Хутір Солонець", Мигове')}&hl=${locale}&z=14&output=embed`;
@@ -170,7 +169,7 @@ export const COTTAGE_SPECS: readonly CottageSpec[] = [
     n: 2,
     price: { holiday: 12000, regular: 11000 },
     area: 140,
-    guests: 8,
+    guests: 10,
     beds: 4,
     photo: { src: "/assets/cottage-2-exterior.jpg", position: "center 60%", room: "exterior" },
     gallery: [
@@ -200,7 +199,7 @@ export const COTTAGE_SPECS: readonly CottageSpec[] = [
     n: 5,
     price: { holiday: 17000, regular: 16000 },
     area: 165,
-    guests: 10,
+    guests: 12,
     beds: 5,
     photo: { src: "/assets/cottage-5-exterior.jpg", position: "center 55%", room: "exterior" },
     gallery: [
@@ -230,7 +229,7 @@ export const COTTAGE_SPECS: readonly CottageSpec[] = [
     n: 7,
     price: { holiday: 17000, regular: 16000 },
     area: 175,
-    guests: 10,
+    guests: 14,
     beds: 4,
     photo: { src: "/assets/cottage-7-exterior-2.jpg", position: "center 60%", room: "exterior" },
     gallery: [

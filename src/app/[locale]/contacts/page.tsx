@@ -1,6 +1,6 @@
 import { ContactSection } from "@/components/forms/ContactSection";
 import { Lines } from "@/components/ui/Lines";
-import { EMAIL, mapEmbedSrc, PHONE_DISPLAY, PHONE_HREF, ROUTE_HREF, SOCIALS } from "@/content/site";
+import { mapEmbedSrc, PHONE_DISPLAY, PHONE_HREF, ROUTE_HREF, SOCIALS } from "@/content/site";
 import { alternates } from "@/lib/seo";
 import { getI18n, initLocale } from "@/locales/server";
 
@@ -43,10 +43,6 @@ export default async function ContactsPage(
             <a href={PHONE_HREF} className={`${ui.row} ${styles.link}`}>
               <span>{t("common.phone")}</span>
               <span className={ui.strong}>{PHONE_DISPLAY}</span>
-            </a>
-            <a href={`mailto:${EMAIL}`} className={`${ui.row} ${styles.link}`}>
-              <span>{t("contacts.email")}</span>
-              <span className={ui.strong}>{EMAIL}</span>
             </a>
             {SOCIALS.map((s) => (
               <a
