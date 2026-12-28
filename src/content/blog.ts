@@ -19,6 +19,443 @@ export type BlogPost = {
 
 export const BLOG_POSTS: readonly BlogPost[] = [
   {
+    slug: "carpathians-with-friends-cottage",
+    date: "2026-12-28",
+    cover: "/assets/cottage-5-dining-3.jpg",
+    uk: {
+      title: "Відпочинок у Карпатах компанією друзів: як усе організувати",
+      excerpt:
+        "Відпочинок у Карпатах компанією друзів: як обрати котедж, поділити витрати, спланувати їжу, розваги й вечори в SPA, щоб поїздка вдалася всім.",
+      body: [
+        {
+          p: [
+            "Відпочинок у Карпатах компанією друзів — це коли всі нарешті збираються разом: без робочих чатів, з довгими вечорами за одним столом і ранковою кавою на терасі. Але що більша компанія, то більше дрібниць, які варто домовити заздалегідь: хто де спить, хто що купує, як ділити гроші і що робити, коли половина хоче на схил, а половина — в басейн. Розповідаємо, як організувати поїздку в котедж у Мигове так, щоб організатор теж відпочив.",
+          ],
+        },
+        {
+          h: "Скільки вас і який котедж обрати",
+          p: [
+            "Почніть із точного списку гостей — не «десь десятеро», а поіменно. Від цього залежить, який будинок підійде. На «Хуторі Солонець» котеджі розраховані на 8–14 гостей: котедж 03 — до 8 осіб, котеджі 01 і 02 — до 10, котеджі 05 і 06 — до 12 із п’ятьма спальнями, а котедж 07 — до 14 гостей.",
+            "Якщо в компанії кілька пар, рахуйте спальні, а не лише спальні місця: людям, які приїхали відпочити, важливо мати окрему кімнату. Якщо вас більше, ніж уміщає один будинок, можна взяти два котеджі поруч — на одній території їх кілька, тож удень ви разом, а ввечері кожен іде до себе. Детальніше про великі групи — у статті «Котедж у Карпатах для великої компанії на 10–12 осіб».",
+          ],
+        },
+        {
+          h: "Дати й бронювання",
+          p: [
+            "Найпопулярніші дати — новорічні свята, травневі та літні вихідні — розбирають першими, тож для великої компанії бронюйте за кілька тижнів, а на Новий рік — ще раніше. Якщо можете зібратися в будні, буде тихіше на схилах і стежках, а котедж простіше знайти навіть за тиждень.",
+            "Оптимальна тривалість — дві-три ночі: перший вечір іде на заселення й знайомство з місцем, другий день — на повноцінний відпочинок, а третій — на неспішний сніданок і дорогу. Заїзд у котедж — з 14:00, виїзд — до 11:00. Заявку можна залишити на сайті без онлайн-оплати: ми перевіримо вільні дати й зателефонуємо, щоб усе підтвердити.",
+          ],
+        },
+        {
+          h: "Як поділити витрати без суперечок",
+          p: [
+            "Котедж орендується повністю, тож вартість будинку зручно ділити порівну на всіх дорослих. За даними сайту, звичайна ціна ночі — від 9 000 грн за котедж 03, 11 000 грн за котеджі 01 і 02 та 16 000 грн за котеджі 05, 06 і 07; на святкові дати діють вищі тарифи, тож актуальну ціну на свої дати уточнюйте під час бронювання. Постільна білизна, рушники й паркінг уже входять у вартість.",
+            "Окремо домовтеся про спільний «котел»: продукти, напої, дрова для мангалу, бензин. Найпростіше — один застосунок для спільних витрат або таблиця, куди кожен вносить чеки, а розрахунок — в останній вечір. Розваги на кшталт скіпасу чи прокату кожен оплачує сам, бо не всі катаються однаково.",
+          ],
+        },
+        {
+          h: "Їжа: хто готує і що закупити",
+          p: [
+            "У кожному котеджі повністю обладнана кухня і великий обідній стіл на всю компанію, а біля будинку — тераса з мангалом. Тому найкраще працює простий графік: кожна пара чи двійка друзів відповідає за одну вечерю, а сніданки — спільні й прості.",
+            "Складіть список закупів заздалегідь і розподіліть, хто що везе: м’ясо й овочі для мангалу, крупи, сир, хліб, каву, воду. Великі закупи зручніше зробити дорогою в місті, а місцеві смаколики — бринзу, банош, гриби — варто скуштувати на місці; що саме шукати, ми розповіли в статті «Буковинська кухня: що скуштувати в Карпатах». Для святкових дат є окремий план — «Новорічне меню для компанії в котеджі: план на 10–14 людей».",
+          ],
+        },
+        {
+          h: "Чим зайнятися разом удень",
+          p: [
+            "Узимку центр активностей — курорт Мигове. Ціни сезону 2026/27 в різних джерелах відрізняються, тож орієнтовно: за даними molbuk із посиланням на курорт, година катання — 300 грн у будні й 400 грн у вихідні, денний скіпас — 900 і 1100 грн, ковзанка — близько 300 грн на годину разом із ковзанами. Для тих, хто не катається, є тюбінг і прогулянки лісом.",
+            "У теплий сезон, за даними karpaty.rocks, у Мигове працюють мотузковий парк, скеледром, квадроцикли, ролердром і кінний клуб. Цілий рік можна пройти коротку стежку на Стіжок, з’їздити до зубрів у Берегомет чи до водоспадів — ідеї зібрано в статтях «Маршрути біля Мигового: короткі походи, нацпарк і водоспади» та «Водоспади Буковини за один день: Сіручок, Сич і Гуки».",
+            "Порада організатору: не плануйте все щогодини. Один спільний «великий» вихід на день і вільний час для решти — так ніхто не втомиться від програми.",
+          ],
+        },
+        {
+          h: "Вечори: SPA, музика і тиша",
+          p: [
+            "Вечір компанії найчастіше закінчується у воді. На хуторі два криті басейни працюють щодня з 08:00 до 22:00, є відкритий басейн, джакузі, сауна і чан на дровах. Про чан домовляйтеся заздалегідь — так його встигнуть розтопити саме до вашого часу. А котеджі мають автономне живлення, тож світло, тепло й музика не залежать від графіків відключень.",
+            "На хуторі діє тиха година з 23:00 до 08:00. Це не означає, що вечір має закінчитися о 23:00: просто після цієї години гучну музику варто вимкнути, а розмови перенести всередину будинку, щоб не заважати сусідам в інших котеджах.",
+            "Якщо приїжджаєте на свято, пам’ятайте про обмеження воєнного стану, який, за указом від 26 жовтня 2026 року, продовжено до 29 січня 2027 року. Феєрверки, салюти й петарди класів F2–F4 заборонені, а бенгальські вогні та хлопавки класу F1 — дозволені. Комендантська година на Буковині, за даними vikna.tv, діє з 01:00 до 04:00 і в новорічну ніч не скасовується — уточнюйте актуальний графік перед поїздкою.",
+          ],
+        },
+        {
+          h: "Дорога: одна колона і зручний час",
+          p: [
+            "Мигове розташоване приблизно за 60 км від Чернівців. Якщо їдете кількома авто, домовтеся про точку збору й одну зупинку на закупи, а виїжджайте так, щоб прибути завидна: гірська дорога взимку вимагає уваги. Паркінг біля котеджу безкоштовний. Маршрути з різних міст — у статті «Як дістатися до Мигового: з Чернівців, Києва, Львова та Івано-Франківська», а що покласти в багажник — у «Що взяти в Карпати взимку: чекліст для сім’ї».",
+          ],
+        },
+        {
+          h: "Короткий чекліст організатора",
+          p: [
+            "Список гостей і кімнат; дати й заявка на котедж; таблиця спільних витрат; графік вечерь і список закупів; один спільний план на кожен день; домовленість про чан; час виїзду й точка збору. Цього достатньо, щоб усе пройшло спокійно.",
+            "Залиште заявку з датами й кількістю гостей — ми підберемо котедж для вашої компанії, перевіримо вільні дати й зателефонуємо, щоб підтвердити бронювання.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "A Carpathian holiday with friends: how to organise it",
+      excerpt:
+        "A Carpathian holiday with friends: how to choose a cottage, split the costs, plan meals, activities and spa evenings so the trip works for everyone.",
+      body: [
+        {
+          p: [
+            "A Carpathian holiday with friends is when everyone finally gets together: no work chats, long evenings around one table and morning coffee on the terrace. But the bigger the group, the more small things need agreeing in advance: who sleeps where, who buys what, how to split the money and what to do when half the group wants the slopes and the other half the pool. Here is how to organise a cottage trip to Myhove so that the organiser gets a holiday too.",
+          ],
+        },
+        {
+          h: "How many of you, and which cottage",
+          p: [
+            "Start with an exact guest list — not “about ten”, but names. That decides which house will suit you. At Hutir Solonets the cottages sleep 8–14 guests: cottage 03 takes up to 8 people, cottages 01 and 02 up to 10, cottages 05 and 06 up to 12 with five bedrooms, and cottage 07 up to 14 guests.",
+            "If the group includes several couples, count bedrooms, not just beds: people who came to rest value a room of their own. If there are more of you than one house holds, you can take two neighbouring cottages — there are several on the same grounds, so you spend the day together and each go home in the evening. More on large groups in “A Carpathian cottage for a large group of 10–12 people”.",
+          ],
+        },
+        {
+          h: "Dates and booking",
+          p: [
+            "The most popular dates — the New Year holidays, May and summer weekends — go first, so for a big group book a few weeks ahead, and even earlier for New Year. If you can get together on weekdays, the slopes and trails are quieter and a cottage is easier to find even a week before.",
+            "Two or three nights is ideal: the first evening goes on settling in and getting to know the place, the second day on a proper rest and the third on a slow breakfast and the drive home. Check-in is from 14:00 and check-out by 11:00. You can leave a request on the website with no online payment: we will check the free dates and call you to confirm everything.",
+          ],
+        },
+        {
+          h: "Splitting the costs without arguments",
+          p: [
+            "The whole cottage is rented, so the price of the house is easy to split equally between all the adults. According to the website, the regular nightly rate starts at 9,000 UAH for cottage 03, 11,000 UAH for cottages 01 and 02 and 16,000 UAH for cottages 05, 06 and 07; holiday dates have higher rates, so check the current price for your dates when you book. Bed linen, towels and parking are included in the price.",
+            "Agree separately on a shared kitty: groceries, drinks, wood for the barbecue, fuel. The simplest way is a shared-expenses app or a spreadsheet where everyone adds their receipts, settled on the last evening. Activities such as ski passes or rentals are best paid individually, since not everyone skis the same amount.",
+          ],
+        },
+        {
+          h: "Food: who cooks and what to buy",
+          p: [
+            "Every cottage has a fully equipped kitchen and a large dining table for the whole group, and outside there is a terrace with a barbecue. So a simple rota works best: each couple or pair of friends is in charge of one dinner, while breakfasts are shared and simple.",
+            "Make a shopping list in advance and agree who brings what: meat and vegetables for the barbecue, grains, cheese, bread, coffee, water. Big shopping is easier in town on the way, while local treats — brynza cheese, banosh, mushrooms — are worth trying on the spot; what to look for is in “Bukovynian cuisine: what to try in the Carpathians”. For the festive season there is a separate plan: “A New Year menu for a group in a cottage: a plan for 10–14”.",
+          ],
+        },
+        {
+          h: "What to do together by day",
+          p: [
+            "In winter the centre of activity is Myhove ski resort. Prices for 2026/27 differ between sources, so these are indicative: according to molbuk, citing the resort, an hour of skiing costs 300 UAH on weekdays and 400 UAH at weekends, a day pass 900 and 1,100 UAH, and the ice rink about 300 UAH an hour including skates. Those who do not ski can go tubing or walk in the forest.",
+            "In the warm season, according to karpaty.rocks, Myhove has a rope park, a climbing wall, quad bikes, a roller rink and a riding club. All year round you can walk the short trail up Stizhok or drive out to the bison in Berehomet or to the waterfalls — ideas are collected in “Trails near Myhove: short hikes, a national park and waterfalls” and “Bukovyna waterfalls in one day: Siruchok, Sych and the Huks”.",
+            "A tip for the organiser: do not schedule every hour. One shared “big” outing a day and free time for the rest means nobody gets tired of the programme.",
+          ],
+        },
+        {
+          h: "Evenings: spa, music and quiet",
+          p: [
+            "A group evening usually ends in the water. Hutir Solonets has two indoor pools open daily from 08:00 to 22:00, an outdoor pool, a jacuzzi, a sauna and a wood-fired hot tub. Arrange the hot tub in advance so it is heated just in time for you. The cottages have their own power supply, so light, heat and music do not depend on outage schedules.",
+            "Quiet hours at the farmstead run from 23:00 to 08:00. That does not mean the evening has to end at 23:00: after that time just turn the loud music off and move the conversation indoors so as not to disturb neighbours in the other cottages.",
+            "If you are coming for a holiday, remember the martial law restrictions; by a decree of 26 October 2026, martial law has been extended to 29 January 2027. Fireworks, salutes and firecrackers of classes F2–F4 are banned, while sparklers and party poppers of class F1 are allowed. The curfew in Bukovyna, according to vikna.tv, runs from 01:00 to 04:00 and is not lifted on New Year’s Eve — check the current schedule before you go.",
+          ],
+        },
+        {
+          h: "The drive: one convoy, sensible timing",
+          p: [
+            "Myhove is about 60 km from Chernivtsi. If you are travelling in several cars, agree on a meeting point and a single stop for shopping, and set off so you arrive in daylight: a mountain road in winter needs attention. Parking by the cottage is free. Routes from different cities are in “How to get to Myhove from Chernivtsi, Kyiv, Lviv and Ivano-Frankivsk”, and what to pack is in “What to pack for the Carpathians in winter: a family checklist”.",
+          ],
+        },
+        {
+          h: "A short checklist for the organiser",
+          p: [
+            "Guest list and rooms; dates and a cottage request; a shared-expenses sheet; a dinner rota and shopping list; one shared plan per day; the hot tub booked; departure time and meeting point. That is enough for everything to go smoothly.",
+            "Leave a request with your dates and number of guests — we will find a cottage for your group, check availability and call you to confirm the booking.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "bukovyna-souvenirs",
+    date: "2026-12-28",
+    cover: "/assets/cottage-6-living.jpg",
+    uk: {
+      title: "Що привезти з Буковини: сувеніри, ремесла й смаколики",
+      excerpt:
+        "Що привезти з Буковини: ліжники, різьблене дерево, чорнодимлена кераміка, вишивка, бринза й мед. Де купити в Чернівцях і як обрати справжнє.",
+      body: [
+        {
+          p: [
+            "Що привезти з Буковини, щоб це не був черговий магніт? Найкращі сувеніри з Карпат — речі, якими користуються: теплий вовняний ліжник, різьблена дерев’яна скринька, глечик, сир чи мед, що пахне горами. Зібрали, на що звернути увагу, де шукати місцеві вироби поблизу Мигового і в Чернівцях і як довезти смаколики додому в доброму стані.",
+          ],
+        },
+        {
+          h: "Ліжник — тепло на роки",
+          p: [
+            "Ліжник — це вовняна ковдра, яку тчуть на верстаті, а потім валяють у воді. Як пише Ukrinform, процес має понад двадцять етапів: стрижка, запарювання, сушіння, чесання, прядіння, фарбування й ткацтво. Готовий виріб опускають у «валило» — дерев’яну діжу, куди з силою б’є гірська вода. За даними Ukrainer, ліжник проводить там від трьох до восьми годин і стає щільнішим та пухнастішим.",
+            "Найвідоміший осередок ліжникарства — гуцульське село Яворів на Прикарпатті, де, за словами місцевих майстрів у 2020 році, цим ремеслом регулярно займаються близько двохсот людей. Ліжники трапляються й у буковинських сувенірних крамницях. Справжній виріб важкий, пружний на дотик і трохи «кусючий» — так і має бути з натуральною вовною. Барви бувають і анілінові, і природні — з кори дуба, цибулі чи горобини.",
+          ],
+        },
+        {
+          h: "Різьблене дерево і вижницька школа",
+          p: [
+            "Вижниця, приблизно за 26 км від Мигового, — один із центрів художніх ремесел Буковини. Тут працює Вижницький фаховий коледж мистецтв та дизайну імені Василя Шкрібляка, де, за даними osvita.ua, навчають художньої обробки дерева й металу, ковальства, ткацтва та вишивки.",
+            "З дерева варто шукати різьблені скриньки, тарелі, хрестики, ложки й дерев’яні іграшки. Добрий виріб видно з деталей: орнамент вирізаний чітко, без задирок, а дерево покрите воском чи олією, а не товстим шаром лаку. Сопілка чи дерев’яна іграшка — чудовий подарунок дітям.",
+          ],
+        },
+        {
+          h: "Чорнодимлена кераміка з Кобольчина",
+          p: [
+            "На півночі Чернівецької області, у селі Кобольчин Сокирянської громади, зберігся рідкісний промисел — чорнодимлена кераміка. За даними Ukrinform, чорного кольору досягають без фарб: коли посуд розпечений до червоного, майстри закривають димар печі, і дим робить глину темною. Посуд випалюють при температурі до 1000 °C, а в селі діє музей гончарства з понад тисячею експонатів.",
+            "Кобольчин далеко від Мигового, тож їхати туди спеціально з карпатського відпочинку незручно. Але глечики й горнятка в такій техніці часом трапляються в крамницях і на ярмарках — питайте, хто майстер і звідки виріб.",
+          ],
+        },
+        {
+          h: "Вишивка, бісер і мотанки",
+          p: [
+            "Буковинська вишивка — ще один упізнаваний сувенір: вишиванки, рушники, серветки. Поруч із нею — вироби з бісеру: ґердани, браслети, прикраси для волосся, а також ляльки-мотанки. Купуючи вишиванку, перевірте виворіт: у ручній роботі він акуратний, нитки закріплені без вузлів, а візерунок трохи «живий», не ідеально машинний.",
+          ],
+        },
+        {
+          h: "Смаколики: бринза, мед і трав’яні чаї",
+          p: [
+            "Найпопулярніший їстівний сувенір із Карпат — сир. Бринза, будз, вурда — про кожен ми розповіли в статті «Буковинська кухня: що скуштувати в Карпатах». Бринзу краще купувати в останній день поїздки й везти в сумці-холодильнику: солона бринза переносить дорогу добре, але в теплі довго не стоїть.",
+            "Карпатський мед, трав’яні чаї з гірських трав, сушені гриби, варення з ягід — усе це легко довезти навіть у ручній поклажі, якщо спакувати в щільні банки чи пакети. Сушені білі гриби — подарунок, який оцінить кожен, хто готує.",
+          ],
+        },
+        {
+          h: "Де купувати поблизу і в Чернівцях",
+          p: [
+            "Поблизу Мигового місцеві продукти найпростіше знайти на агропродовольчих ринках у Вижниці й Путилі: тут торгують сиром, медом і городиною. У Чернівцях великий вибір продуктів — на Калинівському ринку.",
+            "Для сувенірів у Чернівцях, за даними міського туристичного порталу travel.chernivtsi.ua, працює крамниця «Буковинський» на вулиці Гоголя, 13, поруч із пішохідною вулицею Ольги Кобилянської. Власники співпрацюють із місцевими виробниками: тут є кераміка, вироби з бісеру, прикраси, мотанки, листівки, свічки, а також місцеві смаколики, чай, мед і солодощі. Зручно заїхати дорогою додому, якщо ви, як і більшість гостей, їдете через Чернівці.",
+          ],
+        },
+        {
+          h: "Невеликі подарунки для колег і друзів",
+          p: [
+            "Не кожному потрібен ліжник, а привезти щось хочеться всім. Для невеликих подарунків добре підходять вовняні шкарпетки й рукавиці, дерев’яні ложки чи підставки, свічки, листівки з видами Чернівців, баночка меду або пакетик трав’яного чаю. Такі речі легкі, не б’ються в дорозі й однаково приємні і колегам, і рідним.",
+            "Зручна ідея для компанії — домовитися про один спільний подарунок кожній родині: наприклад, мед і чай в одному пакеті з листівкою, яку підписали всі, хто був у поїздці. А дітям найбільше подобаються дерев’яні іграшки, сопілки й ляльки-мотанки, які можна зробити власноруч на майстер-класі, якщо такий трапиться дорогою.",
+          ],
+        },
+        {
+          h: "Як обрати справжнє і не переплатити",
+          p: [
+            "Питайте, хто зробив виріб: майстри й продавці, які працюють із ними, охоче розповідають історію речі. Ціни на ручну роботу орієнтовно вищі, ніж на фабричні вироби, і це нормально: ліжник чи різьблена скринька — це дні роботи. Будьте обережні з дуже дешевими «гуцульськими» речами без жодної інформації про походження.",
+            "І пам’ятайте: найцінніший сувенір — фото й спогади. Про те, звідки походить назва нашого урочища, читайте в статті «Урочище Солонець у Мигове: історія місця і солоного джерела», а маршрут для поїздки на ринки й водоспади підкаже «Мигове на один день із Чернівців: що встигнути».",
+          ],
+        },
+        {
+          h: "Відпочинок, після якого є що привезти",
+          p: [
+            "Найкраще поєднати пошуки сувенірів із неспішним відпочинком: зранку — поїздка до Вижниці чи прогулянка лісом, а ввечері — криті басейни, джакузі та чан на дровах на «Хуторі Солонець». Котеджі на 8–14 гостей мають обладнану кухню, тож куплені на ринку бринзу й гриби можна одразу приготувати на всю компанію.",
+            "Залиште заявку з датами й кількістю гостей — ми перевіримо вільні котеджі й зателефонуємо, щоб підтвердити бронювання.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "What to bring back from Bukovyna: souvenirs, crafts and treats",
+      excerpt:
+        "What to bring back from Bukovyna: lizhnyk blankets, carved wood, black pottery, embroidery, brynza and honey — and where to buy the real thing.",
+      body: [
+        {
+          p: [
+            "What to bring back from Bukovyna that is not just another fridge magnet? The best souvenirs from the Carpathians are things you actually use: a warm woollen lizhnyk blanket, a carved wooden box, a clay jug, cheese or honey that smells of the mountains. Here is what to look out for, where to find local goods near Myhove and in Chernivtsi, and how to get the treats home in good shape.",
+          ],
+        },
+        {
+          h: "The lizhnyk: warmth for years",
+          p: [
+            "A lizhnyk is a woollen blanket woven on a loom and then fulled in water. According to Ukrinform, the process has more than twenty stages: shearing, steaming, drying, combing, spinning, dyeing and weaving. The finished blanket goes into a “valylo” — a wooden tub into which mountain water pours with force. According to Ukrainer, a lizhnyk spends three to eight hours there and comes out thicker and fluffier.",
+            "The best-known centre of lizhnyk weaving is the Hutsul village of Yavoriv in the Prykarpattia region, where, according to local masters in 2020, about two hundred people practise the craft regularly. Lizhnyks also turn up in Bukovynian souvenir shops. A genuine one is heavy, springy to the touch and slightly scratchy — just as natural wool should be. The colours may be aniline or natural, from oak bark, onion skins or rowan.",
+          ],
+        },
+        {
+          h: "Carved wood and the Vyzhnytsia school",
+          p: [
+            "Vyzhnytsia, about 26 km from Myhove, is one of the centres of Bukovynian crafts. It is home to the Vasyl Shkribliak Vyzhnytsia College of Arts and Design, which, according to osvita.ua, teaches artistic woodwork and metalwork, blacksmithing, weaving and embroidery.",
+            "In wood, look for carved boxes, plates, crosses, spoons and wooden toys. A good piece shows in the details: the ornament is cut cleanly without splinters, and the wood is finished with wax or oil rather than a thick layer of varnish. A sopilka flute or a wooden toy makes a great present for children.",
+          ],
+        },
+        {
+          h: "Black-smoked pottery from Kobolchyn",
+          p: [
+            "In the north of Chernivtsi oblast, in the village of Kobolchyn in the Sokyriany community, a rare craft survives: black-smoked pottery. According to Ukrinform, the black colour comes without any paint: when the ware is red-hot, the potters close the kiln chimney and the smoke darkens the clay. The pieces are fired at up to 1,000 °C, and the village has a pottery museum with more than a thousand exhibits.",
+            "Kobolchyn is far from Myhove, so a special trip there from a mountain holiday is not practical. But jugs and mugs in this technique sometimes appear in shops and at fairs — ask who made a piece and where it comes from.",
+          ],
+        },
+        {
+          h: "Embroidery, beadwork and motanka dolls",
+          p: [
+            "Bukovynian embroidery is another recognisable souvenir: vyshyvanka shirts, ritual towels, napkins. Alongside it you will find beadwork — gerdan necklaces, bracelets, hair ornaments — as well as motanka rag dolls. When buying a vyshyvanka, check the reverse side: in handwork it is neat, the threads are secured without knots, and the pattern looks slightly “alive” rather than machine-perfect.",
+          ],
+        },
+        {
+          h: "Treats: brynza, honey and herbal teas",
+          p: [
+            "The most popular edible souvenir from the Carpathians is cheese. Brynza, budz, vurda — we describe each in “Bukovynian cuisine: what to try in the Carpathians”. Buy brynza on the last day of your trip and carry it in a cool bag: salty brynza travels well, but it does not keep long in the warm.",
+            "Carpathian honey, mountain herb teas, dried mushrooms and berry jam are easy to take home even in hand luggage if packed in sturdy jars or bags. Dried porcini make a present that anyone who cooks will appreciate.",
+          ],
+        },
+        {
+          h: "Where to buy nearby and in Chernivtsi",
+          p: [
+            "Near Myhove, the easiest place to find local produce is the farmers’ markets in Vyzhnytsia and Putyla, where cheese, honey and vegetables are sold. In Chernivtsi there is a wide choice of produce at Kalynivskyi Market.",
+            "For souvenirs in Chernivtsi, the city tourism portal travel.chernivtsi.ua recommends the Bukovynskyi shop at 13 Gogol Street, next to the pedestrian Olha Kobylianska Street. Its owners work with local producers: you will find ceramics, beadwork, jewellery, motanka dolls, postcards and candles, as well as local delicacies, tea, honey and sweets. It is an easy stop on the way home if, like most guests, you travel via Chernivtsi.",
+          ],
+        },
+        {
+          h: "Small gifts for colleagues and friends",
+          p: [
+            "Not everyone needs a lizhnyk, but everyone would like something. Woollen socks and mittens, wooden spoons or coasters, candles, postcards of Chernivtsi, a jar of honey or a pouch of herbal tea all make good small gifts. They are light, do not break on the road and please colleagues and family alike.",
+            "A handy idea for a group is to agree on one shared present per family: honey and tea in one bag with a postcard signed by everyone on the trip. Children love wooden toys, sopilka flutes and motanka dolls most of all — especially ones they make themselves at a workshop, if you come across one on the way.",
+          ],
+        },
+        {
+          h: "How to spot the real thing and not overpay",
+          p: [
+            "Ask who made the piece: craftspeople and the sellers who work with them are happy to tell its story. Handmade goods are generally pricier than factory ones, and that is fair: a lizhnyk or a carved box represents days of work. Be wary of very cheap “Hutsul” items with no information at all about where they come from.",
+            "And remember: the most precious souvenir is photos and memories. For the story behind the name of our tract, read “The Solonets tract in Myhove: the story of a salty spring”, and for a route that takes in markets and waterfalls, see “A day trip to Myhove from Chernivtsi: what to fit in”.",
+          ],
+        },
+        {
+          h: "A holiday with something to bring home",
+          p: [
+            "Souvenir hunting works best combined with an unhurried break: a morning trip to Vyzhnytsia or a walk in the forest, and in the evening the indoor pools, jacuzzi and wood-fired hot tub at Hutir Solonets. The cottages sleep 8–14 guests and have an equipped kitchen, so the brynza and mushrooms you bought at the market can go straight into dinner for the whole group.",
+            "Leave a request with your dates and number of guests — we will check which cottages are free and call you to confirm the booking.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "winter-photo-walk-myhove",
+    date: "2026-12-28",
+    cover: "/assets/cottage-2-exterior.jpg",
+    uk: {
+      title: "Зимова фотопрогулянка біля Мигового: де знімати сніжні Карпати",
+      excerpt:
+        "Зимова фотопрогулянка біля Мигового: найкращі стежки для фото, коли світло найгарніше, як знімати сніг і берегти камеру й телефон на морозі.",
+      body: [
+        {
+          p: [
+            "Зимова фотопрогулянка біля Мигового — гарний привід вийти з теплого котеджу ще до сніданку. Засніжені смереки, дим із комина, гори в м’якому рожевому світлі — сніжні Карпати фотогенічні навіть на телефон. Розповідаємо, куди піти з камерою, коли світло найкраще, як правильно знімати сніг і що зробити, щоб техніка не підвела на морозі.",
+          ],
+        },
+        {
+          h: "Коли світло найгарніше",
+          p: [
+            "Узимку не треба вставати о четвертій ранку, щоб зловити схід сонця. За даними sunrisesunset.io для Чернівців, наприкінці грудня сонце сходить близько 08:02, а заходить близько 16:32; громадянські сутінки закінчуються приблизно о 17:08. У середині січня схід — близько 07:58, захід — близько 16:53, а в середині лютого — 07:20 і 17:41. У Мигове час майже такий самий, лише з поправкою на гори: сонце з’являється з-за схилів трохи пізніше і ховається трохи раніше.",
+            "Найкращі кадри — у першу годину після сходу й останню перед заходом, коли тіні довгі, а сніг набуває теплих відтінків. «Синя година» після заходу сонця — час для фото засвічених вікон котеджів і вогнів на схилі. А похмурий день теж не втрачений: туман у долинах і сніг на гілках у розсіяному світлі дають тихі, графічні кадри.",
+          ],
+        },
+        {
+          h: "Стежка «Стіжок»: панорама над селом",
+          p: [
+            "Найкоротший шлях до краєвидів — пізнавальна стежка «Стіжок» Вижницького національного парку. За даними karpaty.rocks, вона має довжину 3,5 км, набір висоти — 329 м, перепад — від 466 до 793 м, а пройти її можна приблизно за півтори години; маркування — чорне. Зверху відкривається вид на Мигове й довколишні хребти.",
+            "Узимку закладайте вдвічі більше часу: у снігу йти повільніше, а зупинки для фото забирають свої хвилини. Виходьте так, щоб повернутися засвітла.",
+          ],
+        },
+        {
+          h: "«До вартових Недеї»: камені на Малому Стіжку",
+          p: [
+            "Стежка «До вартових Недеї» довша — 5,5 км із набором 404 м, перепад висот від 600 до 857 м, орієнтовно 2,5 години ходу, жовте маркування. Вона веде на Малий Стіжок (782 м) до створеного у 2024 році музею просто неба: піщаникові мегаліти з сонячними знаками й петрогліфами під снігом виглядають особливо виразно, а з висоти відкриваються краєвиди. Це гарний маршрут на пів дня для тих, хто вже трохи ходив у гори.",
+          ],
+        },
+        {
+          h: "«Слідами графа Василька» і дерев’яна церква",
+          p: [
+            "Для неспішної прогулянки з дітьми чи старшими підійде стежка «Слідами графа Василька»: за даними karpaty.rocks, 3,3 км, набір лише 112 м і близько години ходу, маркування зелене. Засніжений ліс, сліди звірів на снігу, сонячні промені крізь смереки — сюжетів вистачить.",
+            "У самому селі, приблизно за 3 км від центру, стоїть дерев’яна церква Святого Іоанна Сучавського — гарний кадр у будь-яку погоду, особливо коли дах укритий снігом. Під час фотографування поводьтеся тактовно, особливо якщо йде служба.",
+          ],
+        },
+        {
+          h: "Схил увечері і вогні курорту",
+          p: [
+            "Курорт Мигове розташований біля підніжжя гір Мала Кічера і Стіжок, а схили мають освітлення для вечірнього катання. Вогні траси й силуети лижників на тлі темного лісу — красивий кадр, який варто зняти зі штатива чи спершись камерою на поручень. Графік вечірнього катання в різних джерелах відрізняється, тож уточнюйте його на місці.",
+            "Ще кілька ідей поруч: замерзлі водоспади (про них — у статті «Водоспади Буковини за один день: Сіручок, Сич і Гуки») і зубри в Берегометі — «Вижницький нацпарк і зубри в Берегометі: що побачити».",
+          ],
+        },
+        {
+          h: "Як знімати сніг, щоб він був білим",
+          p: [
+            "Автоматика камери «не знає», що перед нею сніг, і робить його сірим. Порада співзасновника 500px, опублікована Lifehacker, — підняти експокорекцію на +0,3…+0,7 EV. На телефоні те саме: торкніться екрана й злегка потягніть повзунок яскравості вгору.",
+            "Щоб пластівці під час снігопаду виглядали великими, тією ж порадою радять довгий об’єктив від 70 мм, діафрагму f/4,5–6,3 і витримку не довшу за 1/400 с. А для портретів друзів на снігу ставайте так, щоб сонце світило збоку: так з’явиться об’єм і не буде мружених очей.",
+          ],
+        },
+        {
+          h: "Камера й телефон на морозі",
+          p: [
+            "Холод «з’їдає» заряд: за тим самим джерелом, на морозі акумулятора вистачає на 50–70 % менше кадрів. Беріть запасні батареї й тримайте їх і телефон у внутрішній кишені, ближче до тіла, а павербанк — у рюкзаку.",
+            "Найбільша небезпека — конденсат. Перед тим як зайти в тепле приміщення, закрийте об’єктив кришкою і покладіть камеру в сумку чи щільний пакет, а дістаньте, коли вона нагріється до кімнатної температури. Якщо камера намокла від снігу, не тріть її, а загорніть у суху тканину й дайте висохнути. Для зйомки візьміть рукавиці з тонкими кінчиками пальців, щоб натискати кнопки й екран.",
+          ],
+        },
+        {
+          h: "Безпека і повернення в тепло",
+          p: [
+            "Виходьте вдень, вдягайтеся шарами, беріть термос і заряджений телефон, а близьким кажіть, куди йдете. Великі вершини на кшталт Магури й Лунгула взимку краще лишити досвідченим групам — про це в статті «Вершини біля Мигового: похід на Магуру і Лунгул». Що взяти з собою, підкаже «Що взяти в Карпати взимку: чекліст для сім’ї».",
+            "А після прогулянки — тепло: на «Хуторі Солонець» два криті басейни працюють щодня з 08:00 до 22:00, а ще є джакузі, сауна і чан на дровах просто неба. Чан у снігу з парою над водою — теж прекрасний кадр. Діліться фото з відпочинку й відзначайте @hutir_solonets в Instagram.",
+            "Залиште заявку з датами й кількістю гостей — ми перевіримо вільні котеджі й зателефонуємо, щоб підтвердити бронювання.",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "A winter photo walk near Myhove: shooting the snowy Carpathians",
+      excerpt:
+        "A winter photo walk near Myhove: the best trails for photos, when the light is best, how to shoot snow and protect your camera and phone in the frost.",
+      body: [
+        {
+          p: [
+            "A winter photo walk near Myhove is a good reason to leave your warm cottage before breakfast. Snow-covered spruces, smoke from a chimney, mountains in soft pink light — the snowy Carpathians are photogenic even on a phone. Here is where to go with a camera, when the light is best, how to shoot snow properly and how to keep your gear working in the frost.",
+          ],
+        },
+        {
+          h: "When the light is best",
+          p: [
+            "In winter you do not need to get up at four in the morning to catch the sunrise. According to sunrisesunset.io for Chernivtsi, in late December the sun rises at about 08:02 and sets at about 16:32, with civil twilight ending around 17:08. In mid-January sunrise is about 07:58 and sunset about 16:53, and in mid-February 07:20 and 17:41. Myhove keeps almost the same times, just adjusted for the mountains: the sun appears from behind the slopes a little later and disappears a little earlier.",
+            "The best shots come in the first hour after sunrise and the last hour before sunset, when shadows are long and the snow takes on warm tones. The “blue hour” after sunset is the time for lit cottage windows and lights on the slope. A grey day is not lost either: valley fog and snow on branches in diffused light make quiet, graphic pictures.",
+          ],
+        },
+        {
+          h: "The Stizhok trail: a panorama over the village",
+          p: [
+            "The shortest way to the views is the Stizhok nature trail of Vyzhnytsia National Park. According to karpaty.rocks, it is 3.5 km long with 329 m of ascent, running from 466 to 793 m, and takes about an hour and a half; it is marked in black. From the top you look out over Myhove and the surrounding ridges.",
+            "In winter allow twice as long: walking in snow is slower and photo stops take their own minutes. Set off so you are back in daylight.",
+          ],
+        },
+        {
+          h: "“To the Guardians of Nedeia”: stones on Malyi Stizhok",
+          p: [
+            "The “To the Guardians of Nedeia” trail is longer — 5.5 km with 404 m of ascent, from 600 to 857 m, about 2.5 hours of walking, marked in yellow. It leads up Malyi Stizhok (782 m) to an open-air museum created in 2024: sandstone megaliths with solar signs and petroglyphs look especially striking under snow, and the height opens up wide views. It is a good half-day route for those with a little hiking experience.",
+          ],
+        },
+        {
+          h: "“In the Footsteps of Count Wassilko” and a wooden church",
+          p: [
+            "For a gentle walk with children or older relatives, try the “In the Footsteps of Count Wassilko” trail: according to karpaty.rocks, it is 3.3 km with only 112 m of ascent and about an hour of walking, marked in green. Snowy forest, animal tracks and sunbeams through the spruces give plenty to shoot.",
+            "In the village itself, about 3 km from the centre, stands the wooden Church of St John of Suceava — a fine shot in any weather, especially when its roof is covered in snow. Be considerate when taking photos, particularly during a service.",
+          ],
+        },
+        {
+          h: "The slope at night and the resort lights",
+          p: [
+            "Myhove resort lies at the foot of Mala Kichera and Stizhok, and the slopes are lit for evening skiing. Floodlit runs and skiers silhouetted against the dark forest make a beautiful shot — use a tripod or rest the camera on a railing. The evening skiing schedule differs between sources, so check it on site.",
+            "A few more ideas nearby: frozen waterfalls (see “Bukovyna waterfalls in one day: Siruchok, Sych and the Huks”) and the bison in Berehomet — “Vyzhnytsia National Park and the bison of Berehomet”.",
+          ],
+        },
+        {
+          h: "How to keep snow white",
+          p: [
+            "A camera’s metering “does not know” it is looking at snow and turns it grey. A tip from a co-founder of 500px, published by Lifehacker, is to raise exposure compensation by +0.3 to +0.7 EV. On a phone it is the same: tap the screen and slide the brightness control up a little.",
+            "To make falling snowflakes look big, the same tips suggest a lens of 70 mm or longer, an aperture of f/4.5–6.3 and a shutter speed of 1/400 s or faster. For portraits of friends in the snow, stand so the sun is to the side: you get depth and nobody squints.",
+          ],
+        },
+        {
+          h: "Camera and phone in the frost",
+          p: [
+            "Cold eats battery: according to the same source, a battery gives 50–70% fewer shots in frost. Carry spares and keep them and your phone in an inside pocket close to your body, with a power bank in your backpack.",
+            "The biggest danger is condensation. Before going into a warm room, put the lens cap on and place the camera in a bag or a sealed plastic bag, and take it out once it has warmed to room temperature. If the camera gets wet from snow, do not rub it; wrap it in a dry cloth and let it dry. For shooting, wear gloves with thin fingertips so you can press buttons and the screen.",
+          ],
+        },
+        {
+          h: "Safety and getting back to the warmth",
+          p: [
+            "Go out in daylight, dress in layers, take a thermos and a charged phone, and tell someone where you are going. Big summits such as Mahura and Lunhul are best left to experienced groups in winter — more on that in “Peaks near Myhove: hiking Mahura and Lunhul”. For what to bring, see “What to pack for the Carpathians in winter: a family checklist”.",
+            "And after the walk, warmth: Hutir Solonets has two indoor pools open daily from 08:00 to 22:00, plus a jacuzzi, a sauna and a wood-fired hot tub under the open sky. A hot tub steaming in the snow is a great shot too. Share your holiday photos and tag @hutir_solonets on Instagram.",
+            "Leave a request with your dates and number of guests — we will check which cottages are free and call you to confirm the booking.",
+          ],
+        },
+      ],
+    },
+  },
+  {
     slug: "february-in-carpathians",
     date: "2026-12-21",
     cover: "/assets/spa-jacuzzi-3.jpg",

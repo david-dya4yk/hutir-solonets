@@ -51,6 +51,9 @@
 - [x] Лютий у Карпатах: зимовий відпочинок у Мигове — `february-in-carpathians` (2026-12-21)
 - [x] Перший раз на лижах у Мигове: поради новачкам і дітям — `first-time-skiing-myhove` (2026-12-21)
 - [x] Відпочинок у Карпатах у будні: тихіше й вигідніше — `weekday-holiday-carpathians` (2026-12-21)
+- [x] Відпочинок у Карпатах компанією друзів: як усе організувати — `carpathians-with-friends-cottage` (2026-12-28)
+- [x] Що привезти з Буковини: сувеніри, ремесла й смаколики — `bukovyna-souvenirs` (2026-12-28)
+- [x] Зимова фотопрогулянка біля Мигового: де знімати сніжні Карпати — `winter-photo-walk-myhove` (2026-12-28)
 
 ## Черга
 
@@ -60,13 +63,13 @@ _Наразі немає актуальних святкових тем._
 
 ### Відпочинок у Карпатах і Мигове
 
-- [ ] Відпочинок у Карпатах компанією друзів: як усе організувати в котеджі
-- [ ] Що привезти з Буковини: сувеніри, ремесла й смаколики
+- [ ] Дерев’яні церкви біля Мигового: що подивитися за пів дня
+- [ ] Сніданки в котеджі для великої компанії: прості ідеї на кілька днів
 
 ### Зима
 
-- [ ] Зимові розваги для дітей у Мигове: санки, сніговики й тюбінг
-- [ ] Зимова фотопрогулянка біля Мигового: де знімати сніжні Карпати
+- [ ] Зимові розваги для дітей у Мигове: санки, сніговики й тюбінг (перетинається з `carpathians-with-kids-winter` і `myhove-winter-without-skiing` — писати лише з новим кутом, наприклад ігри на снігу без курорту)
+- [ ] Лижне спорядження в Мигове: прокат чи своє, що вигідніше
 
 ### Природа і походи
 
@@ -139,3 +142,11 @@ _Наразі немає актуальних святкових тем._
 - Траси й витяги Мигового (1100 і 1300 м, перепад 181 м, висота 500–740 м, навчальний схил 100 м із бебі-ліфтом, 2 мультиліфти, тюбінг 150 м): https://karpaty.rocks/girskolyzhnyy-kurort-mygovo
 - Поради новачкам на лижах (шолом, інструктор, легкі траси, перевага того, хто попереду): https://vikna.tv/dlia-tebe/bezpeka/pravyla-katannya-na-lyzhah-i-snoubordi-porady-dlya-novachkiv/; підготовка, прокат, одяг: https://thepage.ua/ua/news/girskolizhnij-sezon-ne-za-gorami-yak-pidgotuvatisya-pochatkivcyam
 - Погода в лютому, Вижниця (+2 / −5 °C, 111 сонячних годин): https://www.weatherapi.com/history/q/vyzhnytsya-2526882; лютий в Україні й Карпатах: https://www.weather-atlas.com/en/ukraine-weather-february
+- Компанія друзів: воєнний стан до 29.01.2027 (указ від 26.10.2026): https://kurs.com.ua/novost/1485687-zelenskii-pidpisav-ukazi-pro-prodovzhennja-voennogo-stanu-ta-mobilizaciyi; комендантська година в Чернівецькій області 01:00–04:00, у новорічну ніч не скасовується: https://vikna.tv/dlia-tebe/vijna-v-ukrayini/chy-bude-komendantska-godyna-na-novyj-rik-2027-v-ukrayini/amp/; феєрверки F2–F4 заборонені, F1 (бенгальські вогні, хлопавки) дозволені: https://www.kmu.gov.ua/news/sviata-bez-feierverkiv-iaki-zaborony-diiut-ta-shcho-peredbachaie-zakon-za-ikhnie-porushennia
+- Ліжники (понад 20 етапів, валило, Яворів, ~200 майстрів у 2020): https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html, https://ukrainer.net/carpathian-lizhnyk/
+- Вижницький фаховий коледж мистецтв та дизайну ім. В. Шкрібляка (спеціалізації): https://osvita.ua/vnz/college/16661/
+- Чорнодимлена кераміка Кобольчина (випал до 1000 °C, музей понад 1000 експонатів): https://www.ukrinform.ua/rubric-regions/3906914-sekreti-vipalu-cornodimlenoi-keramiki.html
+- Крамниця «Буковинський» у Чернівцях (вул. Гоголя, 13): https://travel.chernivtsi.ua/en/show/1954/a-new-souvenir-shop-bukovynskyi-has-opened-in-chernivtsi; що привезти з Карпат: https://bukovel.com/en/blog/shcho-privezti-z-karpat
+- Схід і захід сонця в Чернівцях (28.12: 08:02 / 16:32, сутінки до 17:08; 15.01: 07:58 / 16:53; 15.02: 07:20 / 17:41): https://sunrisesunset.io/ua/chernivetska-oblast/chernivtsi/
+- Зимова фотозйомка (+0,3…+0,7 EV, батареї −50–70 %, конденсат, снігопад 1/400 с): https://lifehacker.ru/zimnyaya-fotosyomka/, https://www.adorama.com/alc/camera-protection-in-cold-weather/
+- Стежки біля Мигового (Стіжок 3,5 км/+329 м, Вартові Недеї 5,5 км/+404 м, граф Василько 3,3 км/+112 м; церква Св. Іоанна Сучавського; Вижниця 26 км): https://karpaty.rocks/en/migove
