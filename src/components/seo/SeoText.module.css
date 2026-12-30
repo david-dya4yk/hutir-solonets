@@ -12,7 +12,24 @@
   max-width: 62ch;
 }
 
+.part {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.partTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(20px, 1.8vw, 24px);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
 .faq {
+  position: sticky;
+  top: 110px;
   display: flex;
   flex-direction: column;
   gap: 12px;

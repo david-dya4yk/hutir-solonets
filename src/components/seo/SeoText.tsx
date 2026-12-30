@@ -29,6 +29,16 @@ export function SeoText({
             {fill(p)}
           </p>
         ))}
+        {text.sections.map((s) => (
+          <div key={s.h} className={styles.part}>
+            <h3 className={styles.partTitle}>{s.h}</h3>
+            {s.p.map((p) => (
+              <p key={p} className={ui.body}>
+                {fill(p)}
+              </p>
+            ))}
+          </div>
+        ))}
       </div>
       <div className={styles.faq}>
         <h2 className={styles.faqTitle}>{text.faqTitle}</h2>
