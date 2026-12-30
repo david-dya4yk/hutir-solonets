@@ -16,7 +16,7 @@ import { Media } from "@/components/ui/Media";
 import { getContent } from "@/content";
 // Used by the hidden offer section below; restore together with it.
 // import { OFFERS_ENABLED } from "@/content/site";
-import { homeSchema } from "@/lib/schema";
+import { faqSchema, homeSchema } from "@/lib/schema";
 import { alternates } from "@/lib/seo";
 import { localePath } from "@/locales/config";
 import { getI18n, initLocale } from "@/locales/server";
@@ -39,6 +39,7 @@ export default async function HomePage(props: PageProps<"/[locale]">): Promise<R
   return (
     <>
       <JsonLd data={homeSchema(locale)} />
+      <JsonLd data={faqSchema(c.faq)} />
       <section className={styles.hero}>
         <div className={ui.parallax} data-parallax="0.3">
           <div className={`${ui.parallaxDeep} ${styles.heroPhoto}`}>

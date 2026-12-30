@@ -5615,3 +5615,52 @@ export const blogPath = (slug?: string): string => (slug === undefined ? "/blog"
 
 export const findPost = (slug: string): BlogPost | undefined =>
   BLOG_POSTS.find((p) => p.slug === slug);
+
+/** Topics that group posts for internal links; a post may match several. */
+const TOPICS: readonly (readonly [topic: string, pattern: RegExp])[] = [
+  ["newYear", /new-year|malanka|epiphany|christmas/],
+  ["spa", /pool|chan|spa/],
+  ["winter", /winter|ski|packing|february/],
+  ["romance", /valentines|march-8|romantic/],
+  [
+    "holidays",
+    /easter|may-|constitution|weekday|birthday|corporate|large-group|multigeneration|weekend|friends|hen-party/,
+  ],
+  [
+    "myhove",
+    /myhove|hikes|bison|waterfall|mahura|chernivtsi|history|cuisine|remote|souvenirs|photo-walk/,
+  ],
+];
+
+const topicsOf = (slug: string): string[] =>
+  TOPICS.filter(([, re]) => re.test(slug)).map(([topic]) => topic);
+
+/** Site pages a post links to, most relevant first. */
+export type SiteLink = "cottages" | "spa" | "newYear" | "contacts";
+
+export const siteLinksFor = (slug: string): readonly SiteLink[] => {
+  const topics = topicsOf(slug);
+  const links: SiteLink[] = [];
+  links.push("cottages");
+  links.push("spa");
+  if (topics.includes("myhove") || /how-to-get|day-trip/.test(slug)) links.push("contacts");
+  return links.slice(0, 3);
+};
+
+export const SITE_LINK_PATH: Readonly<Record<SiteLink, string>> = {
+  cottages: "/cottages",
+  spa: "/spa",
+  newYear: "/new-year",
+  contacts: "/contacts",
+};
+
+/** Up to `max` other posts on the same topic, newest first, filled with recent posts. */
+export const relatedPosts = (slug: string, max = 3): readonly BlogPost[] => {
+  const topics = topicsOf(slug);
+  const others = [...BLOG_POSTS]
+    .filter((p) => p.slug !== slug)
+    .sort((a, b) => b.date.localeCompare(a.date));
+  const same = others.filter((p) => topicsOf(p.slug).some((t) => topics.includes(t)));
+  const rest = others.filter((p) => !same.includes(p));
+  return [...same, ...rest].slice(0, max);
+};

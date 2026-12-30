@@ -39,10 +39,10 @@ export async function generateMetadata(
     : {
         title: t("meta.cottageTitle", { guests: c.guests, n: pad(c.n) }),
         description: t("meta.cottageDescription", {
+          n: pad(c.n),
           area: c.area,
           guests: c.guests,
           beds: c.beds,
-          desc: c.desc,
         }),
         alternates: alternates(locale, cottageHref(c)),
       };
