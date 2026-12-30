@@ -144,3 +144,16 @@ export const postSchema = (locale: Locale, post: BlogPost, path: string): Schema
     about: { "@id": BUSINESS_ID },
   };
 };
+
+/** FAQPage markup for a list of questions shown on the page. */
+export const faqSchema = (
+  items: readonly { readonly q: string; readonly a: string }[],
+): Schema => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: items.map((it) => ({
+    "@type": "Question",
+    name: it.q,
+    acceptedAnswer: { "@type": "Answer", text: it.a },
+  })),
+});

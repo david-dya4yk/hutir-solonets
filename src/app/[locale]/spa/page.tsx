@@ -1,8 +1,10 @@
 import { BookButton } from "@/components/booking/BookButton";
+import { SeoText } from "@/components/seo/SeoText";
 import { LazyImage } from "@/components/ui/LazyImage";
 import { Lines } from "@/components/ui/Lines";
 import { Slides } from "@/components/ui/Slides";
 import { getContent } from "@/content";
+import { SEO_TEXT } from "@/content/seoText";
 import { alternates } from "@/lib/seo";
 import { getI18n, initLocale } from "@/locales/server";
 
@@ -72,6 +74,7 @@ export default async function SpaPage(props: PageProps<"/[locale]/spa">): Promis
           </section>
         ))}
       </div>
+      <SeoText text={SEO_TEXT[locale].spa} />
       <section className={`${ui.section} ${styles.cta}`}>
         <Lines className={ui.displayMd} lines={[t("spa.cta1"), t("spa.cta2")]} />
         <BookButton className={ui.btnLg} magnet reveal />

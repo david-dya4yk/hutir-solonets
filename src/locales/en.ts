@@ -2,18 +2,19 @@ import type { Messages } from "./types";
 
 export default {
   meta: {
-    title: "Hutir Solonets — cottages and SPA in the Carpathians, Myhove",
+    title: "Hutir Solonets — cottage rentals and spa in Myhove, Carpathians",
     template: "%s · Hutir Solonets",
     description:
-      "Cottages for 8–14 guests, pools, a jacuzzi and a wood-fired hot tub in the forest near Myhove, Bukovynian Carpathians.",
-    cottagesTitle: "Cottages in the Carpathians for 8–14 guests",
+      "Cottage rentals in Myhove for 8–14 guests: spa, indoor and outdoor pools, sauna, jacuzzi and hot tub on site. Bukovynian Carpathians, 60 km from Chernivtsi.",
+    cottagesTitle: "Cottage rentals in Myhove for 8–14 guests",
     cottagesDescription:
-      "Cottages in the Carpathians for 8–14 guests in the forest in Myhove: kitchen, terrace, barbecue, pools and a hot tub on site. Prices, photos and booking.",
-    cottageTitle: "Carpathian cottage for {guests} guests — No. {n}",
-    cottageDescription: "{area} m² · up to {guests} guests · bedrooms: {beds}. {desc}",
-    spaTitle: "SPA, pools and hot tub in the Carpathians",
+      "Rent a cottage in Myhove for 8–14 guests: kitchen, terrace, barbecue. Spa, pools, sauna and hot tub on site. Nightly prices, photos and booking.",
+    cottageTitle: "Cottage {n} in Myhove for {guests} guests — rental",
+    cottageDescription:
+      "Cottage {n} in the Carpathians: {area} m², up to {guests} guests, {beds} bedrooms, kitchen and terrace. Pools, spa and hot tub on site in Myhove.",
+    spaTitle: "Spa and sauna in Myhove — pools, jacuzzi, hot tub",
     spaDescription:
-      "Two indoor pools, an outdoor pool, a jacuzzi, a sauna and a wood-fired hot tub at Hutir Solonets, Myhove. A Carpathian break in any weather.",
+      "Spa in Myhove: two indoor pools, an outdoor pool, a Finnish sauna, a jacuzzi and a wood-fired hot tub at Hutir Solonets. A Carpathian break in any weather.",
     offersTitle: "Offers",
     offersDescription: "Deals, seasonal offers and gift certificates.",
     contactsTitle: "Contacts",
@@ -108,7 +109,7 @@ export default {
     watch: "Watch the video by {handle}",
   },
   cottages: {
-    title1: "Cottages.",
+    title1: "Carpathian cottages.",
     title2: "Choose yours.",
     lead: "Cottages for 8–14 guests. Choose yours and send a request — we will call you back to confirm the dates.",
     more: "Learn more",
@@ -146,8 +147,8 @@ export default {
   },
   spa: {
     eyebrow: "SPA area",
-    title1: "Water, steam",
-    title2: "and silence.",
+    title1: "Carpathian spa:",
+    title2: "water, steam and quiet.",
     lead: "Three pools, a jacuzzi and a wood-fired hot tub — a few steps from your cottage. Lovely in the morning and late in the evening alike.",
     cta1: "Choose your dates.",
     cta2: "We will take care of the rest.",
@@ -267,6 +268,12 @@ export default {
     read: "Read",
     back: "All articles",
     cta: "Book your stay",
+    seeAlso: "Useful on the site",
+    readMore: "Read next",
+    linkCottages: "Cottage rentals in Myhove for 8–14 guests",
+    linkSpa: "Spa, sauna and pools in Myhove",
+    linkNewYear: "New Year in a Carpathian cottage",
+    linkContacts: "How to get here and contacts",
   },
   newYear: {
     metaTitle: "New Year in the Carpathians — cottages in Myhove",
